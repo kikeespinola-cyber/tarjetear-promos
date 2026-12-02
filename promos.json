@@ -1,14 +1,7 @@
 {
  "formato": 1,
- "actualizado": "25/11/2026",
- "evento": {
-  "id": "black-friday-2026",
-  "nombre": "Black Friday",
-  "desde": "2026-11-27",
-  "hasta": "2026-11-29",
-  "anuncio": "2026-11-23",
-  "lema": "Pagá con la tarjeta que más te devuelve."
- },
+ "actualizado": "02/12/2026",
+ "evento": null,
  "promos": [
   {
    "banco": "Banco GNB",
@@ -71,7 +64,8 @@
      "nombre": "La Herencia",
      "valor": "20%"
     }
-   ]
+   ],
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco GNB",
@@ -103,7 +97,7 @@
    "cuando": "Sábados y domingos",
    "claro": "En los restaurantes de la Asociación de Restaurantes del Paraguay: 25% con Black, Black Premier y Metalcard Premier; 20% con Clásica y Oro. Vuelve en el extracto.",
    "tope": "₲ 1.000.000 por mes, entre todos los locales",
-   "hasta": "2026-11-29"
+   "hasta": "2026-12-06"
   },
   {
    "banco": "Banco GNB",
@@ -333,36 +327,9 @@
    "detalle": "Areté, Festa, Ahorra Más, Jullito, Yasy y más",
    "dias": [],
    "cuando": "Según el súper",
-   "claro": "Cada súper tiene su día. Areté y Festa: 15% todos los días (20% el sábado 21/11, Día GNB).",
+   "claro": "Cada súper tiene su día. Areté y Festa: 15% todos los días. Días GNB: Casa Rica 20% el miércoles 09/12 y Areté 20% el sábado 19/12.",
    "hasta": "2027-04-26",
    "comercios": [
-    {
-     "nombre": "Arete Peron",
-     "valor": "Hasta 25%",
-     "dias": [
-      6
-     ],
-     "nota": "apertura, sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Arete",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "Día GNB, sábado 21/11",
-     "hasta": "2026-11-21"
-    },
-    {
-     "nombre": "Festa",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "Día GNB, sábado 21/11",
-     "hasta": "2026-11-21"
-    },
     {
      "nombre": "Arete",
      "valor": "15%",
@@ -416,7 +383,17 @@
      "dias": [
       3
      ],
-     "nota": "solo en la web y la app, los miércoles que indican las bases"
+     "nota": "Día GNB: solo el miércoles 09/12, descuento en caja (también online)",
+     "hasta": "2026-12-09"
+    },
+    {
+     "nombre": "Arete",
+     "valor": "20%",
+     "dias": [
+      6
+     ],
+     "nota": "Día GNB: solo el sábado 19/12, reintegro · tope ₲ 2.000.000",
+     "hasta": "2026-12-19"
     }
    ]
   },
@@ -619,7 +596,7 @@
       4
      ],
      "nota": "jueves",
-     "hasta": "2026-11-26"
+     "hasta": "2026-12-03"
     },
     {
      "nombre": "360 Sneaker",
@@ -628,7 +605,7 @@
       4
      ],
      "nota": "jueves",
-     "hasta": "2026-11-26"
+     "hasta": "2026-12-03"
     },
     {
      "nombre": "Adidas",
@@ -637,7 +614,7 @@
       4
      ],
      "nota": "jueves",
-     "hasta": "2026-11-26"
+     "hasta": "2026-12-03"
     },
     {
      "nombre": "Vans",
@@ -646,7 +623,7 @@
       4
      ],
      "nota": "jueves",
-     "hasta": "2026-11-26"
+     "hasta": "2026-12-03"
     },
     {
      "nombre": "Nike",
@@ -655,7 +632,7 @@
       4
      ],
      "nota": "jueves",
-     "hasta": "2026-11-26"
+     "hasta": "2026-12-03"
     },
     {
      "nombre": "Rookie",
@@ -664,7 +641,7 @@
       4
      ],
      "nota": "jueves",
-     "hasta": "2026-11-26"
+     "hasta": "2026-12-03"
     },
     {
      "nombre": "Academy",
@@ -673,408 +650,7 @@
       4
      ],
      "nota": "jueves",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Gino Ventori",
-     "valor": "Hasta 25%",
-     "dias": [
-      4
-     ],
-     "nota": "jueves",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Melissa",
-     "valor": "Hasta 25%",
-     "dias": [
-      4
-     ],
-     "nota": "jueves",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Democrata",
-     "valor": "Hasta 25%",
-     "dias": [
-      4
-     ],
-     "nota": "jueves",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Eneache",
-     "valor": "Hasta 25%",
-     "dias": [
-      4
-     ],
-     "nota": "primer y último jueves del mes",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Rondina",
-     "valor": "Hasta 25%",
-     "dias": [
-      4
-     ],
-     "nota": "primer y último jueves del mes",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "RND",
-     "valor": "Hasta 25%",
-     "dias": [
-      4
-     ],
-     "nota": "primer y último jueves del mes",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Estilo Sur",
-     "valor": "Hasta 25%",
-     "dias": [
-      4
-     ],
-     "nota": "primer y último jueves del mes",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Anouk",
-     "valor": "Hasta 20%",
-     "dias": [
-      4
-     ],
-     "nota": "jueves",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Hans",
-     "valor": "Hasta 20%",
-     "dias": [
-      4
-     ],
-     "nota": "jueves",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Baby an",
-     "valor": "Hasta 20%",
-     "dias": [
-      4
-     ],
-     "nota": "jueves",
-     "hasta": "2026-11-26"
-    },
-    {
-     "nombre": "Forever 21",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Springfield",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Women secret",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Jack Jones",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Champs Elysees",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "O Boticario",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Isdin",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Body Club",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Urban Haus",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "American Look",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Kenneth Cole",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Aeropostale",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Lotto",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Sport House",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Puma",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Kappa",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Skechers",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Patrol",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Vernier",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Raphaella Booz",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Mercedes Benz Collection",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Armele",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Denoir",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "CAT",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ],
-     "nota": "viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Cole Haan",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ],
-     "nota": "viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Crocs",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ],
-     "nota": "viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Timberland",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ],
-     "nota": "viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Outdoors",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ],
-     "nota": "viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Guess",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ],
-     "nota": "viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Artemera",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ],
-     "nota": "viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "New Balance",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ],
-     "nota": "viernes",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Jeep",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ],
-     "nota": "viernes",
-     "hasta": "2026-11-27"
+     "hasta": "2026-12-03"
     },
     {
      "nombre": "Mango",
@@ -1093,87 +669,6 @@
      "nota": "primer y tercer viernes del mes"
     },
     {
-     "nombre": "Penina",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Galan",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Mongomery",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "DDC",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Pame Garelik",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Cecconello",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Di Valentini",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Shelly",
-     "valor": "20%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Rajomar",
-     "valor": "Hasta 20%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
      "nombre": "Boxes",
      "valor": "25%",
      "dias": [
@@ -1181,16 +676,6 @@
      ],
      "nota": "sábados",
      "hasta": "2026-12-26"
-    },
-    {
-     "nombre": "Althina",
-     "valor": "20%",
-     "dias": [
-      5,
-      6
-     ],
-     "nota": "viernes y sábados",
-     "hasta": "2026-11-28"
     },
     {
      "nombre": "Guns",
@@ -1238,12 +723,6 @@
      "hasta": "2026-12-31"
     },
     {
-     "nombre": "Paats",
-     "valor": "20%",
-     "nota": "todos los días · +6 cuotas",
-     "hasta": "2026-11-27"
-    },
-    {
      "nombre": "Farfalle",
      "valor": "20%",
      "nota": "todos los días · +12 cuotas",
@@ -1254,16 +733,6 @@
      "valor": "20%",
      "nota": "todos los días · +6 cuotas",
      "hasta": "2026-12-31"
-    },
-    {
-     "nombre": "Deport Center",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "Encarnación, jueves y viernes",
-     "hasta": "2026-11-28"
     }
    ]
   },
@@ -1323,25 +792,10 @@
      "hasta": "2026-12-31"
     },
     {
-     "nombre": "Casa Parana",
-     "valor": "25%",
-     "dias": [
-      6
-     ],
-     "nota": "sábados",
-     "hasta": "2026-11-28"
-    },
-    {
      "nombre": "Todo Cubierta",
      "valor": "Hasta 25%",
      "nota": "+12 cuotas",
      "hasta": "2026-12-31"
-    },
-    {
-     "nombre": "Globalbox",
-     "valor": "Hasta 25%",
-     "nota": "+6 cuotas",
-     "hasta": "2026-11-27"
     },
     {
      "nombre": "Moet Hennessy",
@@ -1352,26 +806,6 @@
      ],
      "nota": "jueves y viernes · +6 cuotas",
      "hasta": "2026-12-31"
-    },
-    {
-     "nombre": "Literato",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "jueves y viernes · +6 cuotas",
-     "hasta": "2026-11-27"
-    },
-    {
-     "nombre": "Me Encanta",
-     "valor": "Hasta 25%",
-     "dias": [
-      4,
-      5
-     ],
-     "nota": "juguetería, jueves y viernes · +6 cuotas",
-     "hasta": "2026-11-27"
     },
     {
      "nombre": "Piccolino",
@@ -1423,20 +857,6 @@
      ],
      "nota": "lunes a sábados · +12 cuotas",
      "hasta": "2026-12-31"
-    },
-    {
-     "nombre": "Nova",
-     "valor": "20%",
-     "dias": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ],
-     "nota": "librería, lunes a sábados · +6 cuotas",
-     "hasta": "2026-11-30"
     },
     {
      "nombre": "Alamo",
@@ -1518,12 +938,6 @@
      "valor": "20%",
      "nota": "+6 cuotas",
      "hasta": "2026-12-31"
-    },
-    {
-     "nombre": "Valemar",
-     "valor": "20%",
-     "nota": "óptica · +6 cuotas",
-     "hasta": "2026-11-27"
     },
     {
      "nombre": "NGO",
@@ -1979,11 +1393,6 @@
      "valor": "12 cuotas"
     },
     {
-     "nombre": "Gadget",
-     "valor": "12 cuotas",
-     "hasta": "2026-11-30"
-    },
-    {
      "nombre": "Ferre Garden",
      "valor": "6 cuotas"
     },
@@ -2329,27 +1738,6 @@
    "banco": "Sudameris",
    "claveBanco": "sudameris",
    "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
-   "logo": "H1",
-   "palabras": [
-    "hoyo 19",
-    "yacht"
-   ],
-   "rubros": [],
-   "id": "sud-hoyo-19",
-   "comercio": "Hoyo 19 · Yacht y Golf Club",
-   "tipo": "descuento",
-   "valor": "25% + 10%",
-   "detalle": "25% en caja + 10% de reintegro",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Te descuentan 25% al pagar y después te devuelven 10% más en el extracto.",
-   "tope": "₲ 500.000 por mes",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Sudameris",
-   "claveBanco": "sudameris",
-   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
    "logo": "CA",
    "palabras": [
     "club aleman",
@@ -2388,33 +1776,7 @@
    "cuando": "Martes",
    "claro": "Te devuelven 20% en el extracto.",
    "tope": "₲ 1.000.000 por mes",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Sudameris",
-   "claveBanco": "sudameris",
-   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
-   "logo": "SC",
-   "palabras": [
-    "serendipity"
-   ],
-   "rubros": [],
-   "id": "sud-serendipity",
-   "comercio": "Serendipity · cantinas de colegios",
-   "tipo": "reintegro",
-   "valor": "15%",
-   "detalle": "en cantinas de Goethe, Campoalto, Las Almenas y Las Almenitas",
-   "dias": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "cuando": "Lunes a viernes",
-   "claro": "Te devuelven 15% en el extracto. El tope es entre todos los colegios juntos.",
-   "tope": "₲ 800.000 por mes",
-   "hasta": "2026-11-30"
+   "hasta": "2027-05-31"
   },
   {
    "banco": "Sudameris",
@@ -2568,43 +1930,6 @@
    "claro": "Te descuentan 30% al pagar y después te devuelven 10% más en el extracto. Hasta 12 cuotas sin intereses.",
    "tope": "₲ 10.000.000 por mes",
    "hasta": "2026-12-31"
-  },
-  {
-   "banco": "Sudameris",
-   "claveBanco": "sudameris",
-   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
-   "logo": "TR",
-   "palabras": [
-    "trovari",
-    "lacoste",
-    "arezzo",
-    "benetton",
-    "pandora",
-    "swarovski",
-    "max co",
-    "furla",
-    "ovs",
-    "hope",
-    "yves rocher",
-    "anacapri",
-    "schutz",
-    "moschino",
-    "pdpaola"
-   ],
-   "rubros": [],
-   "id": "sud-trovari",
-   "comercio": "Trovari",
-   "tipo": "descuento",
-   "valor": "20%",
-   "detalle": "en caja + hasta 10 cuotas · Lacoste, Pandora, Swarovski y más",
-   "dias": [
-    5,
-    6,
-    0
-   ],
-   "cuando": "Viernes a domingos",
-   "claro": "Te descuentan 20% al pagar. Vale en Lacoste, Arezzo, Benetton, Pandora, Swarovski, Max&Co, Furla, OVS, Hope, Yves Rocher, Anacapri, Schutz, Love Moschino y PdPaola.",
-   "hasta": "2026-11-29"
   },
   {
    "banco": "Sudameris",
@@ -2777,85 +2102,6 @@
    "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
    "tope": "₲ 1.500.000 por mes",
    "hasta": "2026-12-30"
-  },
-  {
-   "palabras": [
-    "impacto"
-   ],
-   "rubros": [],
-   "dias": [],
-   "banco": "Sudameris",
-   "claveBanco": "sudameris",
-   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
-   "id": "sud-impacto-home",
-   "comercio": "Impacto Home",
-   "logo": "IH",
-   "tipo": "descuento",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Black",
-      "Infinite"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "en caja + hasta 15 cuotas",
-   "cuando": "Del 16 al 30 de noviembre",
-   "claro": "Te descuentan 20% al pagar (25% con Black o Infinite) y hasta 15 cuotas sin intereses. No se suma con otras promos.",
-   "desde": "2026-11-16",
-   "hasta": "2026-11-30"
-  },
-  {
-   "palabras": [
-    "kube"
-   ],
-   "rubros": [],
-   "dias": [],
-   "banco": "Sudameris",
-   "claveBanco": "sudameris",
-   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
-   "id": "sud-kube",
-   "comercio": "Kube",
-   "logo": "KU",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Black",
-      "Infinite"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "reintegro + hasta 15 cuotas",
-   "cuando": "Del 19 al 25 de noviembre",
-   "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite) y hasta 15 cuotas sin intereses. No se suma con otras promos.",
-   "tope": "₲ 5.000.000",
-   "desde": "2026-11-19",
-   "hasta": "2026-11-25"
-  },
-  {
-   "palabras": [
-    "ticketea",
-    "vilaseca"
-   ],
-   "rubros": [],
-   "dias": [],
-   "banco": "Sudameris",
-   "claveBanco": "sudameris",
-   "pago": "Solo comprando en la página de Ticketea con tarjeta de crédito Sudameris.",
-   "id": "sud-vilaseca",
-   "comercio": "Borja Vilaseca en Ticketea",
-   "logo": "BV",
-   "tipo": "descuento",
-   "valor": "20%",
-   "detalle": "conferencia del 26/11, hasta agotar cupos",
-   "cuando": "Hasta el 26 de noviembre",
-   "claro": "20% de descuento comprando la entrada en la página de Ticketea, con cupos limitados por sector.",
-   "hasta": "2026-11-26"
   },
   {
    "banco": "Banco Continental",
@@ -4188,77 +3434,6 @@
   {
    "banco": "Itaú",
    "claveBanco": "itau",
-   "logo": "SH",
-   "palabras": [
-    "shell"
-   ],
-   "rubros": [],
-   "id": "itau-shell-lunes",
-   "comercio": "Shell",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "excluirTarjetas": [
-    "Infinite",
-    "AMEX Platinum"
-   ],
-   "detalle": "en estaciones Shell adheridas",
-   "dias": [
-    1
-   ],
-   "cuando": "Lunes",
-   "claro": "Te devuelven 20% en el extracto. El tope es uno solo para todas tus tarjetas Itaú, incluidas las adicionales. No vale con Visa Infinite ni AMEX Platinum (esas tienen su día: el miércoles).",
-   "tope": "₲ 150.000 por mes con Clásica · ₲ 500.000 con Oro, Black y Platinum",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
-   "logo": "SP",
-   "palabras": [
-    "shell"
-   ],
-   "rubros": [],
-   "id": "itau-shell-miercoles-pb",
-   "comercio": "Shell · Personal Bank",
-   "tipo": "reintegro",
-   "valor": "25%",
-   "soloTarjetas": [
-    "Infinite",
-    "AMEX Platinum"
-   ],
-   "detalle": "solo Visa Infinite y AMEX Platinum",
-   "dias": [
-    3
-   ],
-   "cuando": "Miércoles",
-   "claro": "Te devuelven 25% en el extracto en estaciones Shell adheridas.",
-   "tope": "₲ 1.200.000 por mes",
-   "hasta": "2026-11-25"
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
-   "logo": "SA",
-   "palabras": [
-    "shell"
-   ],
-   "rubros": [],
-   "id": "itau-shell-aniversario",
-   "comercio": "Shell · Aniversario",
-   "tipo": "reintegro",
-   "valor": "25%",
-   "detalle": "jueves 12, 19 y 26 de noviembre",
-   "dias": [
-    4
-   ],
-   "cuando": "Jueves de noviembre",
-   "claro": "Solo los jueves 12, 19 y 26 de noviembre: te devuelven 25% en el extracto en Shell.",
-   "tope": "₲ 300.000 por jueves con Clásica · ₲ 500.000 con las demás",
-   "hasta": "2026-11-26"
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
    "pago": "Solo pagando con QR desde la app Itaú.",
    "logo": "PF",
    "palabras": [
@@ -4300,88 +3475,26 @@
      "valor": "20%"
     }
    ],
-   "detalle": "Areté, Real, Superseis, Stock y Casa Grütter",
+   "detalle": "Casa Grütter (1/12) y Biggie (4/12)",
    "dias": [
-    0,
-    1,
     2,
-    6
+    5
    ],
-   "cuando": "Según el súper",
-   "claro": "Domingo Areté, lunes Real, sábado Superseis y Stock, primer martes Casa Grütter. Te devuelven 15% (20% con Infinite o AMEX Platinum). Consumo familiar.",
+   "cuando": "Primer martes y primer viernes",
+   "claro": "Primer martes en Casa Grütter (10%) y primer viernes en Biggie (15%). Con Infinite o AMEX Platinum, 15% y 20%. Vuelve en el extracto. Consumo familiar.",
    "tope": "₲ 300.000 por mes con Clásica · ₲ 500.000 con Oro · ₲ 1.500.000 Premium · ₲ 3.000.000 Infinite y AMEX Platinum",
    "comercios": [
     {
-     "nombre": "Arete",
+     "nombre": "Biggie",
      "dias": [
-      0
+      5
      ],
-     "nota": "solo domingos",
-     "hasta": "2026-11-29"
-    },
-    {
-     "nombre": "Real",
-     "dias": [
-      1
-     ],
-     "nota": "solo lunes",
-     "hasta": "2026-11-30"
-    },
-    {
-     "nombre": "Superseis",
-     "dias": [
-      6
-     ],
-     "nota": "solo sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Stock",
-     "dias": [
-      6
-     ],
-     "nota": "solo sábados",
-     "hasta": "2026-11-28"
-    },
-    {
-     "nombre": "Casa Grutter",
-     "dias": [
-      2
-     ],
-     "valor": "10%",
-     "nota": "solo el primer martes del mes (15% con Infinite o AMEX Platinum)",
-     "hasta": "2026-12-01"
+     "valor": "15%",
+     "nota": "solo el viernes 4/12 (20% con Infinite o AMEX Platinum)",
+     "hasta": "2026-12-04"
     }
-   ]
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
-   "logo": "DE",
-   "palabras": [
-    "delimarket",
-    "deli market"
    ],
-   "rubros": [],
-   "id": "itau-delimarket",
-   "comercio": "Delimarket",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "soloTarjetas": [
-    "Black",
-    "Platinum",
-    "Infinite",
-    "AMEX",
-    "LATAM"
-   ],
-   "detalle": "solo tarjetas Premium",
-   "dias": [
-    6
-   ],
-   "cuando": "Sábados",
-   "claro": "Con tarjetas Premium de Itaú te devuelven 20% en el extracto.",
-   "tope": "₲ 1.500.000 por mes · ₲ 3.000.000 con Infinite y AMEX Platinum",
-   "hasta": "2026-11-28"
+   "hasta": "2026-12-04"
   },
   {
    "banco": "Itaú",
@@ -4403,13 +3516,14 @@
     "AMEX",
     "LATAM"
    ],
-   "detalle": "jueves 19 (también online) y 26 de noviembre",
+   "detalle": "último jueves, solo tarjetas Premium",
    "dias": [
     4
    ],
-   "cuando": "Penúltimo y último jueves",
-   "claro": "Descuento directo en caja, solo con tarjetas Premium: jueves 19 de noviembre (también en casarica.com.py) y jueves 26. No se suma con otras promos.",
-   "hasta": "2026-11-26"
+   "cuando": "Jueves 31 de diciembre",
+   "claro": "20% de descuento al pagar el jueves 31/12, solo con tarjetas Premium de Itaú. Consumo familiar.",
+   "hasta": "2026-12-31",
+   "desde": "2026-12-31"
   },
   {
    "banco": "Itaú",
@@ -4467,53 +3581,6 @@
   {
    "banco": "Itaú",
    "claveBanco": "itau",
-   "logo": "TA",
-   "palabras": [
-    "tatakua"
-   ],
-   "rubros": [],
-   "id": "itau-tatakua",
-   "comercio": "Tatakua",
-   "tipo": "descuento",
-   "valor": "25%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "AMEX Platinum"
-     ],
-     "valor": "30%"
-    }
-   ],
-   "detalle": "comprando por la web",
-   "dias": [
-    4
-   ],
-   "cuando": "Jueves",
-   "claro": "Pidiendo por la web: 25% de descuento (30% con Infinite o AMEX Platinum).",
-   "hasta": "2026-11-26"
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
-   "logo": "EE",
-   "palabras": [
-    "ticketea"
-   ],
-   "rubros": [],
-   "id": "itau-ticketea",
-   "comercio": "Eventos en Ticketea",
-   "tipo": "descuento",
-   "valor": "20%",
-   "detalle": "+ hasta 10 cuotas · El Pela Romero y La Jenny",
-   "dias": [],
-   "cuando": "Hasta agotar",
-   "claro": "20% y hasta 10 cuotas comprando en Ticketea: «Aprendiendo a quererme» (19/11, Alianza Francesa) y «La Jenny» (27 al 29/11, Teatro Latino).",
-   "hasta": "2026-11-29"
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
    "pago": "El ahorro extra es pagando con Apple Pay o Google Pay.",
    "logo": "FU",
    "palabras": [
@@ -4530,28 +3597,27 @@
     6
    ],
    "cuando": "Jueves y sábados",
-   "claro": "Jueves en Dermage: 30% + 10% más pagando con Apple Pay o Google Pay. Sábados en Palma: 20% + 5%. Hasta 10 cuotas.",
-   "hasta": "2026-11-28"
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
-   "logo": "IT",
-   "palabras": [
-    "import telas"
-   ],
-   "rubros": [],
-   "id": "itau-import-telas",
-   "comercio": "Import Telas",
-   "tipo": "descuento",
-   "valor": "15%",
-   "detalle": "+ hasta 6 cuotas",
-   "dias": [
-    4
-   ],
-   "cuando": "Jueves",
-   "claro": "15% de descuento y hasta 6 cuotas sin intereses.",
-   "hasta": "2026-11-26"
+   "claro": "Jueves en Dermage (3 al 31/12): 30% + 10% más con Apple Pay o Google Pay. Sábados en Palma (5 al 25/12): 20% + 5%. Hasta 10 cuotas.",
+   "hasta": "2026-12-31",
+   "desde": "2026-12-03",
+   "comercios": [
+    {
+     "nombre": "Dermage",
+     "valor": "30% + 10%",
+     "dias": [
+      4
+     ],
+     "hasta": "2026-12-31"
+    },
+    {
+     "nombre": "Palma",
+     "valor": "20% + 5%",
+     "dias": [
+      6
+     ],
+     "hasta": "2026-12-25"
+    }
+   ]
   },
   {
    "banco": "Itaú",
@@ -4572,7 +3638,7 @@
    "semanaMes": 3,
    "cuando": "Tercer domingo del mes",
    "claro": "Solo en el local de San Martín, el tercer domingo del mes.",
-   "hasta": "2026-11-15"
+   "hasta": "2026-12-20"
   },
   {
    "banco": "Itaú",
@@ -4626,28 +3692,6 @@
   {
    "banco": "Itaú",
    "claveBanco": "itau",
-   "logo": "MP",
-   "palabras": [
-    "coca cola",
-    "mi portal"
-   ],
-   "rubros": [],
-   "id": "itau-coca-cola",
-   "comercio": "Mi Portal Coca-Cola",
-   "tipo": "descuento",
-   "valor": "25%",
-   "detalle": "comprando en la web",
-   "dias": [
-    0
-   ],
-   "cuando": "Domingos",
-   "claro": "Comprando desde el portal web de Coca-Cola. Con QR no aplica.",
-   "tope": "₲ 1.000.000",
-   "hasta": "2026-11-29"
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
    "logo": "DT",
    "palabras": [],
    "rubros": [],
@@ -4661,12 +3705,6 @@
    "claro": "Descuento al pagar en estos comercios, casi todos con cuotas sin intereses. Fijate el porcentaje de cada uno.",
    "comercios": [
     {
-     "nombre": "Ottoboni",
-     "valor": "40%",
-     "nota": "+10 cuotas · 45% y 12 cuotas con Personal Bank",
-     "hasta": "2026-11-28"
-    },
-    {
      "nombre": "Corporacion Mercantil",
      "valor": "25%",
      "nota": "+10 cuotas",
@@ -4676,7 +3714,7 @@
      "nombre": "HP Store",
      "valor": "25%",
      "nota": "+10 cuotas",
-     "hasta": "2026-11-30"
+     "hasta": "2026-12-31"
     },
     {
      "nombre": "Casa Pro",
@@ -4748,8 +3786,30 @@
      "valor": "15%",
      "nota": "lunes a miércoles · +5% con Personal Bank · +6 cuotas",
      "hasta": "2026-12-30"
+    },
+    {
+     "nombre": "Owoki",
+     "valor": "20%",
+     "nota": "alquiler de salón, de regalo una torta de 2 kg · +10 cuotas",
+     "hasta": "2027-02-28"
+    },
+    {
+     "nombre": "6K Cross Country 2026",
+     "valor": "10%",
+     "nota": "+6 cuotas",
+     "hasta": "2026-12-06"
+    },
+    {
+     "nombre": "Tippy Toe",
+     "valor": "20%",
+     "dias": [
+      4
+     ],
+     "nota": "jueves · +10 cuotas",
+     "hasta": "2026-12-03"
     }
-   ]
+   ],
+   "hasta": "2027-02-28"
   },
   {
    "banco": "Itaú",
@@ -4766,11 +3826,6 @@
    "cuando": "Todos los días",
    "claro": "Sin intereses solo si pagás el total del resumen cada mes. La línea se ocupa por el total de la compra desde el primer día.",
    "comercios": [
-    {
-     "nombre": "Gonzalez Gimenez",
-     "valor": "18 cuotas",
-     "hasta": "2026-11-30"
-    },
     {
      "nombre": "Personal",
      "valor": "12 cuotas",
@@ -4820,11 +3875,6 @@
      "hasta": "2026-12-31"
     },
     {
-     "nombre": "Sara",
-     "valor": "10 cuotas",
-     "hasta": "2026-11-14"
-    },
-    {
      "nombre": "Hotel",
      "valor": "6 cuotas",
      "hasta": "2026-12-31"
@@ -4838,41 +3888,24 @@
      "nombre": "Garden",
      "valor": "3 cuotas",
      "hasta": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
-   "logo": "AD",
-   "palabras": [
-    "latam",
-    "boarding pass",
-    "alto vuelo",
-    "mevuelo",
-    "palma travel",
-    "frontur",
-    "agencia de viajes"
-   ],
-   "rubros": [],
-   "id": "itau-viajes",
-   "comercio": "Agencias de viaje y LATAM",
-   "tipo": "cuotas",
-   "valor": "10x",
-   "porTarjeta": [
+    },
     {
-     "tarjetas": [
-      "AMEX",
-      "Infinite"
-     ],
-     "valor": "12x"
+     "nombre": "Feria Asunción",
+     "valor": "10 cuotas",
+     "hasta": "2026-12-31"
+    },
+    {
+     "nombre": "Villandry",
+     "valor": "6 cuotas",
+     "hasta": "2026-12-31"
+    },
+    {
+     "nombre": "Las Pepas",
+     "valor": "10 cuotas",
+     "hasta": "2026-12-31"
     }
    ],
-   "detalle": "agencias, operadoras de turismo y LATAM",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 10 cuotas sin intereses (12 con AMEX o Infinite) en agencias adheridas como Boarding Pass, Alto Vuelo, Mevuelo, Palma Travel, Frontur, Aventura, y en LATAM.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Itaú",
@@ -4953,36 +3986,6 @@
      "nota": "domingos"
     }
    ]
-  },
-  {
-   "banco": "Itaú",
-   "claveBanco": "itau",
-   "logo": "LC",
-   "palabras": [
-    "la cabrera",
-    "cabrera"
-   ],
-   "rubros": [],
-   "id": "itau-amex-la-cabrera",
-   "comercio": "La Cabrera",
-   "tipo": "reintegro",
-   "valor": "30%",
-   "soloTarjetas": [
-    "AMEX"
-   ],
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "AMEX Platinum"
-     ],
-     "valor": "40%"
-    }
-   ],
-   "detalle": "solo American Express",
-   "dias": [],
-   "cuando": "Todo noviembre",
-   "claro": "Con AMEX Oro te devuelven 30% (tope ₲ 500.000); con AMEX Platinum, 40% (tope ₲ 2.000.000).",
-   "hasta": "2026-11-30"
   },
   {
    "banco": "Itaú",
@@ -5144,18 +4147,6 @@
    "claro": "Sushiclub: 25% todos los días, también delivery. Fabric: 25% de 12 a 16 hs. Alamo y Casa Gin: 20% de martes a viernes.",
    "comercios": [
     {
-     "nombre": "Sushiclub",
-     "valor": "25%",
-     "nota": "todos los días, también delivery",
-     "hasta": "2026-11-30"
-    },
-    {
-     "nombre": "Fabric",
-     "valor": "25%",
-     "nota": "de 12 a 16 hs · tope ₲ 2.000.000",
-     "hasta": "2026-11-30"
-    },
-    {
      "nombre": "Alamo",
      "dias": [
       2,
@@ -5179,7 +4170,8 @@
      "nota": "martes a viernes · tope ₲ 800.000",
      "hasta": "2026-12-31"
     }
-   ]
+   ],
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Itaú",
@@ -5402,37 +4394,6 @@
    "hasta": "2026-12-31"
   },
   {
-   "banco": "Itaú",
-   "claveBanco": "itau",
-   "logo": "TN",
-   "palabras": [
-    "tienda naranja"
-   ],
-   "rubros": [],
-   "id": "itau-bf-tienda-naranja",
-   "comercio": "Tienda Naranja",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "AMEX Platinum"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "Black Friday · reintegro + hasta 18 cuotas",
-   "dias": [],
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "cuando": "Viernes 27 de noviembre",
-   "claro": "Solo el viernes 27, comprando en Tienda Naranja: te devuelven 20% en el extracto (25% con Visa Infinite o AMEX Platinum) y podés pagar en hasta 18 cuotas sin intereses. Las ofertas de la tienda siguen hasta el domingo 29, pero el reintegro y las cuotas son solo el viernes.",
-   "tope": "₲ 500.000 por tarjeta · ₲ 700.000 con Infinite y AMEX Platinum",
-   "pago": "Comprando en Tienda Naranja con tarjeta de crédito Itaú.",
-   "evento": "black-friday-2026"
-  },
-  {
    "banco": "Banco Basa",
    "claveBanco": "basa",
    "logo": "JD",
@@ -5484,7 +4445,7 @@
      "valor": "20%"
     }
    ],
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Basa",
@@ -5497,19 +4458,14 @@
    "id": "basa-farmacenter",
    "comercio": "Farmacenter",
    "tipo": "descuento",
-   "valor": "25% + 10%",
-   "soloTarjetas": [
-    "Farmacenter",
-    "Black",
-    "Signature"
-   ],
-   "detalle": "solo tarjetas Farmacenter, Mastercard Black y Visa Signature",
+   "valor": "Hasta 25% + 10%",
+   "detalle": "martes: descuento en caja + 10% de reintegro",
    "dias": [
     2
    ],
    "cuando": "Martes",
-   "claro": "25% al pagar + 10% de reintegro en productos seleccionados; en medicamentos, 20% + 10%. Con cuotas sin intereses.",
-   "hasta": "2026-11-30"
+   "claro": "Todos los martes 20% al pagar + 10% de reintegro en productos seleccionados. El 8 y el 22 de diciembre sube a 25% + 10%. En medicamentos, solo con tarjetas Farmacenter, Mastercard Black y Visa Signature. Con cuotas sin intereses. Confirmá en las bases qué tarjetas entran.",
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Basa",
@@ -5933,7 +4889,7 @@
      "valor": "Hasta 25%"
     }
    ],
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Basa",
@@ -6355,7 +5311,7 @@
      "valor": "Hasta 25%"
     }
    ],
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Basa",
@@ -6416,7 +5372,7 @@
      "nota": "solo miércoles"
     }
    ],
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Basa",
@@ -6437,7 +5393,7 @@
    ],
    "cuando": "Miércoles",
    "claro": "Hasta 25% los miércoles pagando desde la app Mi Enex. Con Visa Signature vale todos los días, en la app y en playa.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Basa",
@@ -6490,9 +5446,6 @@
     {
      "nombre": "Younique",
      "valor": "30%",
-     "dias": [
-      4
-     ],
      "nota": "solo jueves"
     },
     {
@@ -6560,10 +5513,6 @@
      "valor": "20%"
     },
     {
-     "nombre": "Solumedic",
-     "valor": "20%"
-    },
-    {
      "nombre": "Autolav",
      "valor": "20%"
     },
@@ -6577,10 +5526,6 @@
     },
     {
      "nombre": "Block Gym",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Aymac",
      "valor": "20%"
     },
     {
@@ -6798,9 +5743,19 @@
     {
      "nombre": "Viajo Bien",
      "valor": "5%"
+    },
+    {
+     "nombre": "Rebody",
+     "valor": "20%",
+     "nota": "+ cuotas sin intereses"
+    },
+    {
+     "nombre": "Alarmas",
+     "valor": "Hasta 10%",
+     "nota": "+ cuotas sin intereses"
     }
    ],
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Basa",
@@ -7051,7 +6006,7 @@
      "valor": "6 cuotas"
     }
    ],
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Zeta Banco",
@@ -7213,1325 +6168,6 @@
    ]
   },
   {
-   "palabras": [
-    "shopping"
-   ],
-   "rubros": [],
-   "dias": [],
-   "banco": "Zeta Banco",
-   "claveBanco": "zeta",
-   "id": "zeta-black-shopping",
-   "comercio": "Black Shopping Weekend",
-   "logo": "BS",
-   "tipo": "cuotas",
-   "valor": "12x",
-   "detalle": "en los shoppings adheridos, 27 al 29 de noviembre",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-29",
-   "cuando": "27 al 29 de noviembre",
-   "claro": "Hasta 12 cuotas sin intereses con tu tarjeta de crédito Zeta en los comercios adheridos al Black Shopping Weekend.",
-   "evento": "black-friday-2026",
-   "comercios": [
-    {
-     "nombre": "Mariscal",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Del Sol",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Mariano",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Paseo La Galeria",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "San Lorenzo Shopping",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Pinedo",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Mall Excelsior",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Villa Morra",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Multiplaza",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Fuente Shopping",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "1811",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Century Plaza",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Via Allegra",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Paseo Alameda",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Plaza Madero",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Costanera",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Plaza Norte",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Shopping Dubai",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Distrito Perseverancia",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Estacion Los Jardines",
-     "valor": "12 cuotas"
-    }
-   ]
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "VD",
-   "palabras": [],
-   "rubros": [
-    "supermercado"
-   ],
-   "id": "atlas-super-viernes",
-   "comercio": "Viernes de Supermercados",
-   "tipo": "reintegro",
-   "valor": "15%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "Signature",
-      "Black"
-     ],
-     "valor": "20%"
-    }
-   ],
-   "detalle": "Superseis, Stock, Real, Los Jardines y súper del interior",
-   "dias": [
-    5
-   ],
-   "cuando": "Viernes",
-   "claro": "15% de reintegro con Clásica y Oro, 20% con Infinite, Signature o Black. También vale comprando online en superseis.com.py, stock.com.py y realonline.com.py.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Superseis",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Stock",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Real",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Los Jardines",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Beef Shop",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Box Mayorista",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Ara",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Campo 9",
-     "valor": "15%"
-    },
-    {
-     "nombre": "La Sirenita",
-     "valor": "15%"
-    },
-    {
-     "nombre": "La Familia",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Urutau",
-     "valor": "15%"
-    },
-    {
-     "nombre": "La Canasta",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Emanuel",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Fernheim",
-     "valor": "15%"
-    },
-    {
-     "nombre": "El Cacique",
-     "valor": "15%"
-    },
-    {
-     "nombre": "San Cayetano",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Fabiano",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Tres Hermanos",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Lider",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Predileto",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Tambo Verde",
-     "valor": "15%"
-    },
-    {
-     "nombre": "Hipermercado 99",
-     "valor": "15%"
-    }
-   ]
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "BE",
-   "palabras": [
-    "biggie express",
-    "biggie"
-   ],
-   "rubros": [],
-   "id": "atlas-biggie-15",
-   "comercio": "Biggie Express",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "Signature",
-      "Black"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "el 15 de cada mes",
-   "dias": [],
-   "diasMes": [
-    15,
-    15
-   ],
-   "cuando": "El 15 de cada mes",
-   "claro": "Solo el día 15: 20% de reintegro con Clásica y Oro, 25% con Infinite, Signature o Black.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "BM",
-   "palabras": [
-    "box mayorista",
-    "box"
-   ],
-   "rubros": [],
-   "id": "atlas-box",
-   "comercio": "Box Mayorista (Minga Guazú y CDE)",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "detalle": "el tercer lunes del mes, con todas las tarjetas",
-   "dias": [
-    1
-   ],
-   "semanaMes": 3,
-   "cuando": "Tercer lunes del mes",
-   "claro": "Solo en las sucursales de Minga Guazú y CDE San José.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "GV",
-   "palabras": [
-    "gran via"
-   ],
-   "rubros": [],
-   "id": "atlas-gran-via",
-   "comercio": "Gran Vía (Zona Este)",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "detalle": "el tercer miércoles del mes",
-   "dias": [
-    3
-   ],
-   "semanaMes": 3,
-   "cuando": "Tercer miércoles del mes",
-   "claro": "Solo en las sucursales de la Zona Este.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "DE",
-   "palabras": [
-    "delimarket",
-    "deli market"
-   ],
-   "rubros": [],
-   "id": "atlas-delimarket",
-   "comercio": "Delimarket",
-   "tipo": "reintegro",
-   "valor": "15%",
-   "soloTarjetas": [
-    "delSol"
-   ],
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "delSol Signature"
-     ],
-     "valor": "20%"
-    }
-   ],
-   "detalle": "solo tarjetas delSol Atlas",
-   "dias": [
-    6
-   ],
-   "cuando": "Sábados",
-   "claro": "Con delSol Atlas Clásica 15%, con delSol Atlas Signature 20%.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "ME",
-   "palabras": [],
-   "rubros": [
-    "ropa"
-   ],
-   "id": "atlas-mariscal",
-   "comercio": "Miércoles en Shopping Mariscal",
-   "tipo": "descuento",
-   "valor": "20%",
-   "detalle": "en caja + 3 cuotas en más de 40 locales",
-   "dias": [
-    3
-   ],
-   "cuando": "Miércoles",
-   "claro": "20% de descuento en caja y hasta 3 cuotas sin intereses en los locales adheridos de Shopping Mariscal. El miércoles 18/11 (Miércoles Atlas Plus) sumás 10% de reintegro pagando con QR.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Maestro",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Raphaella Booz",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Albertina",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Eneache",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Denoir",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Champs Elysees",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Nasa Jeans",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Aeropostale",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Martel",
-     "valor": "20%"
-    },
-    {
-     "nombre": "American Look",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Daniel Cassin",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Nice",
-     "valor": "20%"
-    },
-    {
-     "nombre": "New Balance",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Timberland",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Eurekakids",
-     "valor": "20%"
-    },
-    {
-     "nombre": "CAT",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Parfois",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Isadora",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Optica Carron",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Match",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Puma",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Sport House",
-     "valor": "20%"
-    },
-    {
-     "nombre": "TL Sports",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Patrol",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Skechers",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Odette",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Armele",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Indio",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Discovery",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Rondina",
-     "valor": "20%"
-    },
-    {
-     "nombre": "O Boticario",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Outdoors",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Alemania Cell",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Optica Vision",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Compu Market",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Maybelline",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Kerastase",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Havaianas",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Josefina",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Prune",
-     "valor": "20%",
-     "nota": "+12 cuotas"
-    },
-    {
-     "nombre": "Nueva Americana",
-     "valor": "20%",
-     "nota": "+12 cuotas"
-    },
-    {
-     "nombre": "Veronica Torres",
-     "valor": "10%",
-     "nota": "+3 cuotas"
-    }
-   ]
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "VY",
-   "palabras": [],
-   "rubros": [
-    "restaurante"
-   ],
-   "id": "atlas-gastro",
-   "comercio": "Viernes y sábados gastronómicos",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "Signature",
-      "Black"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "Almacén de Sushi, Mon Amour, Tía Laura, Grosso y más",
-   "dias": [
-    5,
-    6
-   ],
-   "cuando": "Viernes y sábados",
-   "claro": "20% de reintegro con Clásica y Oro, 25% con Infinite, Signature o Black. También en restaurantes de CDE, Encarnación, Concepción y otras ciudades.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Almacen de Sushi",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Mon Amour",
-     "valor": "20%"
-    },
-    {
-     "nombre": "La Tarantella",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Tia Laura",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Grosso",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Bellini",
-     "valor": "20%"
-    },
-    {
-     "nombre": "San Telmo",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Pizzart",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Distrito Brewing",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Oima Cafe",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Cafe Amore",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Novo Rodeio",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Portobello",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Milord",
-     "valor": "20%"
-    },
-    {
-     "nombre": "La Fabril",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Green Park",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Victoria Fast Food",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Que Barbaro",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Elite Foods",
-     "valor": "20%"
-    },
-    {
-     "nombre": "El Griego",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Drei",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Lola Kafe",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Tomatino",
-     "valor": "20%"
-    },
-    {
-     "nombre": "El Artesano",
-     "valor": "20%"
-    },
-    {
-     "nombre": "El Costillon",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Fogao Mineiro",
-     "valor": "20%"
-    },
-    {
-     "nombre": "La Carreta",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Mansion Irigoyen",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Mc Ardom",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Olivo",
-     "valor": "20%"
-    },
-    {
-     "nombre": "La Madame",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Amistad",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Guadalupe",
-     "valor": "20%"
-    },
-    {
-     "nombre": "El Chino",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Geisha",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Andalucia",
-     "valor": "20%"
-    },
-    {
-     "nombre": "La Carolina",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Point Grill",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Casa Italian",
-     "valor": "20%"
-    },
-    {
-     "nombre": "It Sushi",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Paradiso",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Alff",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Scala",
-     "valor": "20%"
-    }
-   ]
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "LF",
-   "palabras": [
-    "la faena",
-    "kaiseki"
-   ],
-   "rubros": [],
-   "id": "atlas-faena-kaiseki",
-   "comercio": "La Faena y Kaiseki",
-   "tipo": "reintegro",
-   "valor": "25%",
-   "soloTarjetas": [
-    "Infinite",
-    "Signature",
-    "Black"
-   ],
-   "detalle": "solo Infinite, Signature y Black",
-   "dias": [
-    5,
-    6
-   ],
-   "cuando": "Viernes y sábados",
-   "claro": "Con Infinite, Signature o Black te devuelven 25%. La guía no aclara bien el día: confirmá en las bases antes de ir.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "GM",
-   "palabras": [],
-   "rubros": [],
-   "id": "atlas-gastro-mariscal",
-   "comercio": "Gastro Mariscal y Agroshopping",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "detalle": "patio de comidas de Mariscal y stands de Agroshopping",
-   "dias": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "cuando": "Según el lugar",
-   "claro": "Gastro Mariscal de lunes a viernes; Agroshopping los martes en los stands adheridos.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Gastro Mariscal",
-     "valor": "20%",
-     "nota": "lunes a viernes"
-    },
-    {
-     "nombre": "Agroshopping",
-     "valor": "20%",
-     "dias": [
-      2
-     ],
-     "nota": "martes, stands adheridos"
-    }
-   ]
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "DD",
-   "palabras": [
-    "delicias de juju",
-    "juju"
-   ],
-   "rubros": [],
-   "id": "atlas-delicias-juju",
-   "comercio": "Delicias de Juju",
-   "tipo": "reintegro",
-   "valor": "25%",
-   "soloTarjetas": [
-    "Infinite",
-    "delSol Signature",
-    "Black"
-   ],
-   "detalle": "solo Infinite, Signature delSol y Black",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Comida libanesa: 25% de reintegro todos los días con Infinite, Signature delSol o Black.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "SD",
-   "palabras": [],
-   "rubros": [],
-   "id": "atlas-peluquerias",
-   "comercio": "Sábado de Spa y Peluquerías",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "Signature",
-      "Black"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "Asunción, CDE y Encarnación",
-   "dias": [
-    6
-   ],
-   "cuando": "Sábados",
-   "claro": "20% con Clásica y Oro, 25% con Infinite, Signature o Black. La Pelu y Bucci solo con Infinite, Signature o Black.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "La Guarida",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Ava",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Carolina Zarate",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Silana",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Bomo",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Raio Bemba",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Andrea",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Chill Club",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Diana Apodaca",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Carmelitas",
-     "valor": "20%"
-    },
-    {
-     "nombre": "La Pelu",
-     "valor": "25%",
-     "nota": "solo Infinite, Signature y Black"
-    },
-    {
-     "nombre": "Bucci",
-     "valor": "25%",
-     "nota": "solo Infinite, Signature y Black"
-    }
-   ]
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "MD",
-   "palabras": [],
-   "rubros": [
-    "combustible"
-   ],
-   "id": "atlas-combustible",
-   "comercio": "Martes de Combustible",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "Signature",
-      "Black"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "Petrobras Premmia, Petrosur, Energy y Copetrol",
-   "dias": [
-    2
-   ],
-   "cuando": "Martes",
-   "claro": "20% con Oro y Clásica, 25% con Infinite, Signature o Black, en estaciones adheridas. En Petrobras, solo pagando desde la app Premmia.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Petrobras",
-     "valor": "20%",
-     "nota": "solo desde la app Premmia"
-    },
-    {
-     "nombre": "Premmia",
-     "valor": "20%",
-     "nota": "solo desde la app Premmia"
-    },
-    {
-     "nombre": "Petrosur",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Energy",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Copetrol",
-     "valor": "20%"
-    }
-   ]
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "BF",
-   "palabras": [
-    "biggie farma"
-   ],
-   "rubros": [],
-   "id": "atlas-biggie-farma",
-   "comercio": "Biggie Farma",
-   "tipo": "descuento",
-   "valor": "20% + 10%",
-   "detalle": "20% en caja + 10% de reintegro",
-   "dias": [
-    1
-   ],
-   "cuando": "Lunes",
-   "claro": "Te descuentan 20% al pagar y después te devuelven 10% más en el extracto.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "MA",
-   "palabras": [
-    "martiderm"
-   ],
-   "rubros": [],
-   "id": "atlas-martiderm",
-   "comercio": "Martiderm",
-   "tipo": "descuento",
-   "valor": "20%",
-   "detalle": "en caja + 3 cuotas, el último jueves del mes",
-   "dias": [
-    4
-   ],
-   "ultimaSemana": true,
-   "cuando": "Último jueves del mes",
-   "claro": "Solo el último jueves de cada mes: 20% en caja y hasta 3 cuotas.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "pago": "Pagando con QR desde la app de Atlas.",
-   "logo": "SF",
-   "palabras": [
-    "sfera"
-   ],
-   "rubros": [],
-   "id": "atlas-sfera",
-   "comercio": "Sfera",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "detalle": "pagando con QR + 12 cuotas",
-   "dias": [
-    6
-   ],
-   "cuando": "Sábados",
-   "claro": "20% de reintegro pagando con QR y hasta 12 cuotas sin intereses. Distrito Perseverancia.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "FD",
-   "palabras": [],
-   "rubros": [],
-   "id": "atlas-21-22-nov",
-   "comercio": "Fin de semana 21 y 22 de noviembre",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "Signature",
-      "Black"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "Mango, Springfield, ISDIN, O Boticário y más + 12 cuotas",
-   "dias": [
-    6,
-    0
-   ],
-   "desde": "2026-11-21",
-   "hasta": "2026-11-22",
-   "cuando": "Sábado 21 y domingo 22 de noviembre",
-   "claro": "20% con Clásica y Oro, 25% con Infinite, Signature o Black, más 12 cuotas sin intereses.",
-   "comercios": [
-    {
-     "nombre": "Springfield",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Pedro del Hierro",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Women secret",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Jack Jones",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Mango",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Cortefiel",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Forever 21",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Isdin",
-     "valor": "20%"
-    },
-    {
-     "nombre": "O Boticario",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Champs Elysees",
-     "valor": "20%"
-    }
-   ]
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "NA",
-   "palabras": [
-    "nueva americana"
-   ],
-   "rubros": [],
-   "id": "atlas-nueva-americana",
-   "comercio": "Nueva Americana",
-   "tipo": "descuento",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "Signature",
-      "Black"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "12 y 13 de noviembre + 12 cuotas",
-   "dias": [],
-   "desde": "2026-11-12",
-   "hasta": "2026-11-13",
-   "cuando": "12 y 13 de noviembre",
-   "claro": "Descuento en caja: 20% con Oro y Clásica, 25% con Infinite, Signature o Black, más 12 cuotas sin intereses."
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "PA",
-   "palabras": [
-    "parfois"
-   ],
-   "rubros": [],
-   "id": "atlas-parfois",
-   "comercio": "Parfois",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "Signature",
-      "Black"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "del 12 al 15 de noviembre + 6 cuotas",
-   "dias": [],
-   "desde": "2026-11-12",
-   "hasta": "2026-11-15",
-   "cuando": "Del 12 al 15 de noviembre",
-   "claro": "20% con Clásica y Oro, 25% con Infinite, Signature o Black, más 6 cuotas sin intereses."
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "SU",
-   "palabras": [
-    "suenolar"
-   ],
-   "rubros": [],
-   "id": "atlas-suenolar",
-   "comercio": "Sueñolar",
-   "tipo": "descuento",
-   "valor": "Hasta 50%",
-   "detalle": "en caja + hasta 18 cuotas y una alfombra de regalo",
-   "dias": [],
-   "desde": "2026-11-16",
-   "hasta": "2026-11-30",
-   "cuando": "Del 16 al 30 de noviembre",
-   "claro": "Hasta 50% de descuento en caja, hasta 18 cuotas sin intereses y te regalan una alfombra."
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "DM",
-   "palabras": [],
-   "rubros": [],
-   "id": "atlas-hogar-fechas",
-   "comercio": "DG Market, Boutique y Spinelli",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Infinite",
-      "Signature",
-      "Black"
-     ],
-     "valor": "25%"
-    }
-   ],
-   "detalle": "fechas puntuales de noviembre",
-   "dias": [],
-   "desde": "2026-11-16",
-   "hasta": "2026-11-29",
-   "cuando": "Según el comercio",
-   "claro": "DG Market del 16 al 18, Spinelli del 26 al 29 (20% + 12 cuotas con todas las tarjetas) y Boutique el 28 y 29 de noviembre.",
-   "comercios": [
-    {
-     "nombre": "DG Market",
-     "valor": "20%",
-     "nota": "16 al 18 de noviembre",
-     "hasta": "2026-11-18"
-    },
-    {
-     "nombre": "Spinelli",
-     "valor": "20%",
-     "nota": "26 al 29 de noviembre · +12 cuotas"
-    },
-    {
-     "nombre": "Boutique",
-     "valor": "20%",
-     "nota": "28 y 29 de noviembre"
-    }
-   ]
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "BS",
-   "palabras": [
-    "shopping",
-    "paseo la galeria",
-    "multiplaza",
-    "pinedo"
-   ],
-   "rubros": [],
-   "id": "atlas-black-shopping",
-   "comercio": "Black Shopping Weekend",
-   "tipo": "cuotas",
-   "valor": "10x",
-   "detalle": "en los shoppings del país, 27 al 29 de noviembre",
-   "dias": [],
-   "desde": "2026-11-27",
-   "hasta": "2026-11-29",
-   "cuando": "27 al 29 de noviembre",
-   "claro": "Hasta 10 cuotas sin intereses en Mariscal, Paseo La Galería, Pinedo, Villa Morra, Multiplaza y más. Con delSol Atlas, además 10% de reintegro en los locales adheridos del Shopping del Sol.",
-   "evento": "black-friday-2026"
-  },
-  {
-   "banco": "Banco Atlas",
-   "claveBanco": "atlas",
-   "logo": "CS",
-   "palabras": [],
-   "rubros": [
-    "tecnologia"
-   ],
-   "id": "atlas-cuotas",
-   "comercio": "Cuotas sin intereses",
-   "tipo": "cuotas",
-   "valor": "Hasta 18x",
-   "detalle": "viajes, hogar, autos, tecnología y educación",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 12 cuotas en mueblerías, pinturerías, ferreterías, talleres, cubiertas, electrónica, electrodomésticos, universidades, anualidad escolar y municipalidades adheridas. 18 cuotas en Atlas Viajes. Sin intereses solo si pagás el total del resumen cada mes.",
-   "todoElRubro": true,
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Atlas Viajes",
-     "valor": "18 cuotas",
-     "nota": "operado por Boarding Pass"
-    },
-    {
-     "nombre": "Assist Card",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Agencia de viajes",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Aerolinea",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Personal",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "ABC",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "H&M",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Del Sol",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Municipalidad",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Colegio",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Universidad",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Ferreteria",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Taller",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Cubiertas",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Repuestos",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Muebleria",
-     "valor": "12 cuotas"
-    },
-    {
-     "nombre": "Pintureria",
-     "valor": "12 cuotas"
-    }
-   ]
-  },
-  {
    "banco": "Banco Familiar",
    "claveBanco": "familiar",
    "logo": "SA",
@@ -8550,7 +6186,7 @@
    "cuando": "Viernes",
    "claro": "Te devuelven 20% en el extracto con todas las tarjetas de crédito Familiar, en los súper de la lista.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Superseis",
@@ -8608,6 +6244,11 @@
      "nombre": "La Canasta",
      "valor": "20%",
      "nota": "Concepción"
+    },
+    {
+     "nombre": "SD Supermercado",
+     "valor": "20%",
+     "nota": "San Pedro"
     }
    ]
   },
@@ -8632,7 +6273,7 @@
    "cuando": "Lunes",
    "claro": "Te devuelven 20% en el extracto con todas las tarjetas de crédito Familiar.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -8664,7 +6305,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -8691,7 +6332,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -8712,7 +6353,7 @@
    "cuando": "Viernes",
    "claro": "Te devuelven 30% en el extracto con todas las tarjetas de crédito Familiar. Locales de Guairá.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -8731,7 +6372,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 12 cuotas sin intereses con todas las tarjetas. Sin intereses solo si pagás el total del resumen cada mes.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -8759,7 +6400,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -8780,7 +6421,7 @@
    "cuando": "Martes",
    "claro": "Te devuelven 20% en el extracto con todas las tarjetas. Petropar solo en Capitán Miranda, Enex en Horqueta y Petromax en Kokue Poty y Campo 9.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Copetrol",
@@ -8824,7 +6465,7 @@
    "cuando": "Todos los días",
    "claro": "20% de descuento en caja y hasta 12 cuotas sin intereses, con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -8841,7 +6482,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 12 cuotas sin intereses en las marcas de la lista, con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Rieder",
@@ -8992,7 +6633,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Burger King",
@@ -9036,7 +6677,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Tía Laura",
@@ -9119,7 +6760,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Bar San Miguel",
@@ -9208,6 +6849,10 @@
     {
      "nombre": "Shangri-la",
      "valor": "20%"
+    },
+    {
+     "nombre": "Carácter Sagrado",
+     "valor": "20%"
     }
    ]
   },
@@ -9239,7 +6884,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "El Harinero",
@@ -9396,7 +7041,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Bellini",
@@ -9658,7 +7303,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Pizza Hut",
@@ -9733,7 +7378,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -9760,7 +7405,7 @@
    "cuando": "Lunes a viernes",
    "claro": "Te devuelven 20% en el extracto con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -9781,7 +7426,7 @@
    "cuando": "Jueves",
    "claro": "Te devuelven 20% en el extracto con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -9813,7 +7458,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Shopping Lion",
@@ -9877,7 +7522,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Nike",
@@ -10057,7 +7702,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Champs Elysées",
@@ -10196,7 +7841,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Forever 21",
@@ -10247,7 +7892,7 @@
    "cuando": "Miércoles",
    "claro": "Te devuelven 20% en el extracto con todas las tarjetas, en las tiendas de la lista.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Liberato",
@@ -10315,7 +7960,7 @@
    "cuando": "Miércoles",
    "claro": "Hasta 30%: 20% de reintegro en el extracto y 10% de descuento en caja, y hasta 10 cuotas sin intereses.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10336,7 +7981,7 @@
    "cuando": "Jueves",
    "claro": "Hasta 30%: 20% de reintegro en el extracto y 10% de descuento en caja, y hasta 10 cuotas sin intereses.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10357,7 +8002,7 @@
    "cuando": "Miércoles",
    "claro": "Hasta 20% de descuento y 20% de reintegro. Además, 24 cuotas con Platinum y Oro, 12 con Clásica.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10374,7 +8019,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 12 cuotas sin intereses con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Allure Dental",
@@ -10410,7 +8055,7 @@
    "cuando": "Lunes",
    "claro": "Hasta 20% de descuento en caja y 15% de reintegro en el extracto, y hasta 10 cuotas sin intereses. En Farmatitu el descuento llega a 35%.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Farmacenter",
@@ -10456,7 +8101,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 24 cuotas sin intereses con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10480,7 +8125,7 @@
     "Platinum"
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "AVA",
@@ -10574,7 +8219,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Hydro Clean",
@@ -10633,7 +8278,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 12 cuotas sin intereses con todas las tarjetas, en los comercios de la lista.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Anjos",
@@ -10751,7 +8396,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 18 cuotas sin intereses con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10770,7 +8415,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 10 cuotas sin intereses con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10793,7 +8438,7 @@
    "cuando": "Viernes",
    "claro": "15% de reintegro en el extracto y hasta 24 cuotas sin intereses. Local de Itapúa.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10812,7 +8457,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 25% de descuento en caja en combos promocionales y 12 cuotas sin intereses.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10831,7 +8476,7 @@
    "cuando": "Todos los días",
    "claro": "20% de reintegro en el extracto y hasta 10 cuotas sin intereses. Concepción.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10853,7 +8498,7 @@
    "claro": "Solo el último viernes del mes: 20% de reintegro y hasta 24 cuotas con Platinum y Oro (12 con Clásica).",
    "ultimaSemana": true,
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10874,7 +8519,7 @@
    "cuando": "Miércoles",
    "claro": "10% de descuento al pagar y hasta 30% de reintegro en el extracto. Hasta 24 cuotas con Oro y Platinum, 12 con Clásica.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10904,7 +8549,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -10930,7 +8575,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Factoría Hotel",
@@ -11039,7 +8684,7 @@
    "cuando": "Jueves",
    "claro": "Te devuelven 50% en el extracto con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -11058,7 +8703,7 @@
    "cuando": "Todos los días",
    "claro": "Te devuelven 50% en el extracto con todas las tarjetas. Pilar, Ñeembucú.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -11078,7 +8723,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 12 cuotas sin intereses con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -11106,7 +8751,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Banco Familiar",
@@ -11125,952 +8770,7 @@
    "cuando": "Todos los días",
    "claro": "10% de descuento en caja y hasta 10 cuotas sin intereses, con todas las tarjetas.",
    "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "palabras": [],
-   "rubros": [
-    "restaurante"
-   ],
-   "dias": [],
-   "banco": "Banco Familiar",
-   "claveBanco": "familiar",
-   "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "id": "fam-mariscal-musica",
-   "comercio": "Mariscal Música",
-   "logo": "MM",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "DJ set en Plaza Mariscal · solo hoy",
-   "desde": "2026-11-25",
-   "hasta": "2026-11-25",
-   "cuando": "Miércoles 25 de noviembre, desde las 18:30",
-   "claro": "Hasta 25% de reintegro con tus tarjetas de crédito Familiar en los locales gastronómicos de Barrio Mariscal adheridos.",
-   "comercios": [
-    {
-     "nombre": "Paris",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Club Estirado",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Sicilia",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Porchetta",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Arepas",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Bernardino",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Koggi",
-     "valor": "Hasta 25%"
-    }
-   ]
-  },
-  {
-   "palabras": [
-    "bellissima"
-   ],
-   "rubros": [],
-   "dias": [],
-   "banco": "Banco Familiar",
-   "claveBanco": "familiar",
-   "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-   "id": "fam-bellissima",
-   "comercio": "Bellissima",
-   "logo": "BE",
-   "tipo": "cuotas",
-   "valor": "Hasta 12x",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Platinum"
-     ],
-     "valor": "Hasta 24x"
-    }
-   ],
-   "detalle": "hasta 24 cuotas sin intereses",
-   "cuando": "Todos los días",
-   "claro": "Hasta 24 cuotas sin intereses con Platinum y hasta 12 con Oro y Clásica.",
-   "hasta": "2026-11-30"
-  },
-  {
-   "banco": "BNF",
-   "claveBanco": "bnf",
-   "logo": "SA",
-   "palabras": [],
-   "rubros": [
-    "supermercado"
-   ],
-   "id": "bnf-super",
-   "comercio": "Supermercados adheridos",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "detalle": "Superseis, Luisito, Casa Paraná, Gran Vía y más",
-   "dias": [
-    4
-   ],
-   "cuando": "Jueves",
-   "claro": "20% con Visa Clásica y 30% con Oro y Platino. Vuelve en el extracto en hasta 10 días hábiles.",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Oro",
-      "Platin"
-     ],
-     "valor": "30%"
-    }
-   ],
-   "tope": "Reintegro de hasta ₲ 200.000 por mes con Clásica · ₲ 450.000 con Oro y Platino",
-   "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
-   "hasta": "2026-11-26",
-   "comercios": [
-    {
-     "nombre": "Superseis",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Superseis Express",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Luisito",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Casa Paraná",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Los Jardines",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Delimarket",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Cadena Real",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Gran Vía",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Casa Yasy",
-     "valor": "20%",
-     "nota": "Concepción"
-    },
-    {
-     "nombre": "Multi Carnes",
-     "valor": "20%",
-     "nota": "Concepción"
-    },
-    {
-     "nombre": "Cardoso",
-     "valor": "20%",
-     "nota": "Santa Rita"
-    },
-    {
-     "nombre": "A Punto",
-     "valor": "20%",
-     "nota": "Caaguazú"
-    },
-    {
-     "nombre": "Comercial Elena",
-     "valor": "20%",
-     "nota": "Coronel Oviedo"
-    },
-    {
-     "nombre": "Super Santa Rosa",
-     "valor": "20%",
-     "nota": "San Pedro"
-    },
-    {
-     "nombre": "Gran Avenida",
-     "valor": "20%",
-     "nota": "Concepción"
-    },
-    {
-     "nombre": "S&M",
-     "valor": "20%",
-     "nota": "Concepción"
-    },
-    {
-     "nombre": "Comercial Armin",
-     "valor": "20%",
-     "nota": "Itapúa"
-    },
-    {
-     "nombre": "Kingo",
-     "valor": "20%"
-    },
-    {
-     "nombre": "PLUB",
-     "valor": "20%",
-     "nota": "en la app"
-    }
-   ]
-  },
-  {
-   "banco": "BNF",
-   "claveBanco": "bnf",
-   "logo": "MA",
-   "palabras": [],
-   "rubros": [
-    "supermercado"
-   ],
-   "id": "bnf-mayoristas",
-   "comercio": "Mayoristas",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "detalle": "Box Mayorista, El Ahorrazo, Casa Grütter y Aho Aho",
-   "dias": [
-    6
-   ],
-   "cuando": "Sábados",
-   "claro": "20% con Visa Clásica y 30% con Oro y Platino. Vuelve en el extracto en hasta 10 días hábiles.",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Oro",
-      "Platin"
-     ],
-     "valor": "30%"
-    }
-   ],
-   "tope": "Reintegro de hasta ₲ 200.000 por mes con Clásica · ₲ 600.000 con Oro y Platino",
-   "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
-   "hasta": "2026-11-28",
-   "comercios": [
-    {
-     "nombre": "Box Mayorista",
-     "valor": "20%"
-    },
-    {
-     "nombre": "El Ahorrazo",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Aho Aho",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Casa Grütter",
-     "valor": "20%"
-    }
-   ]
-  },
-  {
-   "banco": "BNF",
-   "claveBanco": "bnf",
-   "logo": "FR",
-   "palabras": [],
-   "rubros": [],
-   "id": "bnf-frigorificos",
-   "comercio": "Frigoríficos",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "detalle": "Chortitzer y Pollos Don Juan",
-   "dias": [
-    5
-   ],
-   "cuando": "Viernes",
-   "claro": "20% con Visa Clásica y 30% con Oro y Platino, en los salones de Cooperativa Chortitzer y Pollos Don Juan.",
-   "porTarjeta": [
-    {
-     "tarjetas": [
-      "Oro",
-      "Platin"
-     ],
-     "valor": "30%"
-    }
-   ],
-   "tope": "Reintegro de hasta ₲ 200.000 por mes con Clásica · ₲ 300.000 con Oro y Platino",
-   "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
-   "hasta": "2026-11-27",
-   "comercios": [
-    {
-     "nombre": "Chortitzer",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Pollos Don Juan",
-     "valor": "20%"
-    }
-   ]
-  },
-  {
-   "banco": "BNF",
-   "claveBanco": "bnf",
-   "logo": "FA",
-   "palabras": [],
-   "rubros": [
-    "farmacia"
-   ],
-   "id": "bnf-farmacias",
-   "comercio": "Farmacias adheridas",
-   "tipo": "reintegro",
-   "valor": "10%",
-   "detalle": "Catedral, Vicente Scavone, Farmacenter y más",
-   "dias": [
-    1
-   ],
-   "cuando": "Lunes",
-   "claro": "10% de reintegro con todas las Visa BNF. Vuelve en el extracto en hasta 10 días hábiles.",
-   "tope": "Reintegro de hasta ₲ 100.000 por mes",
-   "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Catedral",
-     "valor": "10%"
-    },
-    {
-     "nombre": "Vicente Scavone",
-     "valor": "10%"
-    },
-    {
-     "nombre": "Farmacenter",
-     "valor": "10%"
-    },
-    {
-     "nombre": "Asismed",
-     "valor": "10%"
-    },
-    {
-     "nombre": "Farma Koke",
-     "valor": "10%"
-    },
-    {
-     "nombre": "Santa Victoria",
-     "valor": "10%"
-    }
-   ]
-  },
-  {
-   "banco": "BNF",
-   "claveBanco": "bnf",
-   "logo": "ED",
-   "palabras": [],
-   "rubros": [
-    "combustible"
-   ],
-   "id": "bnf-combustible",
-   "comercio": "Estaciones de servicio",
-   "tipo": "reintegro",
-   "valor": "20%",
-   "detalle": "Puma, Copetrol, Compasa, Petrochaco y 3MG",
-   "dias": [
-    3
-   ],
-   "cuando": "Miércoles",
-   "claro": "20% de reintegro con todas las Visa BNF. Vuelve en el extracto en hasta 10 días hábiles.",
-   "tope": "Reintegro de hasta ₲ 200.000 por mes",
-   "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
-   "hasta": "2026-11-25",
-   "comercios": [
-    {
-     "nombre": "Puma",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Copetrol",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Compasa",
-     "valor": "20%"
-    },
-    {
-     "nombre": "Petrochaco",
-     "valor": "20%"
-    },
-    {
-     "nombre": "3MG",
-     "valor": "20%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "TD",
-   "palabras": [],
-   "rubros": [
-    "ropa"
-   ],
-   "id": "itf-moda",
-   "comercio": "Tiendas de moda",
-   "tipo": "reintegro",
-   "valor": "Hasta 30%",
-   "detalle": "+ hasta 6 cuotas",
-   "dias": [],
-   "cuando": "Según el local",
-   "claro": "Hasta 30% de reintegro y hasta 6 cuotas sin intereses. Varias marcas solo los viernes; el porcentaje exacto depende del local.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Outdoors",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Cole Haan",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Jeep",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "CAT",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Crocs",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Guess",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Merrell",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Timberland",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "New Balance",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "My Shuzz",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Meta Sports",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Meta Kids",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "De Marie",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Nike",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "360",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Vans",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "FC Lab",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Adidas",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Academy",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Rookie",
-     "valor": "Hasta 30%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Cerogrado",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Jeans Outlet",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Baco",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Todo x Kilo",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "María José",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Brave",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Evolutions Jeans",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Dascool",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Kavara",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Top Tenis",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Xtrail",
-     "valor": "Hasta 30%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "GA",
-   "palabras": [],
-   "rubros": [
-    "restaurante"
-   ],
-   "id": "itf-gastro",
-   "comercio": "Gastronomía",
-   "tipo": "reintegro",
-   "valor": "Hasta 30%",
-   "detalle": "",
-   "dias": [],
-   "cuando": "Según el local",
-   "claro": "Hasta 30% de reintegro. La mayoría todos los días; Urbano Café y Subway de viernes a domingo.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Sammys Pizza",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "El Club de los Condenados",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "La Tarantella",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Pasta Box",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Mr. Chow",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Pizza Hut",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "KFC",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "El Estribo",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "El Morado",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Tía Laura",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Burger King",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "McDonald's",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Warlons",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Urbano Café",
-     "valor": "Hasta 30%",
-     "dias": [
-      5,
-      6,
-      0
-     ]
-    },
-    {
-     "nombre": "Subway",
-     "valor": "Hasta 30%",
-     "dias": [
-      5,
-      6,
-      0
-     ]
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "SO",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-sommiers",
-   "comercio": "Sommiers",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "+ hasta 18 cuotas",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 25% de reintegro y hasta 18 cuotas sin intereses.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Koala",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Paraná Hogar",
-     "valor": "Hasta 25%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "EY",
-   "palabras": [],
-   "rubros": [
-    "tecnologia"
-   ],
-   "id": "itf-tecno",
-   "comercio": "Electrónica y electrodomésticos",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "+ hasta 24 cuotas",
-   "dias": [],
-   "cuando": "Según el local",
-   "claro": "Hasta 25% de reintegro y hasta 24 cuotas sin intereses. Comfort House solo jueves; Music Hall miércoles y viernes.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Cellshop",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Universo",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Alfatec",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Visuar",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Compulandia",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Nissei",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Central Shop",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Genz",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Bristol",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Inverfin",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Electroban",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Comfort House",
-     "valor": "Hasta 25%",
-     "dias": [
-      4
-     ]
-    },
-    {
-     "nombre": "Music Hall",
-     "valor": "Hasta 25%",
-     "dias": [
-      3,
-      5
-     ]
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "SU",
-   "palabras": [],
-   "rubros": [
-    "supermercado"
-   ],
-   "id": "itf-super",
-   "comercio": "Supermercados",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "Archi, Grato, D&C, Fortis y Punto Carne",
-   "dias": [],
-   "cuando": "Según el local",
-   "claro": "Hasta 25% de reintegro y hasta 12 cuotas sin intereses. Archi y Grato los miércoles, D&C los viernes, Fortis los sábados y Punto Carne todos los días.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Archi",
-     "valor": "Hasta 25%",
-     "dias": [
-      3
-     ]
-    },
-    {
-     "nombre": "Grato",
-     "valor": "Hasta 25%",
-     "dias": [
-      3
-     ]
-    },
-    {
-     "nombre": "D&C",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Fortis",
-     "valor": "Hasta 25%",
-     "dias": [
-      6
-     ]
-    },
-    {
-     "nombre": "Punto Carne",
-     "valor": "Hasta 25%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "SY",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-tiendas",
-   "comercio": "Shoppings y tiendas",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "+ hasta 24 cuotas",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 25% de reintegro y hasta 24 cuotas sin intereses.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Shopping China",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Casa Paraná",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Essen",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Colnago",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Gisele Stephanie",
-     "valor": "Hasta 25%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "JU",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-jugueterias",
-   "comercio": "Jugueterías",
-   "tipo": "reintegro",
-   "valor": "Hasta 30%",
-   "detalle": "+ hasta 12 cuotas",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 30% de reintegro y hasta 12 cuotas sin intereses.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "RockIt",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Me Encanta",
-     "valor": "Hasta 30%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "AU",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-automotor",
-   "comercio": "Automotrices",
-   "tipo": "cuotas",
-   "valor": "Hasta 18x",
-   "detalle": "",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 18 cuotas sin intereses.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Automaq",
-     "valor": "Hasta 18x"
-    },
-    {
-     "nombre": "Garden",
-     "valor": "Hasta 18x"
-    },
-    {
-     "nombre": "Chacomer",
-     "valor": "Hasta 18x"
-    },
-    {
-     "nombre": "Rios Repuestos",
-     "valor": "Hasta 18x"
-    },
-    {
-     "nombre": "Todo Cubiertas",
-     "valor": "Hasta 18x"
-    },
-    {
-     "nombre": "Acoparte",
-     "valor": "Hasta 18x"
-    },
-    {
-     "nombre": "Mecative",
-     "valor": "Hasta 18x"
-    }
-   ]
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Interfisa Banco",
@@ -12111,377 +8811,6 @@
     }
    ],
    "tope": "₲ 1.000.000 por mes"
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "CI",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-cinemark",
-   "comercio": "Cinemark",
-   "tipo": "reintegro",
-   "valor": "Hasta 35%",
-   "detalle": "",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 35% de reintegro en Cinemark.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Cinemark",
-     "valor": "Hasta 35%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "ÓP",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-optica",
-   "comercio": "Ópticas",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "+ hasta 18 cuotas",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 25% de reintegro y hasta 18 cuotas sin intereses.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Mylan Óptica",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Óptica Arar",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Óptica Carrón",
-     "valor": "Hasta 25%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "SY",
-   "palabras": [],
-   "rubros": [
-    "farmacia"
-   ],
-   "id": "itf-salud",
-   "comercio": "Salud y bienestar",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "+ hasta 24 cuotas",
-   "dias": [],
-   "cuando": "Según el local",
-   "claro": "Hasta 25% de reintegro y hasta 24 cuotas sin intereses. Farmatotal los viernes, Farmacias Energy los jueves y Vitalmed los miércoles.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Fitway",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Doctor Hair",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "VittaMED",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Eco Cosméticos",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Avanza Dental",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Andrés H. Arce",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Farmatotal",
-     "valor": "Hasta 25%",
-     "dias": [
-      5
-     ]
-    },
-    {
-     "nombre": "Farmacias Energy",
-     "valor": "Hasta 25%",
-     "dias": [
-      4
-     ]
-    },
-    {
-     "nombre": "Vitalmed",
-     "valor": "Hasta 25%",
-     "dias": [
-      3
-     ]
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "SY",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-spa",
-   "comercio": "Spa y peluquerías",
-   "tipo": "reintegro",
-   "valor": "Hasta 30%",
-   "detalle": "+ hasta 12 cuotas",
-   "dias": [],
-   "cuando": "Según el local",
-   "claro": "Hasta 30% de reintegro y hasta 12 cuotas sin intereses. Carolina Zárate solo viernes y sábados.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Diana Apodaca",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Tajos",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Adri Rolón",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Mimbi",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Namaste",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Derlis Zeballos",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Ikal",
-     "valor": "Hasta 30%"
-    },
-    {
-     "nombre": "Carolina Zárate",
-     "valor": "Hasta 30%",
-     "dias": [
-      5,
-      6
-     ]
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "ED",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-educacion",
-   "comercio": "Educación",
-   "tipo": "reintegro",
-   "valor": "Hasta 20%",
-   "detalle": "+ hasta 24 cuotas",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 20% de reintegro y hasta 24 cuotas sin intereses.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "CIMON",
-     "valor": "Hasta 20%"
-    },
-    {
-     "nombre": "Universidad del Pacífico",
-     "valor": "Hasta 20%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "LO",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-libreria",
-   "comercio": "La Obra",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "librería · + 12 cuotas",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 25% de reintegro y hasta 12 cuotas sin intereses.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "La Obra",
-     "valor": "Hasta 25%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "LS",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-hotel",
-   "comercio": "La Soñada",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "hotel · + 6 cuotas",
-   "dias": [
-    5,
-    6,
-    0
-   ],
-   "cuando": "Viernes a domingo",
-   "claro": "Hasta 25% de reintegro y hasta 6 cuotas sin intereses, de viernes a domingo.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "La Soñada",
-     "valor": "Hasta 25%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "FE",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-ferreterias",
-   "comercio": "Ferreterías",
-   "tipo": "reintegro",
-   "valor": "Hasta 25%",
-   "detalle": "+ hasta 18 cuotas",
-   "dias": [],
-   "cuando": "Según el local",
-   "claro": "Hasta 25% de reintegro y hasta 18 cuotas sin intereses. Santa Teresa, Ita Yvate, Galileo y Guairá Pisos solo los sábados.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Ferretería Santa Teresa",
-     "valor": "Hasta 25%",
-     "dias": [
-      6
-     ]
-    },
-    {
-     "nombre": "Ita Yvate",
-     "valor": "Hasta 25%",
-     "dias": [
-      6
-     ]
-    },
-    {
-     "nombre": "Ferretería Galileo",
-     "valor": "Hasta 25%",
-     "dias": [
-      6
-     ]
-    },
-    {
-     "nombre": "Guairá Pisos",
-     "valor": "Hasta 25%",
-     "dias": [
-      6
-     ]
-    },
-    {
-     "nombre": "Casa Pro",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Ferre Quinta",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Rural Center",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Casa do Gesso",
-     "valor": "Hasta 25%"
-    },
-    {
-     "nombre": "Ferretodo",
-     "valor": "Hasta 25%"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "AD",
-   "palabras": [],
-   "rubros": [],
-   "id": "itf-viajes",
-   "comercio": "Agencias de viajes",
-   "tipo": "cuotas",
-   "valor": "Hasta 24x",
-   "detalle": "",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 24 cuotas sin intereses en Interfisa Viajes y Viaggi.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Interfisa Viajes",
-     "valor": "Hasta 24x"
-    },
-    {
-     "nombre": "Viaggi",
-     "valor": "Hasta 24x"
-    }
-   ]
-  },
-  {
-   "banco": "Interfisa Banco",
-   "claveBanco": "interfisa",
-   "logo": "IM",
-   "palabras": [
-    "impuesto"
-   ],
-   "rubros": [],
-   "id": "itf-impuestos",
-   "comercio": "Impuestos municipales",
-   "tipo": "cuotas",
-   "valor": "Hasta 12x",
-   "detalle": "",
-   "dias": [],
-   "cuando": "Todos los días",
-   "claro": "Hasta 12 cuotas sin intereses para pagar impuestos municipales.",
-   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. Condiciones de cada local en interfisa.com.py/beneficios.",
-   "hasta": "2026-11-30",
-   "comercios": [
-    {
-     "nombre": "Municipalidad",
-     "valor": "Hasta 12x"
-    }
-   ]
   },
   {
    "banco": "FIC",
@@ -12791,55 +9120,2545 @@
    ]
   },
   {
+   "banco": "Banco Basa",
+   "claveBanco": "basa",
+   "logo": "BS",
    "palabras": [],
    "rubros": [
-    "tecnologia"
+    "ropa"
    ],
+   "id": "basa-shopping-fest",
+   "comercio": "Basa Shopping Fest",
+   "tipo": "descuento",
+   "valor": "50%",
+   "detalle": "en todos los shoppings del país",
    "dias": [],
-   "banco": "FIC",
-   "claveBanco": "fic",
-   "pago": "Con tarjetas de crédito FIC. Bases y condiciones en fic.com.py.",
-   "id": "fic-black-friday",
-   "comercio": "Black Friday FIC",
-   "logo": "BF",
+   "cuando": "Del 11 al 13 de diciembre",
+   "claro": "50% de ahorro en los shoppings adheridos, solo con tarjetas de crédito Basa Mastercard Oro. Confirmá en las bases el tope y los locales.",
+   "soloTarjetas": [
+    "Oro"
+   ],
+   "desde": "2026-12-11",
+   "hasta": "2026-12-13",
+   "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas.",
+   "comercios": [
+    {
+     "nombre": "Shopping del Sol"
+    },
+    {
+     "nombre": "Shopping Mariano"
+    },
+    {
+     "nombre": "Shopping Mariscal"
+    },
+    {
+     "nombre": "Shopping Multiplaza"
+    },
+    {
+     "nombre": "Paseo La Galería"
+    },
+    {
+     "nombre": "Shopping Pinedo"
+    },
+    {
+     "nombre": "Shopping San Lorenzo"
+    },
+    {
+     "nombre": "Fuente Shopping"
+    },
+    {
+     "nombre": "Shopping América"
+    },
+    {
+     "nombre": "Shopping Costanera"
+    },
+    {
+     "nombre": "Shopping Dubai"
+    },
+    {
+     "nombre": "Shopping La Rural"
+    },
+    {
+     "nombre": "Shopping Lago"
+    },
+    {
+     "nombre": "Shopping Miller"
+    },
+    {
+     "nombre": "Shopping París"
+    },
+    {
+     "nombre": "Shopping Transchaco"
+    },
+    {
+     "nombre": "Villamorra Shopping"
+    },
+    {
+     "nombre": "D Shopping"
+    },
+    {
+     "nombre": "Distrito Perseverancia"
+    },
+    {
+     "nombre": "Mall Excelsior"
+    },
+    {
+     "nombre": "Paseo 1811"
+    },
+    {
+     "nombre": "Century Plaza"
+    },
+    {
+     "nombre": "Paseo Via Allegra"
+    },
+    {
+     "nombre": "Paseo Alameda"
+    },
+    {
+     "nombre": "Plaza Madero"
+    },
+    {
+     "nombre": "Plaza Norte"
+    },
+    {
+     "nombre": "Estación Los Jardines"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Basa",
+   "claveBanco": "basa",
+   "logo": "BD",
+   "palabras": [],
+   "rubros": [
+    "ropa"
+   ],
+   "id": "basa-disfrutar",
+   "comercio": "Basa Disfrutar",
+   "tipo": "descuento",
+   "valor": "Hasta 30%",
+   "detalle": "peluquerías, spa, joyerías, tiendas, zapaterías y perfumerías",
+   "dias": [],
+   "cuando": "Del 7 al 17 de diciembre",
+   "claro": "Hasta 30% de ahorro en esos rubros con tarjetas de crédito seleccionadas. Confirmá en las bases qué tarjetas y locales entran.",
+   "todoElRubro": true,
+   "desde": "2026-12-07",
+   "hasta": "2026-12-17",
+   "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas."
+  },
+  {
+   "banco": "Banco Basa",
+   "claveBanco": "basa",
+   "logo": "VM",
+   "palabras": [
+    "villamorra"
+   ],
+   "rubros": [],
+   "id": "basa-villamorra",
+   "comercio": "Villamorra Shopping",
+   "tipo": "descuento",
+   "valor": "20%",
+   "detalle": "solo el 23 de diciembre",
+   "dias": [],
+   "cuando": "Miércoles 23 de diciembre",
+   "claro": "20% de ahorro en Villamorra Shopping con tarjetas de crédito seleccionadas, solo el 23/12.",
+   "desde": "2026-12-23",
+   "hasta": "2026-12-23",
+   "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas."
+  },
+  {
+   "banco": "Banco Basa",
+   "claveBanco": "basa",
+   "logo": "YO",
+   "palabras": [
+    "younique"
+   ],
+   "rubros": [],
+   "id": "basa-younique-jueves",
+   "comercio": "Younique",
+   "tipo": "descuento",
+   "valor": "40%",
+   "detalle": "los jueves + cuotas sin intereses",
+   "dias": [
+    4
+   ],
+   "cuando": "Jueves",
+   "claro": "Los jueves 40% de ahorro con tarjetas de crédito seleccionadas (el resto de los días, 30%). Con cuotas sin intereses.",
+   "hasta": "2026-12-31",
+   "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas."
+  },
+  {
+   "banco": "Banco GNB",
+   "claveBanco": "gnb",
+   "logo": "DM",
+   "palabras": [
+    "delimarket"
+   ],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "gnb-delimarket",
+   "comercio": "Delimarket",
    "tipo": "reintegro",
    "valor": "20%",
+   "detalle": "en la primera compra de cada semana",
+   "dias": [],
+   "cuando": "Todos los días (1ª compra de la semana)",
+   "claro": "Te devuelven 20% solo en tu primera compra de cada semana (lunes a domingo). Solo con Mastercard Black, Black Premier y Metalcard Premier, y Visa Platinum e Infinite.",
+   "soloTarjetas": [
+    "Black",
+    "Metalcard",
+    "Platinum",
+    "Infinite"
+   ],
+   "tope": "₲ 750.000 por semana (Metalcard, Black Premier, Infinite) · ₲ 375.000 (Black y Platinum)",
+   "desde": "2026-11-02",
+   "hasta": "2026-12-30",
+   "pago": "Con tarjetas de crédito Banco GNB. No entran débito ni empresariales."
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "AM",
+   "palabras": [
+    "amano"
+   ],
+   "rubros": [
+    "restaurante"
+   ],
+   "id": "sud-amano",
+   "comercio": "Amano",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro en el extracto + 12 cuotas",
+   "dias": [
+    3
+   ],
+   "cuando": "Miércoles",
+   "claro": "Los miércoles de diciembre te devuelven 20% en el extracto (25% con Black o Infinite). Hasta 12 cuotas sin intereses.",
+   "hasta": "2026-12-31",
    "porTarjeta": [
     {
      "tarjetas": [
-      "Platinum"
+      "Black",
+      "Infinite"
      ],
      "valor": "25%"
     }
    ],
-   "detalle": "Nissei, Shopping China, Visuar, Bristol y Alemania Cell + 12 cuotas",
-   "cuando": "Del 19 al 30 de noviembre",
-   "claro": "20% de reintegro con Bancard Check, Clásica, Oro y Oro Empresarial; 25% con Platinum y Platinum Empresarial. Más hasta 12 cuotas sin intereses.",
-   "desde": "2026-11-19",
-   "hasta": "2026-11-30",
-   "evento": "black-friday-2026",
+   "tope": "₲ 2.000.000 en toda la promo",
+   "desde": "2026-12-01"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "LI",
+   "palabras": [
+    "lincoln"
+   ],
+   "rubros": [],
+   "id": "sud-lincoln",
+   "comercio": "Lincoln",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro en el extracto + 12 cuotas",
+   "dias": [],
+   "cuando": "Todos los días",
+   "claro": "Todo diciembre te devuelven 20% en el extracto. Hasta 12 cuotas sin intereses.",
+   "hasta": "2026-12-31",
+   "tope": "₲ 3.500.000 por mes",
+   "desde": "2026-12-01"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "LI",
+   "palabras": [
+    "lido bar"
+   ],
+   "rubros": [
+    "restaurante"
+   ],
+   "id": "sud-lido-bar",
+   "comercio": "Lido Bar",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro en el extracto",
+   "dias": [
+    2
+   ],
+   "cuando": "Martes",
+   "claro": "Los martes te devuelven 20% en el extracto.",
+   "hasta": "2027-11-16",
+   "tope": "₲ 500.000 por mes"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "DP",
+   "palabras": [
+    "distrito perseverancia"
+   ],
+   "rubros": [
+    "ropa"
+   ],
+   "id": "sud-distrito-perseverancia",
+   "comercio": "Distrito Perseverancia",
+   "tipo": "cuotas",
+   "valor": "Hasta 12x",
+   "detalle": "en tiendas seleccionadas",
+   "dias": [],
+   "cuando": "Todos los días",
+   "claro": "Hasta 12 cuotas sin intereses en las tiendas adheridas de Distrito Perseverancia (Nike, Adidas, Puma, H&M, Nissei y más). Pedí las cuotas en caja. No aplica en la web.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "CA",
+   "palabras": [
+    "real",
+    "cadena real"
+   ],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "sud-cadena-real",
+   "comercio": "Cadena Real",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "primer viernes del mes + 12 cuotas",
+   "dias": [
+    5
+   ],
+   "cuando": "Primer viernes (4/12)",
+   "claro": "Solo el primer viernes del mes (4 de diciembre) te devuelven 20% en el extracto. Además, todos los días hasta 12 cuotas en electrodomésticos, jardín y decoración.",
+   "hasta": "2026-12-31",
+   "semanaMes": 1,
+   "tope": "₲ 1.500.000 por mes"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "BE",
+   "palabras": [
+    "biggie express",
+    "biggie"
+   ],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "sud-biggie-express",
+   "comercio": "Biggie Express",
+   "tipo": "reintegro",
+   "valor": "30%",
+   "detalle": "solo el día 1 de cada mes",
+   "dias": [],
+   "cuando": "El 1 de cada mes",
+   "claro": "Solo el día 1 del mes te devuelven 30% en el extracto, en locales físicos de Biggie Express. Compra mínima ₲ 50.000. No vale delivery ni web.",
+   "hasta": "2026-12-31",
+   "diasMes": [
+    1,
+    1
+   ],
+   "tope": "₲ 700.000 por mes"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "TA",
+   "palabras": [
+    "tatano"
+   ],
+   "rubros": [],
+   "id": "sud-tatano",
+   "comercio": "Tatano Posada Boutique",
+   "tipo": "descuento",
+   "valor": "20%",
+   "detalle": "restaurante y alojamiento",
+   "dias": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "cuando": "Martes a domingo",
+   "claro": "Te descuentan 20% al pagar (25% con Black o Infinite), en restaurante y alojamiento. Hasta 12 cuotas solo en alojamiento.",
+   "hasta": "2026-12-31",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Black",
+      "Infinite"
+     ],
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "EN",
+   "palabras": [
+    "enex",
+    "mi enex"
+   ],
+   "rubros": [
+    "combustible"
+   ],
+   "id": "sud-enex",
+   "comercio": "Enex",
+   "tipo": "reintegro",
+   "valor": "Hasta 20%",
+   "detalle": "primer lunes del mes",
+   "dias": [
+    1
+   ],
+   "cuando": "Primer lunes (7/12)",
+   "claro": "Solo el primer lunes del mes (7 de diciembre): 10% de reintegro en estaciones Enex y 20% pagando desde la app Mi Enex.",
+   "hasta": "2026-12-31",
+   "semanaMes": 1,
+   "tope": "₲ 600.000 por mes"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "CS",
+   "palabras": [],
+   "rubros": [],
+   "id": "sud-cuotas-rubros",
+   "comercio": "Cuotas en rubros",
+   "tipo": "cuotas",
+   "valor": "Hasta 12x",
+   "detalle": "hogar, electrónica, salud, viajes, colegios y más",
+   "dias": [],
+   "cuando": "Todos los días",
+   "claro": "Hasta 12 cuotas sin intereses en bicicleterías, clubes, colegios y universidades, e-commerce, electrónica, hogar, impuestos municipales (en caja), joyerías, ópticas, salud y belleza, talleres, viajes y hoteles. Pedí las cuotas en caja.",
+   "hasta": "2026-12-31",
+   "todoElRubro": true
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "FC",
+   "palabras": [
+    "catedral",
+    "farmacia catedral"
+   ],
+   "rubros": [
+    "farmacia"
+   ],
+   "id": "sud-farmacias-catedral",
+   "comercio": "Farmacias Catedral",
+   "tipo": "descuento",
+   "valor": "Hasta 25%",
+   "detalle": "en caja + 12 cuotas",
+   "dias": [
+    1
+   ],
+   "cuando": "Lunes",
+   "claro": "Los lunes hasta 25% al pagar (25% en medicamentos nacionales, 20% en importados). El último lunes del mes, +10% de reintegro. Hasta 12 cuotas.",
+   "hasta": "2026-12-31",
+   "tope": "₲ 1.000.000 por mes para el reintegro"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "CM",
+   "palabras": [
+    "copemarket",
+    "copefull"
+   ],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "sud-copemarket",
+   "comercio": "Copemarket",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro en el extracto",
+   "dias": [],
+   "cuando": "Todos los días",
+   "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite) en los Copemarket adheridos y en copefull.com.py.",
+   "hasta": "2026-12-31",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Black",
+      "Infinite"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "tope": "₲ 500.000 por mes"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "FA",
+   "palabras": [
+    "farmacenter"
+   ],
+   "rubros": [
+    "farmacia"
+   ],
+   "id": "sud-farmacenter",
+   "comercio": "Farmacenter",
+   "tipo": "descuento",
+   "valor": "20% + 10%",
+   "detalle": "primer miércoles del mes",
+   "dias": [
+    3
+   ],
+   "cuando": "Primer miércoles (2/12)",
+   "claro": "Solo el primer miércoles del mes (2 de diciembre): 20% al pagar + 10% de reintegro en el extracto. Hasta 12 cuotas.",
+   "hasta": "2026-12-31",
+   "semanaMes": 1,
+   "tope": "₲ 1.000.000 por mes para el reintegro"
+  },
+  {
+   "banco": "Sudameris",
+   "claveBanco": "sudameris",
+   "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
+   "logo": "CO",
+   "palabras": [
+    "copetrol",
+    "vamos"
+   ],
+   "rubros": [
+    "combustible"
+   ],
+   "id": "sud-copetrol",
+   "comercio": "Copetrol",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "el día 15 de cada mes",
+   "dias": [],
+   "cuando": "El 15 de cada mes",
+   "claro": "Solo el día 15 te devuelven 20% en el extracto, en estaciones Copetrol y en la app Vamos.",
+   "hasta": "2026-12-31",
+   "diasMes": [
+    15,
+    15
+   ],
+   "tope": "₲ 600.000 por mes"
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "El 5% extra es pagando con Apple Pay o Google Pay.",
+   "logo": "DI",
+   "palabras": [],
+   "rubros": [
+    "ropa"
+   ],
+   "id": "itau-dias-mariano-norte",
+   "comercio": "Días Itaú · Mariano y Plaza Norte",
+   "tipo": "descuento",
+   "valor": "Hasta 20%",
+   "detalle": "tiendas, solo el miércoles 2/12",
+   "dias": [
+    3
+   ],
+   "cuando": "Miércoles 2 de diciembre",
+   "claro": "Solo el miércoles 2/12: hasta 20% al pagar en las tiendas de Shopping Mariano y Plaza Norte + 5% extra con Apple Pay o Google Pay. Hasta 6 cuotas.",
+   "hasta": "2026-12-02",
+   "desde": "2026-12-02",
    "comercios": [
     {
-     "nombre": "Nissei",
-     "valor": "20%"
+     "nombre": "American Look",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
     },
     {
-     "nombre": "Shopping China",
-     "valor": "20%"
+     "nombre": "Ares",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
     },
     {
-     "nombre": "Visuar",
-     "valor": "20%"
+     "nombre": "CAT",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
     },
     {
-     "nombre": "Bristol",
+     "nombre": "Crocs",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Denoir",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Indio",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "New Balance",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Nice",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Patrol",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Pampero",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Rondina",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Sport House",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Timberland",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "TL Multimarcas",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Vernier",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "VGS",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Joseph Coiffure",
+     "valor": "20%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Hering",
+     "valor": "15%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Tiendas Sallustro",
+     "valor": "15%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Bertoni",
+     "valor": "10%",
+     "nota": "Shopping Mariano"
+    },
+    {
+     "nombre": "Patrol",
+     "valor": "20%",
+     "nota": "Plaza Norte"
+    },
+    {
+     "nombre": "VGS",
+     "valor": "20%",
+     "nota": "Plaza Norte"
+    },
+    {
+     "nombre": "Sport House Outlet",
+     "valor": "10%",
+     "nota": "Plaza Norte"
+    }
+   ]
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "El 5% extra es pagando con Apple Pay o Google Pay.",
+   "logo": "SM",
+   "palabras": [],
+   "rubros": [
+    "ropa"
+   ],
+   "id": "itau-dias-mariscal",
+   "comercio": "Días Itaú · Shopping Mariscal",
+   "tipo": "descuento",
+   "valor": "Hasta 20%",
+   "detalle": "tiendas, solo el jueves 3/12",
+   "dias": [
+    4
+   ],
+   "cuando": "Jueves 3 de diciembre",
+   "claro": "Solo el jueves 3/12 en Shopping Mariscal: hasta 20% al pagar (según la tienda) + 5% extra con Apple Pay o Google Pay. Hasta 6 cuotas. Además acumulás doble puntos.",
+   "hasta": "2026-12-03",
+   "desde": "2026-12-03",
+   "comercios": [
+    {
+     "nombre": "Aeropostale",
      "valor": "20%"
     },
     {
      "nombre": "Alemania Cell",
      "valor": "20%"
+    },
+    {
+     "nombre": "American Look",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Arezzo",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Aphrodite",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Brooksfield",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Casa Maria",
+     "valor": "20%"
+    },
+    {
+     "nombre": "CAT",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Champs",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Crocs",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Denoir",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Dermage",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Eneache",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Entre Hilos",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Fuschia",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Hope",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Indio",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Joyería Armele",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Kerastase",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Lacoste",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Maestro",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Match",
+     "valor": "20%"
+    },
+    {
+     "nombre": "New Balance",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Nice",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Odette",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Óptica Carrón",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Óptica Visión",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Outdoors",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Pandora",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Patrol",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Pipol",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Prune",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Puma",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Rondina",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Skechers",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Sport House",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Swarovski",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Timberland",
+     "valor": "20%"
+    },
+    {
+     "nombre": "TL Sport & Outdoors",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Totto",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Pilar",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Parfois",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Aldo",
+     "valor": "15%"
+    },
+    {
+     "nombre": "GAP",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Hering",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Tienda Moss",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Under Armour",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Verónica Torres",
+     "valor": "10%"
     }
    ]
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "Con tarjetas de crédito Itaú. Bases y condiciones en la app Itaú PY.",
+   "logo": "AM",
+   "palabras": [
+    "alma mare"
+   ],
+   "rubros": [],
+   "id": "itau-alma-mare",
+   "comercio": "Alma Mare",
+   "tipo": "descuento",
+   "valor": "20%",
+   "detalle": "+ cuotas sin intereses",
+   "dias": [],
+   "cuando": "Del 1 al 7 de diciembre",
+   "claro": "Te descuentan 20% al pagar (+5% con Visa Infinite o AMEX Platinum). Hasta 6 cuotas.",
+   "hasta": "2026-12-07",
+   "desde": "2026-12-01",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "AMEX Platinum"
+     ],
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "Con tarjetas de crédito Itaú. Bases y condiciones en la app Itaú PY.",
+   "logo": "ME",
+   "palabras": [
+    "mesoestetic"
+   ],
+   "rubros": [],
+   "id": "itau-mesoestetic",
+   "comercio": "Mesoestetic",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro + cuotas",
+   "dias": [],
+   "cuando": "Del 4 al 6 de diciembre",
+   "claro": "Te devuelven 20% en el extracto (+5% con Visa Infinite o AMEX Platinum). Hasta 6 cuotas.",
+   "hasta": "2026-12-06",
+   "desde": "2026-12-04",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "AMEX Platinum"
+     ],
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "Con tarjetas de crédito Itaú. Bases y condiciones en la app Itaú PY.",
+   "logo": "PH",
+   "palabras": [
+    "plaza hogar"
+   ],
+   "rubros": [],
+   "id": "itau-plaza-hogar",
+   "comercio": "Plaza Hogar",
+   "tipo": "descuento",
+   "valor": "20%",
+   "detalle": "solo el viernes 4/12",
+   "dias": [
+    5
+   ],
+   "cuando": "Viernes 4 de diciembre",
+   "claro": "Te descuentan 20% al pagar (+5% con Visa Infinite o AMEX Platinum). Hasta 10 cuotas. El catálogo dice \"viernes 4 de noviembre\"; tomamos el viernes 4/12: confirmá en las bases.",
+   "hasta": "2026-12-04",
+   "desde": "2026-12-04",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "AMEX Platinum"
+     ],
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "Con tarjetas de crédito Itaú. Bases y condiciones en la app Itaú PY.",
+   "logo": "DD",
+   "palabras": [
+    "deco depot"
+   ],
+   "rubros": [],
+   "id": "itau-deco-depot",
+   "comercio": "Deco Depot",
+   "tipo": "descuento",
+   "valor": "20%",
+   "detalle": "eventos · + 10 cuotas",
+   "dias": [],
+   "cuando": "Hasta el 24 de diciembre",
+   "claro": "Te descuentan 20% al pagar y hasta 10 cuotas. No aplica a reservas para el 24, 25 y 31 de diciembre.",
+   "hasta": "2026-12-24",
+   "tope": "₲ 20.000.000"
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "Con tarjetas de crédito Itaú. Bases y condiciones en la app Itaú PY.",
+   "logo": "TG",
+   "palabras": [
+    "toni gie",
+    "tonigie"
+   ],
+   "rubros": [],
+   "id": "itau-toni-gie",
+   "comercio": "Toni·Gie",
+   "tipo": "descuento",
+   "valor": "15%",
+   "detalle": "+ cuotas sin intereses",
+   "dias": [],
+   "cuando": "Hasta el 25 de diciembre",
+   "claro": "Te descuentan 15% al pagar. Hasta 6 cuotas.",
+   "hasta": "2026-12-25"
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "Con tarjetas de crédito Itaú. Bases y condiciones en la app Itaú PY.",
+   "logo": "AE",
+   "palabras": [
+    "atlantic express"
+   ],
+   "rubros": [],
+   "id": "itau-atlantic-express",
+   "comercio": "Atlantic Express",
+   "tipo": "descuento",
+   "valor": "20%",
+   "detalle": "+ cuotas sin intereses",
+   "dias": [],
+   "cuando": "Del 1 al 31 de diciembre",
+   "claro": "Te descuentan 20% al pagar. Hasta 10 cuotas.",
+   "hasta": "2026-12-31",
+   "desde": "2026-12-01"
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "Con tarjetas de crédito Itaú. Bases y condiciones en la app Itaú PY.",
+   "logo": "ED",
+   "palabras": [
+    "el deposito"
+   ],
+   "rubros": [],
+   "id": "itau-el-deposito",
+   "comercio": "El Depósito",
+   "tipo": "descuento",
+   "valor": "Hasta 30%",
+   "detalle": "decoraciones y alquileres · + 10 cuotas",
+   "dias": [],
+   "cuando": "Hasta el 31 de diciembre",
+   "claro": "Hasta 30% al pagar señas de eventos del 2027. Hasta 10 cuotas.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Itaú",
+   "claveBanco": "itau",
+   "pago": "Con tarjetas de crédito Itaú. Bases y condiciones en la app Itaú PY.",
+   "logo": "CA",
+   "palabras": [
+    "cafe de aca",
+    "el cafe de aca"
+   ],
+   "rubros": [
+    "restaurante"
+   ],
+   "id": "itau-cafe-de-aca",
+   "comercio": "El Café de Acá",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro en el extracto",
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "cuando": "Lunes a viernes",
+   "claro": "De lunes a viernes te devuelven 20% en el extracto.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "VD",
+   "palabras": [],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "atlas-super-viernes",
+   "comercio": "Viernes de Supermercados",
+   "tipo": "reintegro",
+   "valor": "15%",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "20%"
+    }
+   ],
+   "detalle": "Superseis, Stock, Real, Los Jardines y súper del interior",
+   "dias": [
+    5
+   ],
+   "cuando": "Viernes",
+   "claro": "15% de reintegro con Clásica y Oro, 20% con Infinite, Signature o Black. También vale comprando online en superseis.com.py, stock.com.py y realonline.com.py.",
+   "hasta": "2026-12-31",
+   "comercios": [
+    {
+     "nombre": "Superseis",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Stock",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Real",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Los Jardines",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Beef Shop",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Box Mayorista",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Ara",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Campo 9",
+     "valor": "15%"
+    },
+    {
+     "nombre": "La Sirenita",
+     "valor": "15%"
+    },
+    {
+     "nombre": "La Familia",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Urutau",
+     "valor": "15%"
+    },
+    {
+     "nombre": "La Canasta",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Emanuel",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Fernheim",
+     "valor": "15%"
+    },
+    {
+     "nombre": "El Cacique",
+     "valor": "15%"
+    },
+    {
+     "nombre": "San Cayetano",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Fabiano",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Tres Hermanos",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Lider",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Predileto",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Tambo Verde",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Hipermercado 99",
+     "valor": "15%"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "BE",
+   "palabras": [
+    "biggie express",
+    "biggie"
+   ],
+   "rubros": [],
+   "id": "atlas-biggie-15",
+   "comercio": "Biggie Express",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "detalle": "el 15 de cada mes",
+   "dias": [],
+   "diasMes": [
+    15,
+    15
+   ],
+   "cuando": "El 15 de cada mes",
+   "claro": "Solo el día 15: 20% de reintegro con Clásica y Oro, 25% con Infinite, Signature o Black.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "BM",
+   "palabras": [
+    "box mayorista",
+    "box"
+   ],
+   "rubros": [],
+   "id": "atlas-box",
+   "comercio": "Box Mayorista (Minga Guazú y CDE)",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "el tercer lunes del mes, con todas las tarjetas",
+   "dias": [
+    1
+   ],
+   "semanaMes": 3,
+   "cuando": "Tercer lunes del mes",
+   "claro": "Solo en las sucursales de Minga Guazú y CDE San José.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "GV",
+   "palabras": [
+    "gran via"
+   ],
+   "rubros": [],
+   "id": "atlas-gran-via",
+   "comercio": "Gran Vía (Zona Este)",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "el tercer miércoles del mes",
+   "dias": [
+    3
+   ],
+   "semanaMes": 3,
+   "cuando": "Tercer miércoles del mes",
+   "claro": "Solo en las sucursales de la Zona Este.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "DE",
+   "palabras": [
+    "delimarket",
+    "deli market"
+   ],
+   "rubros": [],
+   "id": "atlas-delimarket",
+   "comercio": "Delimarket",
+   "tipo": "reintegro",
+   "valor": "15%",
+   "soloTarjetas": [
+    "delSol"
+   ],
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Signature"
+     ],
+     "valor": "20%"
+    }
+   ],
+   "detalle": "solo tarjetas delSol Atlas",
+   "dias": [
+    6
+   ],
+   "cuando": "Sábados",
+   "claro": "Con delSol Atlas Clásica 15%, con delSol Atlas Signature 20%.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "MD",
+   "palabras": [],
+   "rubros": [
+    "combustible"
+   ],
+   "id": "atlas-combustible",
+   "comercio": "Martes de Combustible",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "detalle": "Petrobras Premmia, Petrosur, Energy y Copetrol",
+   "dias": [
+    2
+   ],
+   "cuando": "Martes",
+   "claro": "20% con Oro y Clásica, 25% con Infinite, Signature o Black, en estaciones adheridas. El catálogo de diciembre marca algunas estaciones como \"exclusivo a través de la app\" (en Petrobras, desde la app Premmia): confirmá en las bases.",
+   "hasta": "2026-12-31",
+   "comercios": [
+    {
+     "nombre": "Petrobras",
+     "valor": "20%",
+     "nota": "solo desde la app Premmia"
+    },
+    {
+     "nombre": "Premmia",
+     "valor": "20%",
+     "nota": "solo desde la app Premmia"
+    },
+    {
+     "nombre": "Petrosur",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Energy",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Copetrol",
+     "valor": "20%"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "SD",
+   "palabras": [],
+   "rubros": [],
+   "id": "atlas-peluquerias",
+   "comercio": "Sábado de Spa y Peluquerías",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "detalle": "Asunción, CDE y Encarnación",
+   "dias": [
+    6
+   ],
+   "cuando": "Sábados",
+   "claro": "20% con Clásica y Oro, 25% con Infinite, Signature o Black. La Pelu y Bucci solo con Infinite, Signature o Black.",
+   "hasta": "2026-12-31",
+   "comercios": [
+    {
+     "nombre": "La Guarida",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Ava",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Carolina Zarate",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Silana",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Bomo",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Raio Bemba",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Andrea",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Chill Club",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Diana Apodaca",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Carmelitas",
+     "valor": "20%"
+    },
+    {
+     "nombre": "La Pelu",
+     "valor": "25%",
+     "nota": "solo Infinite, Signature y Black"
+    },
+    {
+     "nombre": "Bucci",
+     "valor": "25%",
+     "nota": "solo Infinite, Signature y Black"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "BF",
+   "palabras": [
+    "biggie farma"
+   ],
+   "rubros": [],
+   "id": "atlas-biggie-farma",
+   "comercio": "Biggie Farma",
+   "tipo": "descuento",
+   "valor": "20% + 10%",
+   "detalle": "20% en caja + 10% de reintegro",
+   "dias": [
+    1
+   ],
+   "cuando": "Lunes",
+   "claro": "Te descuentan 20% al pagar y después te devuelven 10% más en el extracto.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "MA",
+   "palabras": [
+    "martiderm"
+   ],
+   "rubros": [],
+   "id": "atlas-martiderm",
+   "comercio": "Martiderm",
+   "tipo": "descuento",
+   "valor": "20%",
+   "detalle": "en caja + 3 cuotas, el último jueves del mes",
+   "dias": [
+    4
+   ],
+   "ultimaSemana": true,
+   "cuando": "Último jueves del mes",
+   "claro": "Solo el último jueves de cada mes: 20% en caja y hasta 3 cuotas.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "pago": "Pagando con QR desde la app de Atlas.",
+   "logo": "SF",
+   "palabras": [
+    "sfera"
+   ],
+   "rubros": [],
+   "id": "atlas-sfera",
+   "comercio": "Sfera",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "pagando con QR + 12 cuotas",
+   "dias": [
+    6
+   ],
+   "cuando": "Sábados",
+   "claro": "20% de reintegro pagando con QR y hasta 12 cuotas sin intereses. Distrito Perseverancia.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "VY",
+   "palabras": [],
+   "rubros": [
+    "restaurante"
+   ],
+   "id": "atlas-gastro",
+   "comercio": "Viernes y sábados gastronómicos",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "detalle": "Almacén de Sushi, Mon Amour, Tía Laura, Grosso y más",
+   "dias": [
+    5,
+    6
+   ],
+   "cuando": "Viernes y sábados",
+   "claro": "20% de reintegro con Clásica y Oro, 25% con Infinite, Signature o Black. También en restaurantes de CDE, Encarnación, Concepción y otras ciudades.",
+   "hasta": "2026-12-31",
+   "comercios": [
+    {
+     "nombre": "Almacen de Sushi",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Mon Amour",
+     "valor": "20%"
+    },
+    {
+     "nombre": "La Tarantella",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Tia Laura",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Grosso",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Bellini",
+     "valor": "20%"
+    },
+    {
+     "nombre": "San Telmo",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Pizzart",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Distrito Brewing",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Oima Cafe",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Cafe Amore",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Novo Rodeio",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Portobello",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Milord",
+     "valor": "20%"
+    },
+    {
+     "nombre": "La Fabril",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Green Park",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Victoria Fast Food",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Que Barbaro",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Elite Foods",
+     "valor": "20%"
+    },
+    {
+     "nombre": "El Griego",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Drei",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Lola Kafe",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Tomatino",
+     "valor": "20%"
+    },
+    {
+     "nombre": "El Artesano",
+     "valor": "20%"
+    },
+    {
+     "nombre": "El Costillon",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Fogao Mineiro",
+     "valor": "20%"
+    },
+    {
+     "nombre": "La Carreta",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Mansion Irigoyen",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Mc Ardom",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Olivo",
+     "valor": "20%"
+    },
+    {
+     "nombre": "La Madame",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Amistad",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Guadalupe",
+     "valor": "20%"
+    },
+    {
+     "nombre": "El Chino",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Geisha",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Andalucia",
+     "valor": "20%"
+    },
+    {
+     "nombre": "La Carolina",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Point Grill",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Casa Italian",
+     "valor": "20%"
+    },
+    {
+     "nombre": "It Sushi",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Paradiso",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Alff",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Scala",
+     "valor": "20%"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "GM",
+   "palabras": [],
+   "rubros": [],
+   "id": "atlas-gastro-mariscal",
+   "comercio": "Gastro Mariscal y Agroshopping",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "patio de comidas de Mariscal y stands de Agroshopping",
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "cuando": "Según el lugar",
+   "claro": "Gastro Mariscal de lunes a viernes; Agroshopping los martes en los stands adheridos.",
+   "hasta": "2026-12-31",
+   "comercios": [
+    {
+     "nombre": "Gastro Mariscal",
+     "valor": "20%",
+     "nota": "lunes a viernes"
+    },
+    {
+     "nombre": "Agroshopping",
+     "valor": "20%",
+     "dias": [
+      2
+     ],
+     "nota": "martes, stands adheridos"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "LF",
+   "palabras": [
+    "la faena",
+    "kaiseki"
+   ],
+   "rubros": [],
+   "id": "atlas-faena-kaiseki",
+   "comercio": "La Faena y Kaiseki",
+   "tipo": "reintegro",
+   "valor": "25%",
+   "soloTarjetas": [
+    "Infinite",
+    "Signature",
+    "Black"
+   ],
+   "detalle": "solo Infinite, Signature y Black",
+   "dias": [
+    5,
+    6
+   ],
+   "cuando": "Viernes y sábados",
+   "claro": "Con Infinite, Signature o Black te devuelven 25% en La Faena y Kaiseki, los viernes y sábados.",
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "ME",
+   "palabras": [],
+   "rubros": [
+    "ropa"
+   ],
+   "id": "atlas-mariscal",
+   "comercio": "Miércoles en Shopping Mariscal",
+   "tipo": "descuento",
+   "valor": "20%",
+   "detalle": "en caja + 3 cuotas en más de 40 locales",
+   "dias": [
+    3
+   ],
+   "cuando": "Miércoles",
+   "claro": "20% de descuento en caja y hasta 3 cuotas sin intereses en los locales adheridos de Shopping Mariscal. No aplica en productos CCP, APF y Libertad. El miércoles 23/12 (Atlas Plus) sumás 20% de reintegro pagando con QR.",
+   "hasta": "2026-12-31",
+   "comercios": [
+    {
+     "nombre": "Maestro",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Raphaella Booz",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Albertina",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Eneache",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Denoir",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Champs Elysees",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Nasa Jeans",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Aeropostale",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Martel",
+     "valor": "20%"
+    },
+    {
+     "nombre": "American Look",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Daniel Cassin",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Nice",
+     "valor": "20%"
+    },
+    {
+     "nombre": "New Balance",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Timberland",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Eurekakids",
+     "valor": "20%"
+    },
+    {
+     "nombre": "CAT",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Parfois",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Isadora",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Optica Carron",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Match",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Puma",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Sport House",
+     "valor": "20%"
+    },
+    {
+     "nombre": "TL Sports",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Patrol",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Skechers",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Odette",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Armele",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Indio",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Discovery",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Rondina",
+     "valor": "20%"
+    },
+    {
+     "nombre": "O Boticario",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Outdoors",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Alemania Cell",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Optica Vision",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Compu Market",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Maybelline",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Kerastase",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Havaianas",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Josefina",
+     "valor": "20%"
+    },
+    {
+     "nombre": "Prune",
+     "valor": "20%",
+     "nota": "+12 cuotas"
+    },
+    {
+     "nombre": "Nueva Americana",
+     "valor": "20%",
+     "nota": "+12 cuotas"
+    },
+    {
+     "nombre": "Veronica Torres",
+     "valor": "10%",
+     "nota": "+3 cuotas"
+    },
+    {
+     "nombre": "Prune",
+     "valor": "20%",
+     "nota": "+ 12 cuotas"
+    },
+    {
+     "nombre": "Nueva Americana",
+     "valor": "20%",
+     "nota": "+ 12 cuotas"
+    },
+    {
+     "nombre": "Verónica Torres",
+     "valor": "10%",
+     "nota": "+ 3 cuotas"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "CS",
+   "palabras": [],
+   "rubros": [
+    "tecnologia"
+   ],
+   "id": "atlas-cuotas",
+   "comercio": "Cuotas sin intereses",
+   "tipo": "cuotas",
+   "valor": "Hasta 18x",
+   "detalle": "viajes, hogar, autos, tecnología y educación",
+   "dias": [],
+   "cuando": "Todos los días",
+   "claro": "Hasta 12 cuotas en mueblerías, pinturerías, ferreterías, talleres, cubiertas, electrónica, electrodomésticos, universidades, anualidad escolar y municipalidades adheridas. 18 cuotas en Atlas Viajes. Sin intereses solo si pagás el total del resumen cada mes.",
+   "todoElRubro": true,
+   "hasta": "2026-12-31",
+   "comercios": [
+    {
+     "nombre": "Atlas Viajes",
+     "valor": "18 cuotas",
+     "nota": "operado por Boarding Pass"
+    },
+    {
+     "nombre": "Assist Card",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Agencia de viajes",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Aerolinea",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Personal",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "ABC",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "H&M",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Del Sol",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Municipalidad",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Colegio",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Universidad",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Ferreteria",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Taller",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Cubiertas",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Repuestos",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Muebleria",
+     "valor": "12 cuotas"
+    },
+    {
+     "nombre": "Pintureria",
+     "valor": "12 cuotas"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "BR",
+   "palabras": [],
+   "rubros": [
+    "restaurante"
+   ],
+   "id": "atlas-verano-brasil",
+   "comercio": "Restaurantes en Brasil",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "promo verano, pagando en restaurantes de Brasil",
+   "dias": [],
+   "cuando": "Del 15/12 al 15/02",
+   "claro": "20% de reintegro con tarjetas de crédito Atlas en restaurantes de Brasil. Confirmá en las bases los topes y qué tarjetas entran.",
+   "todoElRubro": true,
+   "desde": "2026-12-15",
+   "hasta": "2027-02-15",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "VS",
+   "palabras": [],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "atlas-verano-super",
+   "comercio": "Súper de verano (San Bernardino y Encarnación)",
+   "tipo": "reintegro",
+   "valor": "15%",
+   "detalle": "promo verano, fines de semana",
+   "dias": [
+    6,
+    0
+   ],
+   "cuando": "Sábados y domingos",
+   "claro": "En supermercados adheridos de San Bernardino y Encarnación: 15% con Clásica y Oro, 20% con Infinite, Signature o Black. El catálogo no trae la lista de súper ni la fecha de fin: confirmá en las bases.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "20%"
+    }
+   ],
+   "hasta": "2026-12-31",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "VC",
+   "palabras": [],
+   "rubros": [
+    "combustible"
+   ],
+   "id": "atlas-verano-combustible",
+   "comercio": "Combustible de verano (San Bernardino y Encarnación)",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "promo verano, fines de semana",
+   "dias": [
+    6,
+    0
+   ],
+   "cuando": "Sábados y domingos",
+   "claro": "En estaciones adheridas de San Bernardino y Encarnación: 20% con Clásica y Oro, 25% con Infinite, Signature o Black. Confirmá en las bases qué estaciones entran.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "hasta": "2026-12-31",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "MA",
+   "palabras": [
+    "mariscal"
+   ],
+   "rubros": [
+    "ropa"
+   ],
+   "id": "atlas-mariscal-pronostico",
+   "comercio": "Pronóstico Atlas en Shopping Mariscal",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "locales adheridos + 10 cuotas",
+   "dias": [],
+   "cuando": "Del 4 al 6 de diciembre",
+   "claro": "20% de reintegro con Clásica y Oro, 25% con Infinite, Signature o Black, en los locales adheridos de Shopping Mariscal. Hasta 10 cuotas.",
+   "desde": "2026-12-04",
+   "hasta": "2026-12-06",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "NA",
+   "palabras": [
+    "nueva americana"
+   ],
+   "rubros": [
+    "ropa"
+   ],
+   "id": "atlas-nueva-americana",
+   "comercio": "Nueva Americana",
+   "tipo": "descuento",
+   "valor": "20%",
+   "detalle": "en caja + 12 cuotas",
+   "dias": [],
+   "cuando": "3 y 4 de diciembre",
+   "claro": "Descuento en caja: 20% con Oro y Clásica, 25% con Infinite, Signature o Black. Hasta 12 cuotas.",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-04",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "TM",
+   "palabras": [],
+   "rubros": [
+    "ropa"
+   ],
+   "id": "atlas-tiendas-5-6",
+   "comercio": "Springfield, Mango y más",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "5 y 6 de diciembre + 12 cuotas",
+   "dias": [
+    6,
+    0
+   ],
+   "cuando": "Sábado 5 y domingo 6 de diciembre",
+   "claro": "20% de reintegro con Clásica y Oro, 25% con Infinite, Signature o Black. Hasta 12 cuotas.",
+   "desde": "2026-12-05",
+   "hasta": "2026-12-06",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "comercios": [
+    {
+     "nombre": "Springfield"
+    },
+    {
+     "nombre": "Pedro del Hierro"
+    },
+    {
+     "nombre": "Women'secret"
+    },
+    {
+     "nombre": "Mango"
+    },
+    {
+     "nombre": "Jack & Jones"
+    },
+    {
+     "nombre": "Cortefiel"
+    },
+    {
+     "nombre": "Forever 21"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "AR",
+   "palabras": [
+    "artemera"
+   ],
+   "rubros": [],
+   "id": "atlas-artemera",
+   "comercio": "Artemera",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "+ 3 cuotas",
+   "dias": [],
+   "cuando": "Del 21 al 23 de diciembre",
+   "claro": "20% de reintegro con Clásica y Oro, 25% con Infinite, Signature o Black. Hasta 3 cuotas.",
+   "desde": "2026-12-21",
+   "hasta": "2026-12-23",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "UH",
+   "palabras": [
+    "urban haus"
+   ],
+   "rubros": [],
+   "id": "atlas-urban-haus",
+   "comercio": "Urban Haus",
+   "tipo": "descuento",
+   "valor": "Hasta 20% + 10%",
+   "detalle": "en delSol Shopping, solo el 9/12",
+   "dias": [],
+   "cuando": "Miércoles 9 de diciembre",
+   "claro": "Hasta 20% de descuento en caja + 10% de reintegro con tarjetas delSol Atlas. Hasta 12 cuotas. En delSol Shopping.",
+   "desde": "2026-12-09",
+   "hasta": "2026-12-09",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "DS",
+   "palabras": [
+    "delsol",
+    "del sol"
+   ],
+   "rubros": [],
+   "id": "atlas-delsol-navidad",
+   "comercio": "Navidad Anticipada en delSol",
+   "tipo": "descuento",
+   "valor": "Hasta 30% + 10%",
+   "detalle": "delSol Shopping + 12 cuotas",
+   "dias": [],
+   "cuando": "Del 10 al 13 de diciembre",
+   "claro": "En delSol Shopping: hasta 30% de descuento en caja + 10% de reintegro con tarjetas de crédito delSol Atlas. Hasta 12 cuotas.",
+   "desde": "2026-12-10",
+   "hasta": "2026-12-13",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "AW",
+   "palabras": [
+    "delsol",
+    "del sol"
+   ],
+   "rubros": [],
+   "id": "atlas-delsol-week",
+   "comercio": "Atlas Week en delSol",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "Christmas Edition · delSol Shopping",
+   "dias": [],
+   "cuando": "Del 17 al 20 de diciembre",
+   "claro": "En delSol Shopping: 30% de reintegro con tarjetas delSol Atlas y 20% con las demás tarjetas de crédito Atlas. Hasta 12 cuotas con delSol Atlas.",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-20",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "delSol"
+     ],
+     "valor": "30%"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "BO",
+   "palabras": [
+    "dg market",
+    "boutique"
+   ],
+   "rubros": [],
+   "id": "atlas-bodegas",
+   "comercio": "Bodegas: DG Market y Boutique",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "fechas puntuales de diciembre",
+   "dias": [],
+   "cuando": "DG Market 21–23/12 · Boutique 29–30/12",
+   "claro": "20% de reintegro con Clásica y Oro, 25% con Infinite, Signature o Black. DG Market del 21 al 23 y Boutique del 29 al 30 de diciembre.",
+   "desde": "2026-12-21",
+   "hasta": "2026-12-30",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Infinite",
+      "Signature",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "comercios": [
+    {
+     "nombre": "DG Market",
+     "hasta": "2026-12-23"
+    },
+    {
+     "nombre": "Boutique",
+     "hasta": "2026-12-30",
+     "nota": "29 y 30/12"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "JW",
+   "palabras": [
+    "johnnie walker"
+   ],
+   "rubros": [],
+   "id": "atlas-johnnie-walker",
+   "comercio": "Johnnie Walker en delSol",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "solo tarjetas delSol Atlas + 12 cuotas",
+   "dias": [],
+   "cuando": "Del 23 al 31 de diciembre",
+   "claro": "En delSol Shopping: 20% con delSol Atlas Clásica y 25% con delSol Atlas Signature. Hasta 12 cuotas.",
+   "desde": "2026-12-23",
+   "hasta": "2026-12-31",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+   "soloTarjetas": [
+    "delSol"
+   ],
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Signature"
+     ],
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "KO",
+   "palabras": [
+    "koala"
+   ],
+   "rubros": [],
+   "id": "atlas-koala",
+   "comercio": "Koala",
+   "tipo": "descuento",
+   "valor": "Hasta 45% + 10%",
+   "detalle": "en caja + reintegro + 12 cuotas",
+   "dias": [],
+   "cuando": "Del 14 al 20 de diciembre",
+   "claro": "Hasta 45% de descuento en caja + 10% de reintegro con tarjetas de crédito Atlas. Hasta 12 cuotas.",
+   "desde": "2026-12-14",
+   "hasta": "2026-12-20",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "FG",
+   "palabras": [
+    "feria de garage"
+   ],
+   "rubros": [],
+   "id": "atlas-feria-garage",
+   "comercio": "Feria de Garage Mariscal",
+   "tipo": "cuotas",
+   "valor": "Hasta 10x",
+   "detalle": "",
+   "dias": [],
+   "cuando": "Del 2 al 7 de diciembre",
+   "claro": "Hasta 10 cuotas sin intereses en la Feria de Garage de Shopping Mariscal.",
+   "desde": "2026-12-02",
+   "hasta": "2026-12-07",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "SC",
+   "palabras": [
+    "sc ferreteria"
+   ],
+   "rubros": [],
+   "id": "atlas-sc-ferreteria",
+   "comercio": "SC Ferretería",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "+ 12 cuotas",
+   "dias": [],
+   "cuando": "Del 3 al 5 de diciembre",
+   "claro": "20% de reintegro con tarjetas de crédito Atlas y hasta 12 cuotas.",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-05",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+  },
+  {
+   "banco": "Banco Atlas",
+   "claveBanco": "atlas",
+   "logo": "PV",
+   "palabras": [],
+   "rubros": [
+    "restaurante"
+   ],
+   "id": "atlas-verano-finde",
+   "comercio": "Promo verano: restaurantes, heladerías y tiendas",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "locales adheridos, fines de semana",
+   "dias": [
+    6,
+    0
+   ],
+   "cuando": "Sábados y domingos",
+   "claro": "20% de reintegro con tarjetas de crédito Atlas en restaurantes, heladerías y tiendas de moda y hogar adheridas. El catálogo no trae la lista: confirmá en las bases.",
+   "desde": "2026-12-05",
+   "hasta": "2026-12-31",
+   "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
   },
   {
    "banco": "Paraguayo Japonesa",
@@ -12869,7 +11688,7 @@
    ],
    "tope": "Compra de hasta ₲ 700.000 por mes en farmacias",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Vicente Scavone",
@@ -12922,7 +11741,7 @@
    ],
    "tope": "Compra de hasta ₲ 1.500.000 por mes entre todas las tiendas",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Mango",
@@ -13028,7 +11847,7 @@
    "claro": "20% de descuento en caja y 10% de reintegro, y hasta 12 cuotas (18 con Mastercard Black).",
    "tope": "Compra de hasta ₲ 2.000.000 por mes",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Paraguayo Japonesa",
@@ -13058,7 +11877,7 @@
    ],
    "tope": "Compra de hasta ₲ 1.000.000 por mes entre todas las estaciones",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Copetrol",
@@ -13109,7 +11928,7 @@
    ],
    "tope": "Compra de hasta ₲ 1.000.000 por mes entre todos los súper",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Delimarket",
@@ -13154,7 +11973,7 @@
    ],
    "tope": "Compra de hasta ₲ 500.000",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Delimarket",
@@ -13189,7 +12008,7 @@
    "cuando": "Jueves",
    "claro": "Los jueves, hasta 6 cuotas sin intereses en los súper de la lista (12 en Molino Caaguazú).",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Archi",
@@ -13265,7 +12084,7 @@
    ],
    "tope": "Compra de hasta ₲ 1.000.000 por mes",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Delicias Japonesas",
@@ -13349,7 +12168,7 @@
    ],
    "tope": "Compra de hasta ₲ 1.000.000 por mes",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "ARK",
@@ -13417,7 +12236,7 @@
    "claro": "Todos los domingos, 20% de reintegro con tarjetas de crédito FPJ en PedidosYa y Plub.",
    "tope": "Compra de hasta ₲ 300.000",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
   },
   {
    "banco": "Paraguayo Japonesa",
@@ -13442,7 +12261,7 @@
     }
    ],
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Air Europa",
@@ -13505,7 +12324,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 12 cuotas sin intereses en los comercios de la lista.",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Prosegur",
@@ -13639,7 +12458,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 18 cuotas sin intereses.",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Kaizen Energy",
@@ -13670,7 +12489,7 @@
    "cuando": "Todos los días",
    "claro": "Hasta 6 cuotas sin intereses. En Auto PB Line, además 10% de descuento en caja.",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30",
+   "hasta": "2026-12-31",
    "comercios": [
     {
      "nombre": "Sol Fuerte",
@@ -13700,7 +12519,375 @@
    "cuando": "Todos los días",
    "claro": "Hasta 24 cuotas sin intereses.",
    "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-   "hasta": "2026-11-30"
+   "hasta": "2026-12-31"
+  },
+  {
+   "banco": "Paraguayo Japonesa",
+   "claveBanco": "paraguayo japonesa",
+   "logo": "FO",
+   "palabras": [
+    "fortis"
+   ],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "fpj-fortis-finde",
+   "comercio": "Fortis: fin de semana súper",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "sábado 5 y domingo 6 de diciembre",
+   "dias": [
+    6,
+    0
+   ],
+   "cuando": "Sábado 5 y domingo 6 de diciembre",
+   "claro": "20% de reintegro con tarjetas de crédito FPJ en Fortis, y 5% más con Visa.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Visa"
+     ],
+     "valor": "20% + 5%"
+    }
+   ],
+   "desde": "2026-12-05",
+   "hasta": "2026-12-06",
+   "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py."
+  },
+  {
+   "banco": "BNF",
+   "claveBanco": "bnf",
+   "logo": "SA",
+   "palabras": [],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "bnf-super",
+   "comercio": "Supermercados adheridos",
+   "tipo": "reintegro",
+   "valor": "15%",
+   "detalle": "Superseis, Luisito, Casa Paraná, Cadena Real y más",
+   "dias": [
+    4
+   ],
+   "cuando": "Jueves (3, 10, 17, 24 y 31/12)",
+   "claro": "Los jueves de diciembre: 15% con Visa Clásica y 25% con Oro y Platinum, más 5% extra pagando con QR. Vuelve en el extracto en hasta 10 días hábiles.",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Oro",
+      "Platin"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "tope": "Compra de hasta ₲ 1.000.000 por mes con Clásica (reintegro máx. ₲ 200.000) · ₲ 1.500.000 con Oro y Platinum (máx. ₲ 450.000)",
+   "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
+   "hasta": "2026-12-31",
+   "comercios": [
+    {
+     "nombre": "Superseis",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Superseis Express",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Luisito",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Casa Paraná",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Los Jardines",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Delimarket",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Cadena Real",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Gran Vía",
+     "valor": "15%"
+    },
+    {
+     "nombre": "Casa Yasy",
+     "valor": "15%",
+     "nota": "Concepción"
+    },
+    {
+     "nombre": "Multi Carnes",
+     "valor": "15%",
+     "nota": "Concepción"
+    },
+    {
+     "nombre": "Cardoso",
+     "valor": "15%",
+     "nota": "Santa Rita"
+    },
+    {
+     "nombre": "A Punto",
+     "valor": "15%",
+     "nota": "Caaguazú"
+    },
+    {
+     "nombre": "Comercial Elena",
+     "valor": "15%",
+     "nota": "Coronel Oviedo"
+    },
+    {
+     "nombre": "Super Santa Rosa",
+     "valor": "15%",
+     "nota": "San Pedro"
+    },
+    {
+     "nombre": "Gran Avenida",
+     "valor": "15%",
+     "nota": "Concepción"
+    },
+    {
+     "nombre": "S&M",
+     "valor": "15%",
+     "nota": "Concepción"
+    },
+    {
+     "nombre": "Comercial Armin",
+     "valor": "15%",
+     "nota": "Itapúa"
+    },
+    {
+     "nombre": "Kingo",
+     "valor": "15%"
+    },
+    {
+     "nombre": "PLUB",
+     "valor": "15%",
+     "nota": "en la app"
+    }
+   ]
+  },
+  {
+   "banco": "BNF",
+   "claveBanco": "bnf",
+   "logo": "FA",
+   "palabras": [],
+   "rubros": [
+    "farmacia"
+   ],
+   "id": "bnf-farmacias",
+   "comercio": "Farmacias adheridas",
+   "tipo": "reintegro",
+   "valor": "10%",
+   "detalle": "Catedral, Vicente Scavone, Farmacenter y más",
+   "dias": [
+    1
+   ],
+   "cuando": "Lunes (7, 14, 21 y 28/12)",
+   "claro": "10% de reintegro con todas las Visa BNF. Vuelve en el extracto en hasta 10 días hábiles.",
+   "tope": "Reintegro de hasta ₲ 100.000 por mes",
+   "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
+   "hasta": "2026-12-31",
+   "comercios": [
+    {
+     "nombre": "Catedral",
+     "valor": "10%"
+    },
+    {
+     "nombre": "Vicente Scavone",
+     "valor": "10%"
+    },
+    {
+     "nombre": "Farmacenter",
+     "valor": "10%"
+    },
+    {
+     "nombre": "Asismed",
+     "valor": "10%"
+    },
+    {
+     "nombre": "Farma Koke",
+     "valor": "10%"
+    },
+    {
+     "nombre": "Santa Victoria",
+     "valor": "10%"
+    }
+   ]
+  },
+  {
+   "banco": "Interfisa Banco",
+   "claveBanco": "interfisa",
+   "logo": "AH",
+   "palabras": [
+    "ahorra mas"
+   ],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "itf-ahorra-mas",
+   "comercio": "Ahorra Más (San Estanislao)",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro en el extracto",
+   "dias": [
+    2
+   ],
+   "cuando": "Martes",
+   "claro": "Los martes te devuelven 20% (reintegro máx. ₲ 200.000) en el Ahorra Más de San Estanislao.",
+   "hasta": "2026-12-31",
+   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. No aplica con prepagas, Gourmet Card, Bancard Check ni empresariales.",
+   "tope": "Compra de hasta ₲ 1.000.000 por mes"
+  },
+  {
+   "banco": "Interfisa Banco",
+   "claveBanco": "interfisa",
+   "logo": "AR",
+   "palabras": [
+    "archi",
+    "la tienda",
+    "grato"
+   ],
+   "rubros": [],
+   "id": "itf-archi",
+   "comercio": "Archi",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro + 6 cuotas",
+   "dias": [
+    3
+   ],
+   "cuando": "Miércoles",
+   "claro": "20% con Classic y Gold, 25% con Platinum, Infinite o Black. Hasta 6 cuotas sin intereses. También en La Tienda (Loma y Mercado 4) y Grato Almacén de Regalos.",
+   "hasta": "2026-12-31",
+   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. No aplica con prepagas, Gourmet Card, Bancard Check ni empresariales.",
+   "tope": "Compra de hasta ₲ 1.000.000 por mes",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Platinum",
+      "Infinite",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "comercios": [
+    {
+     "nombre": "Archi San Lorenzo"
+    },
+    {
+     "nombre": "Archi Coronel Oviedo"
+    },
+    {
+     "nombre": "La Tienda Loma"
+    },
+    {
+     "nombre": "La Tienda Mercado 4"
+    },
+    {
+     "nombre": "Grato Almacén de Regalos"
+    }
+   ]
+  },
+  {
+   "banco": "Interfisa Banco",
+   "claveBanco": "interfisa",
+   "logo": "CA",
+   "palabras": [
+    "casa parana"
+   ],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "itf-casa-parana",
+   "comercio": "Casa Paraná",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro + 6 cuotas",
+   "dias": [],
+   "cuando": "Todos los días",
+   "claro": "20% con Classic y Gold, 25% con Platinum, Infinite o Black, todos los días. Hasta 6 cuotas. No vale con las tarjetas Shopping China.",
+   "hasta": "2027-07-30",
+   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. No aplica con prepagas, Gourmet Card, Bancard Check ni empresariales.",
+   "tope": "Compra de hasta ₲ 1.000.000 por mes",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Platinum",
+      "Infinite",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ],
+   "excluirTarjetas": [
+    "Shopping China"
+   ]
+  },
+  {
+   "banco": "Interfisa Banco",
+   "claveBanco": "interfisa",
+   "logo": "FO",
+   "palabras": [
+    "fortis"
+   ],
+   "rubros": [
+    "supermercado"
+   ],
+   "id": "itf-fortis",
+   "comercio": "Fortis",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro + 12 cuotas",
+   "dias": [
+    6
+   ],
+   "cuando": "Sábados",
+   "claro": "20% con Classic y Gold, 25% con Platinum, Infinite o Black. Hasta 12 cuotas sin intereses.",
+   "hasta": "2026-12-31",
+   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. No aplica con prepagas, Gourmet Card, Bancard Check ni empresariales.",
+   "tope": "Compra de hasta ₲ 1.000.000 por mes",
+   "porTarjeta": [
+    {
+     "tarjetas": [
+      "Platinum",
+      "Infinite",
+      "Black"
+     ],
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "banco": "Interfisa Banco",
+   "claveBanco": "interfisa",
+   "logo": "SH",
+   "palabras": [
+    "shell"
+   ],
+   "rubros": [
+    "combustible"
+   ],
+   "id": "itf-shell-quiindy",
+   "comercio": "Shell San Lorenzo (Quiindy)",
+   "tipo": "reintegro",
+   "valor": "20%",
+   "detalle": "reintegro en el extracto",
+   "dias": [
+    3
+   ],
+   "cuando": "Miércoles",
+   "claro": "Los miércoles 20% de reintegro (máx. ₲ 200.000) en la Shell San Lorenzo de Quiindy.",
+   "hasta": "2027-07-31",
+   "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. No aplica con prepagas, Gourmet Card, Bancard Check ni empresariales.",
+   "tope": "Compra de hasta ₲ 1.000.000 por mes"
   }
  ]
 }
