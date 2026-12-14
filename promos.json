@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "12/12/2026",
+  "actualizado": "14/12/2026",
   "evento": null,
   "promos": [
     {
@@ -65,7 +65,8 @@
           "valor": "20%"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Banco GNB",
@@ -155,7 +156,8 @@
           "nombre": "Terra Alta",
           "valor": "Hasta 25%"
         }
-      ]
+      ],
+      "bases": "https://www.beneficiosbancognb.com.py/beneficios/408/"
     },
     {
       "banco": "Banco GNB",
@@ -278,7 +280,8 @@
           "valor": "15%",
           "nota": "vinos · +6 cuotas"
         }
-      ]
+      ],
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Banco GNB",
@@ -363,7 +366,8 @@
           "nota": "Día GNB: solo el sábado 19/12, reintegro · tope ₲ 2.000.000",
           "hasta": "2026-12-19"
         }
-      ]
+      ],
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Banco GNB",
@@ -441,7 +445,8 @@
           "nota": "viernes",
           "hasta": "2026-12-25"
         }
-      ]
+      ],
+      "bases": "https://www.beneficiosbancognb.com.py/beneficios/148/"
     },
     {
       "banco": "Banco GNB",
@@ -537,7 +542,8 @@
           "nota": "Farmacia Vida +, viernes",
           "hasta": "2026-12-25"
         }
-      ]
+      ],
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Banco GNB",
@@ -702,7 +708,8 @@
           "nota": "todos los días · +6 cuotas",
           "hasta": "2026-12-31"
         }
-      ]
+      ],
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Banco GNB",
@@ -955,7 +962,8 @@
           "nota": "en mano de obra, Encarnación · +6 cuotas",
           "hasta": "2026-12-31"
         }
-      ]
+      ],
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Banco GNB",
@@ -978,7 +986,8 @@
       ],
       "cuando": "Jueves a domingos",
       "claro": "Es descuento directo: pagás la mitad en el momento, no tenés que esperar el reintegro.",
-      "hasta": "2027-02-28"
+      "hasta": "2027-02-28",
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Banco GNB",
@@ -999,7 +1008,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Descuento directo en paquetes de viaje y hasta 18 cuotas sin intereses, pagando con TravelPay en agencias de viajes. También 18 cuotas en todas las agencias y aerolíneas con POS de Bancard.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Banco GNB",
@@ -1400,7 +1410,8 @@
           "nombre": "Optica Itapua",
           "valor": "6 cuotas"
         }
-      ]
+      ],
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Sudameris",
@@ -1435,7 +1446,8 @@
       "cuando": "Lunes a viernes",
       "claro": "Pagás el total y te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 1.000.000 por mes",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1460,7 +1472,8 @@
       "cuando": "Jueves a sábados",
       "claro": "Pagás el total y te devuelven 20% en el extracto.",
       "tope": "₲ 500.000 por mes",
-      "hasta": "2026-12-26"
+      "hasta": "2026-12-26",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1493,7 +1506,8 @@
       "cuando": "Jueves a sábados",
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 600.000 por mes",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1518,7 +1532,8 @@
       "cuando": "Jueves a domingos",
       "claro": "Te devuelven 20% en el extracto.",
       "tope": "₲ 800.000 por mes",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1542,7 +1557,8 @@
       "cuando": "Martes a jueves",
       "claro": "Te devuelven 20% en el extracto.",
       "tope": "₲ 800.000 por mes",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1564,7 +1580,8 @@
       "cuando": "Martes",
       "claro": "Solo pidiendo por WhatsApp: pedidos por la web no aplican. Te devuelven 25% en el extracto.",
       "tope": "₲ 800.000 por mes",
-      "hasta": "2026-12-29"
+      "hasta": "2026-12-29",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1598,7 +1615,8 @@
       "cuando": "Jueves a domingos",
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 600.000 por mes",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1632,7 +1650,8 @@
       "cuando": "Martes a viernes",
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 500.000 por mes",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1666,7 +1685,8 @@
       "cuando": "Jueves a domingos",
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 600.000 por mes",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1700,7 +1720,8 @@
       "cuando": "Miércoles a sábados",
       "claro": "Solo en Kessel Villa Morra y Kessel Sky Bar (San Bernardino no). No se suma con otras promos.",
       "tope": "₲ 2.000.000",
-      "hasta": "2027-12-31"
+      "hasta": "2027-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1722,7 +1743,8 @@
       "cuando": "Todos los días",
       "claro": "20% de vuelta en los locales gastronómicos del club. La cuota social: 10% de reintegro con débito automático, o hasta 12 cuotas sin intereses en caja.",
       "tope": "₲ 500.000 por mes",
-      "hasta": "2028-12-31"
+      "hasta": "2028-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1744,7 +1766,8 @@
       "cuando": "Martes",
       "claro": "Te devuelven 20% en el extracto.",
       "tope": "₲ 1.000.000 por mes",
-      "hasta": "2027-05-31"
+      "hasta": "2027-05-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1769,7 +1792,8 @@
       "cuando": "Jueves a domingos",
       "claro": "Te devuelven 20% en el extracto. Vale en Asunción y San Bernardino; el tope es uno solo para todos los locales.",
       "tope": "₲ 2.000.000",
-      "hasta": "2027-02-28"
+      "hasta": "2027-02-28",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1791,7 +1815,8 @@
       "cuando": "Viernes",
       "claro": "Solo en el local de Paseo Miraflores, no en la web. Te devuelven 25% en el extracto.",
       "tope": "₲ 800.000 en toda la promo",
-      "hasta": "2026-12-25"
+      "hasta": "2026-12-25",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1820,7 +1845,8 @@
       "cuando": "Todos los días",
       "claro": "En la app o la web de Saspy elegí pagar con «VPOS». Con PayPal, Pagopar o Dinelco no aplica. No se suma con otras promos.",
       "tope": "₲ 500.000 por mes",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1849,7 +1875,8 @@
       "cuando": "Lunes a jueves",
       "claro": "Solo con Black o Infinite. Te devuelven 20% en el extracto. No se suma con otras promos.",
       "tope": "₲ 3.000.000",
-      "hasta": "2027-12-31"
+      "hasta": "2027-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1872,7 +1899,8 @@
       "cuando": "Viernes",
       "claro": "Te devuelven 20% en el extracto y podés pagar en hasta 12 cuotas sin intereses. No se suma con otras promos.",
       "tope": "₲ 10.000.000 por mes",
-      "hasta": "2027-01-29"
+      "hasta": "2027-01-29",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1897,7 +1925,8 @@
       "cuando": "Miércoles a sábados",
       "claro": "Te descuentan 30% al pagar y después te devuelven 10% más en el extracto. Hasta 12 cuotas sin intereses.",
       "tope": "₲ 10.000.000 por mes",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1928,7 +1957,8 @@
       ],
       "cuando": "Martes y miércoles",
       "claro": "Te descuentan 25% al pagar (30% con Black o Infinite).",
-      "hasta": "2027-02-28"
+      "hasta": "2027-02-28",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1960,7 +1990,8 @@
       "cuando": "Miércoles y jueves",
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 1.500.000 por mes",
-      "hasta": "2027-02-28"
+      "hasta": "2027-02-28",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1979,7 +2010,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Trimestral: 10% y 3 cuotas. Semestral: 15% y 6 cuotas. Anual: 20% y 12 cuotas. Te lo descuentan al pagar.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -1998,7 +2030,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Hasta 15 cuotas sin intereses pagando en la caja o la librería del colegio.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -2017,7 +2050,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "20% de descuento en la inscripción al diplomado y hasta 12 cuotas. Las cuotas se piden en caja al pagar. No se suma con otras promos.",
-      "hasta": "2027-05-31"
+      "hasta": "2027-05-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -2034,7 +2068,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Comprás fuera del país (en persona u online) y, pasadas 48 horas hábiles, pedís al banco pasarlo a hasta 6 cuotas sin intereses.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "palabras": [
@@ -2069,7 +2104,8 @@
       "cuando": "Lunes a miércoles",
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 1.500.000 por mes",
-      "hasta": "2026-12-30"
+      "hasta": "2026-12-30",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Banco Continental",
@@ -2191,7 +2227,8 @@
           "nombre": "La Trinidad",
           "valor": "10%"
         }
-      ]
+      ],
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -2221,7 +2258,8 @@
           "nombre": "Vicente Scavone",
           "valor": "20% + 10%"
         }
-      ]
+      ],
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -2613,7 +2651,8 @@
           "valor": "10%"
         }
       ],
-      "tope": "₲ 1.000.000 por semana, entre todos los súper"
+      "tope": "₲ 1.000.000 por semana, entre todos los súper",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -2635,7 +2674,8 @@
       "semanaMes": 3,
       "cuando": "Tercer lunes del mes",
       "claro": "Solo el tercer lunes de cada mes. Te devuelven 20% en el extracto.",
-      "hasta": "2026-12-16"
+      "hasta": "2026-12-16",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -2668,7 +2708,8 @@
           "nombre": "Spacio 1",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -2688,7 +2729,8 @@
       ],
       "cuando": "Miércoles (y el 2° sábado del mes)",
       "claro": "Te devuelven 20% en el extracto los miércoles. También vale el segundo sábado de cada mes.",
-      "hasta": "2027-04-03"
+      "hasta": "2027-04-03",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3082,7 +3124,8 @@
           "nombre": "Teko Park",
           "valor": "10%"
         }
-      ]
+      ],
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3161,7 +3204,8 @@
           "nombre": "Laso",
           "valor": "10%"
         }
-      ]
+      ],
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3200,7 +3244,8 @@
       ],
       "cuando": "Sábados",
       "claro": "Vale en cualquier peluquería o spa del país. El porcentaje depende de tu tarjeta.",
-      "hasta": "2027-01-16"
+      "hasta": "2027-01-16",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3237,7 +3282,8 @@
       "cuando": "Sábados y domingos",
       "claro": "Vale en cualquier restaurante del país. El porcentaje depende de tu tarjeta y vuelve en el extracto.",
       "todoElRubro": true,
-      "hasta": "2027-10-25"
+      "hasta": "2027-10-25",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3259,7 +3305,8 @@
       ],
       "cuando": "Viernes",
       "claro": "Todos los viernes te devuelven 20% en el extracto.",
-      "hasta": "2026-12-25"
+      "hasta": "2026-12-25",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3277,7 +3324,8 @@
       "detalle": "todos los días",
       "dias": [],
       "cuando": "Todos los días",
-      "claro": "Te devuelven 20% en el extracto cualquier día."
+      "claro": "Te devuelven 20% en el extracto cualquier día.",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3301,7 +3349,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Solo con Black, Infinite o Privilege: te devuelven la mitad en el extracto.",
-      "hasta": "2027-06-10"
+      "hasta": "2027-06-10",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3319,7 +3368,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses en contimarket.com. En días especiales, además, 25% de vuelta en el extracto.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3338,7 +3388,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses en cualquier sanatorio o laboratorio del país.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3358,7 +3409,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses en colegios y universidades.",
-      "hasta": "2027-08-06"
+      "hasta": "2027-08-06",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3379,7 +3431,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses en agencias y aerolíneas de todo el país, pagando en persona.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Banco Continental",
@@ -3397,7 +3450,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses para pagar impuestos municipales, en las municipalidades con POS.",
-      "hasta": "2027-06-13"
+      "hasta": "2027-06-13",
+      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
     },
     {
       "banco": "Itaú",
@@ -3420,18 +3474,22 @@
       "cuando": "Martes",
       "claro": "Hasta 35% en productos varios, 30% en medicamentos y pañales, 25% en leches y precios especiales. No se suma con otras promos.",
       "tope": "₲ 1.000.000",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/3"
     },
     {
       "banco": "Itaú",
       "claveBanco": "itau",
-      "logo": "SU",
-      "palabras": [],
+      "logo": "A",
+      "palabras": [
+        "arete",
+        "areté"
+      ],
       "rubros": [
         "supermercado"
       ],
-      "id": "itau-super-semana",
-      "comercio": "Supermercados",
+      "id": "itau-super-domingo",
+      "comercio": "Areté",
       "tipo": "reintegro",
       "valor": "15%",
       "porTarjeta": [
@@ -3443,50 +3501,103 @@
           "valor": "20%"
         }
       ],
-      "detalle": "Areté, Real, Superseis y Stock",
+      "detalle": "domingos",
       "dias": [
-        0,
-        1,
-        6
+        0
       ],
-      "cuando": "Según el súper",
-      "claro": "Domingo Areté, lunes Real, sábado Superseis y Stock. Te devuelven 15% en el extracto (20% con Infinite o AMEX Platinum). Consumo familiar.",
+      "cuando": "Domingos",
+      "claro": "Los domingos en Areté. Te devuelven 15% en el extracto (20% con Infinite o AMEX Platinum). Consumo familiar.",
       "tope": "₲ 300.000 por mes con Clásica · ₲ 500.000 con Oro · ₲ 1.500.000 Premium · ₲ 3.000.000 Infinite y AMEX Platinum",
+      "hasta": "2026-12-27",
       "comercios": [
         {
           "nombre": "Arete",
-          "dias": [
-            0
-          ],
-          "nota": "solo domingos",
-          "hasta": "2026-12-27"
-        },
-        {
-          "nombre": "Real",
-          "dias": [
-            1
-          ],
-          "nota": "solo lunes",
-          "hasta": "2026-12-28"
-        },
-        {
-          "nombre": "Superseis",
-          "dias": [
-            6
-          ],
-          "nota": "solo sábados",
-          "hasta": "2026-12-26"
-        },
-        {
-          "nombre": "Stock",
-          "dias": [
-            6
-          ],
-          "nota": "solo sábados",
-          "hasta": "2026-12-26"
+          "bases": "https://www.itau.com.py/beneficios2/Detalle?b=16929&c=31447"
         }
       ],
-      "hasta": "2026-12-28"
+      "bases": "https://www.itau.com.py/beneficios2/Detalle?b=16929&c=31447"
+    },
+    {
+      "banco": "Itaú",
+      "claveBanco": "itau",
+      "logo": "R",
+      "palabras": [
+        "supermercado real",
+        "super real"
+      ],
+      "rubros": [
+        "supermercado"
+      ],
+      "id": "itau-super-lunes",
+      "comercio": "Real",
+      "tipo": "reintegro",
+      "valor": "15%",
+      "porTarjeta": [
+        {
+          "tarjetas": [
+            "Infinite",
+            "AMEX Platinum"
+          ],
+          "valor": "20%"
+        }
+      ],
+      "detalle": "lunes",
+      "dias": [
+        1
+      ],
+      "cuando": "Lunes",
+      "claro": "Los lunes en Real. Te devuelven 15% en el extracto (20% con Infinite o AMEX Platinum). Consumo familiar.",
+      "tope": "₲ 300.000 por mes con Clásica · ₲ 500.000 con Oro · ₲ 1.500.000 Premium · ₲ 3.000.000 Infinite y AMEX Platinum",
+      "hasta": "2026-12-28",
+      "comercios": [
+        {
+          "nombre": "Real"
+        }
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/13"
+    },
+    {
+      "banco": "Itaú",
+      "claveBanco": "itau",
+      "logo": "SY",
+      "palabras": [
+        "superseis",
+        "stock"
+      ],
+      "rubros": [
+        "supermercado"
+      ],
+      "id": "itau-super-sabado",
+      "comercio": "Superseis y Stock",
+      "tipo": "reintegro",
+      "valor": "15%",
+      "porTarjeta": [
+        {
+          "tarjetas": [
+            "Infinite",
+            "AMEX Platinum"
+          ],
+          "valor": "20%"
+        }
+      ],
+      "detalle": "sábados",
+      "dias": [
+        6
+      ],
+      "cuando": "Sábados",
+      "claro": "Los sábados en Superseis y Stock. Te devuelven 15% en el extracto (20% con Infinite o AMEX Platinum). Consumo familiar.",
+      "tope": "₲ 300.000 por mes con Clásica · ₲ 500.000 con Oro · ₲ 1.500.000 Premium · ₲ 3.000.000 Infinite y AMEX Platinum",
+      "hasta": "2026-12-26",
+      "comercios": [
+        {
+          "nombre": "Superseis",
+          "bases": "https://www.itau.com.py/beneficios2/Detalle?b=16585&c=1464"
+        },
+        {
+          "nombre": "Stock"
+        }
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/Detalle?b=16585&c=1464"
     },
     {
       "banco": "Itaú",
@@ -3517,7 +3628,8 @@
       "cuando": "Jueves 31 de diciembre",
       "claro": "20% de descuento al pagar el jueves 31/12, solo con tarjetas Premium de Itaú. Consumo familiar.",
       "hasta": "2026-12-31",
-      "desde": "2026-12-31"
+      "desde": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/13"
     },
     {
       "banco": "Itaú",
@@ -3549,7 +3661,8 @@
       "cuando": "Lunes a miércoles",
       "claro": "15% en Las Mercedes y Del Sol, 20% en Shopping Mariscal. Con Infinite o AMEX Platinum sumás 5% más, y de miércoles a domingo tenés 20%.",
       "tope": "₲ 700.000 · ₲ 1.000.000 con Personal Bank",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/7"
     },
     {
       "banco": "Itaú",
@@ -3570,7 +3683,8 @@
       "cuando": "Viernes",
       "claro": "Te devuelven 20% en el extracto.",
       "tope": "₲ 300.000",
-      "hasta": "2026-12-25"
+      "hasta": "2026-12-25",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/7"
     },
     {
       "banco": "Itaú",
@@ -3611,7 +3725,8 @@
           ],
           "hasta": "2026-12-25"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/3"
     },
     {
       "banco": "Itaú",
@@ -3632,7 +3747,8 @@
       "semanaMes": 3,
       "cuando": "Tercer domingo del mes",
       "claro": "Solo en el local de San Martín, el tercer domingo del mes.",
-      "hasta": "2026-12-20"
+      "hasta": "2026-12-20",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/16"
     },
     {
       "banco": "Itaú",
@@ -3652,7 +3768,8 @@
       ],
       "cuando": "Sábados",
       "claro": "15% de descuento y hasta 6 cuotas sin intereses.",
-      "hasta": "2026-12-26"
+      "hasta": "2026-12-26",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/16"
     },
     {
       "banco": "Itaú",
@@ -3681,7 +3798,8 @@
       ],
       "cuando": "Sábados",
       "claro": "15% (20% con Infinite o AMEX Platinum) en productos seleccionados. No aplica a artículos que ya tienen promo.",
-      "hasta": "2026-12-27"
+      "hasta": "2026-12-27",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/8"
     },
     {
       "banco": "Itaú",
@@ -3822,7 +3940,8 @@
           "hasta": "2026-12-31"
         }
       ],
-      "hasta": "2027-02-28"
+      "hasta": "2027-02-28",
+      "bases": "https://www.itau.com.py/beneficios"
     },
     {
       "banco": "Itaú",
@@ -3918,7 +4037,8 @@
           "hasta": "2026-12-31"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios"
     },
     {
       "banco": "Itaú",
@@ -3998,7 +4118,8 @@
           ],
           "nota": "domingos"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/7"
     },
     {
       "banco": "Itaú",
@@ -4017,7 +4138,8 @@
       "dias": [],
       "cuando": "En tu cumpleaños",
       "claro": "El descuento es igual a los años que cumplís, hasta 50%. En Tierra Colorada, La Cabrera, Sushiclub, Casa Luma, Mercato La Caoba, Fabric, Alba y Alma. No aplica a bebidas ni a tarjetas adicionales.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/7"
     },
     {
       "banco": "Itaú",
@@ -4098,7 +4220,8 @@
           "nombre": "La Queseria",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/11"
     },
     {
       "banco": "Itaú",
@@ -4142,7 +4265,8 @@
           "nombre": "Quattro D",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/11"
     },
     {
       "banco": "Itaú",
@@ -4188,7 +4312,8 @@
           "hasta": "2026-12-31"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/11"
     },
     {
       "banco": "Itaú",
@@ -4236,7 +4361,8 @@
           "valor": "20%"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/11"
     },
     {
       "banco": "Itaú",
@@ -4301,7 +4427,8 @@
           "nota": "solo el tercer jueves del mes · +6 cuotas"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/11"
     },
     {
       "banco": "Itaú",
@@ -4340,7 +4467,8 @@
         {
           "nombre": "Armele",
           "valor": "20%",
-          "nota": "+12 cuotas"
+          "nota": "+12 cuotas",
+          "bases": "https://www.itau.com.py/beneficios2/Detalle?b=14609&c=1631"
         },
         {
           "nombre": "Casaviva",
@@ -4390,7 +4518,8 @@
             2
           ],
           "valor": "20%",
-          "nota": "solo el segundo martes del mes · +10 cuotas"
+          "nota": "solo el segundo martes del mes · +10 cuotas",
+          "bases": "https://www.itau.com.py/beneficios2/Detalle?b=14867&c=30795"
         },
         {
           "nombre": "Mercedes Benz",
@@ -4400,7 +4529,8 @@
         {
           "nombre": "Estudio Barcelona",
           "valor": "10%",
-          "nota": "+10 cuotas"
+          "nota": "+10 cuotas",
+          "bases": "https://www.itau.com.py/beneficios2/Detalle?b=15470&c=31434"
         },
         {
           "nombre": "Tape Ruvicha",
@@ -4414,7 +4544,8 @@
           "hasta": "2026-12-31"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/11"
     },
     {
       "banco": "Banco Basa",
@@ -4468,7 +4599,8 @@
           "valor": "20%"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/modificacion%20byc%20vencidas%20junio%20sin%20tarjetas/jueves%20de%20supermercado.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -4488,7 +4620,8 @@
       ],
       "cuando": "Martes",
       "claro": "Todos los martes 20% al pagar + 10% de reintegro en productos seleccionados. El 8 y el 22 de diciembre sube a 25% + 10%. En medicamentos, solo con tarjetas Farmacenter, Mastercard Black y Visa Signature. Con cuotas sin intereses. Confirmá en las bases qué tarjetas entran.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -4912,7 +5045,8 @@
           "valor": "Hasta 25%"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -5334,7 +5468,8 @@
           "valor": "Hasta 25%"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -5395,7 +5530,8 @@
           "nota": "solo miércoles"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -5416,7 +5552,8 @@
       ],
       "cuando": "Miércoles",
       "claro": "Hasta 25% los miércoles pagando desde la app Mi Enex. Con Visa Signature vale todos los días, en la app y en playa.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -5778,7 +5915,8 @@
           "nota": "+ cuotas sin intereses"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -6029,7 +6167,8 @@
           "valor": "6 cuotas"
         }
       ],
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Zeta Banco",
@@ -6070,7 +6209,8 @@
           ],
           "nota": "jueves y viernes, en productos seleccionados · +3 cuotas"
         }
-      ]
+      ],
+      "bases": "https://www.zbanco.com.py/uploads/473c46cb-a800-3dbb-9eb0-6d90db809ac1.pdf"
     },
     {
       "banco": "Zeta Banco",
@@ -6151,7 +6291,8 @@
           "valor": "5% + 5%",
           "nota": "5% en caja + 5% de reintegro · hasta 12 cuotas"
         }
-      ]
+      ],
+      "bases": "https://www.zbanco.com.py/uploads/473c46cb-a800-3dbb-9eb0-6d90db809ac1.pdf"
     },
     {
       "banco": "Zeta Banco",
@@ -6188,7 +6329,8 @@
           "nombre": "Kaizen Energy",
           "valor": "12 cuotas"
         }
-      ]
+      ],
+      "bases": "https://www.zbanco.com.py/uploads/473c46cb-a800-3dbb-9eb0-6d90db809ac1.pdf"
     },
     {
       "banco": "Banco Familiar",
@@ -6273,7 +6415,8 @@
           "valor": "20%",
           "nota": "San Pedro"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6296,7 +6439,8 @@
       "cuando": "Lunes",
       "claro": "Te devuelven 20% en el extracto con todas las tarjetas de crédito Familiar.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6328,7 +6472,8 @@
         }
       ],
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6355,7 +6500,8 @@
         }
       ],
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6376,7 +6522,8 @@
       "cuando": "Viernes",
       "claro": "Te devuelven 30% en el extracto con todas las tarjetas de crédito Familiar. Locales de Guairá.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6395,7 +6542,8 @@
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses con todas las tarjetas. Sin intereses solo si pagás el total del resumen cada mes.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6423,7 +6571,8 @@
         }
       ],
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6469,7 +6618,8 @@
           "valor": "20%",
           "nota": "solo Kokue Poty y Campo 9"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6488,7 +6638,8 @@
       "cuando": "Todos los días",
       "claro": "20% de descuento en caja y hasta 12 cuotas sin intereses, con todas las tarjetas.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6623,7 +6774,8 @@
           "nombre": "Chacomer",
           "valor": "Hasta 12x"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6670,7 +6822,8 @@
           "nombre": "Popeyes",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6751,7 +6904,8 @@
           "valor": "20%",
           "nota": "Asunción"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -6877,7 +7031,8 @@
           "nombre": "Carácter Sagrado",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7027,7 +7182,8 @@
           "valor": "20%",
           "nota": "Concepción"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7294,7 +7450,8 @@
           "nombre": "Batuke",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7372,7 +7529,8 @@
           "nombre": "Don Vito",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7401,7 +7559,8 @@
         }
       ],
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7428,7 +7587,8 @@
       "cuando": "Lunes a viernes",
       "claro": "Te devuelven 20% en el extracto con todas las tarjetas.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7449,7 +7609,8 @@
       "cuando": "Jueves",
       "claro": "Te devuelven 20% en el extracto con todas las tarjetas.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7515,7 +7676,8 @@
           "nombre": "TL Sports",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7695,7 +7857,8 @@
           "nombre": "Farmacity",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7835,7 +7998,8 @@
           "nombre": "Joseph Coiffure",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7894,7 +8058,8 @@
           "nombre": "ISDIN",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7960,7 +8125,8 @@
           "nombre": "VGS",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -7983,7 +8149,8 @@
       "cuando": "Miércoles",
       "claro": "Hasta 30%: 20% de reintegro en el extracto y 10% de descuento en caja, y hasta 10 cuotas sin intereses.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8004,7 +8171,8 @@
       "cuando": "Jueves",
       "claro": "Hasta 30%: 20% de reintegro en el extracto y 10% de descuento en caja, y hasta 10 cuotas sin intereses.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8025,7 +8193,8 @@
       "cuando": "Miércoles",
       "claro": "Hasta 20% de descuento y 20% de reintegro. Además, 24 cuotas con Platinum y Oro, 12 con Clásica.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8057,7 +8226,8 @@
           "valor": "Hasta 12x",
           "nota": "San Pedro"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8105,7 +8275,8 @@
           "nombre": "Farmatitu",
           "valor": "35% + 15%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8124,7 +8295,8 @@
       "cuando": "Todos los días",
       "claro": "Hasta 24 cuotas sin intereses con todas las tarjetas.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8214,7 +8386,8 @@
           "nombre": "Amano Go",
           "valor": "30%"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8282,7 +8455,8 @@
           "nombre": "L'Acerie",
           "valor": "Hasta 12x"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8398,7 +8572,8 @@
           "nombre": "Match",
           "valor": "Hasta 12x"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8419,7 +8594,8 @@
       "cuando": "Todos los días",
       "claro": "Hasta 18 cuotas sin intereses con todas las tarjetas.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8438,7 +8614,8 @@
       "cuando": "Todos los días",
       "claro": "Hasta 10 cuotas sin intereses con todas las tarjetas.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8461,7 +8638,8 @@
       "cuando": "Viernes",
       "claro": "15% de reintegro en el extracto y hasta 24 cuotas sin intereses. Local de Itapúa.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8480,7 +8658,8 @@
       "cuando": "Todos los días",
       "claro": "Hasta 25% de descuento en caja en combos promocionales y 12 cuotas sin intereses.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8499,7 +8678,8 @@
       "cuando": "Todos los días",
       "claro": "20% de reintegro en el extracto y hasta 10 cuotas sin intereses. Concepción.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8521,7 +8701,8 @@
       "claro": "Solo el último viernes del mes: 20% de reintegro y hasta 24 cuotas con Platinum y Oro (12 con Clásica).",
       "ultimaSemana": true,
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8542,7 +8723,8 @@
       "cuando": "Miércoles",
       "claro": "10% de descuento al pagar y hasta 30% de reintegro en el extracto. Hasta 24 cuotas con Oro y Platinum, 12 con Clásica.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8572,7 +8754,8 @@
         }
       ],
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8686,7 +8869,8 @@
           "nombre": "Planazo",
           "valor": "Hasta 12x"
         }
-      ]
+      ],
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8707,7 +8891,8 @@
       "cuando": "Jueves",
       "claro": "Te devuelven 50% en el extracto con todas las tarjetas.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8726,7 +8911,8 @@
       "cuando": "Todos los días",
       "claro": "Te devuelven 50% en el extracto con todas las tarjetas. Pilar, Ñeembucú.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8746,7 +8932,8 @@
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses con todas las tarjetas.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8774,7 +8961,8 @@
         }
       ],
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Banco Familiar",
@@ -8793,7 +8981,8 @@
       "cuando": "Todos los días",
       "claro": "10% de descuento en caja y hasta 10 cuotas sin intereses, con todas las tarjetas.",
       "pago": "Con tarjetas de crédito Banco Familiar. Bases y condiciones en familiar.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.familiar.com.py/promociones-tarjetas"
     },
     {
       "banco": "Interfisa Banco",
@@ -8833,7 +9022,8 @@
           "valor": "15%"
         }
       ],
-      "tope": "₲ 1.000.000 por mes"
+      "tope": "₲ 1.000.000 por mes",
+      "bases": "https://www.interfisa.com.py/beneficios"
     },
     {
       "banco": "FIC",
@@ -8865,7 +9055,8 @@
       ],
       "tope": "Compra de hasta ₲ 1.000.000 por mes (₲ 800.000 con Platinum)",
       "pago": "Con tarjetas de crédito FIC, en POS de la red Infonet. No vale con prepagas. Bases en fic.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://fic.com.py/promociones/promocion-los-lunes-deahorro-en-combustibles"
     },
     {
       "banco": "FIC",
@@ -8894,7 +9085,8 @@
       ],
       "tope": "Compra de hasta ₲ 800.000 por mes (₲ 666.667 con Platinum)",
       "pago": "Con tarjetas de crédito FIC, en POS de la red Infonet. No vale con prepagas. Bases en fic.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://fic.com.py/promociones/"
     },
     {
       "banco": "FIC",
@@ -8925,7 +9117,8 @@
       ],
       "tope": "Compra de hasta ₲ 750.000 por mes",
       "pago": "Con tarjetas de crédito FIC, en POS de la red Infonet. No vale con prepagas. Bases en fic.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://fic.com.py/promociones/ahorro-en-restaurantes-confiterias-y-heladerias/"
     },
     {
       "banco": "FIC",
@@ -8959,7 +9152,8 @@
       ],
       "tope": "Compra de hasta ₲ 400.000 por mes (₲ 500.000 con Platinum)",
       "pago": "Con tarjetas de crédito FIC, en POS de la red Infonet. No vale con prepagas. Bases en fic.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://fic.com.py/promociones/ahorra-con-fic-en-cinemark/"
     },
     {
       "banco": "FIC",
@@ -8990,7 +9184,8 @@
       ],
       "tope": "Compra de hasta ₲ 1.000.000 por mes",
       "pago": "Con tarjetas de crédito FIC, en POS de la red Infonet. No vale con prepagas. Bases en fic.com.py.",
-      "hasta": "2026-12-27"
+      "hasta": "2026-12-27",
+      "bases": "https://fic.com.py/promociones/promo-finde-de-pedidos-ya/"
     },
     {
       "banco": "FIC",
@@ -9022,7 +9217,8 @@
       ],
       "tope": "Compra de hasta ₲ 20.000.000",
       "pago": "Con tarjetas de crédito FIC, en POS de la red Infonet. No vale con prepagas. Bases en fic.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://fic.com.py/promociones/"
     },
     {
       "banco": "FIC",
@@ -9078,7 +9274,8 @@
           "nombre": "Alianza Garantía",
           "valor": "Hasta 12x"
         }
-      ]
+      ],
+      "bases": "https://fic.com.py/promociones/disfruta-de-beneficios-con-vanguardia-seguros-y-fic/"
     },
     {
       "banco": "FIC",
@@ -9102,7 +9299,8 @@
       ],
       "tope": "Compra de hasta ₲ 10.000.000",
       "pago": "Con tarjetas de crédito FIC, en POS de la red Infonet. No vale con prepagas. Bases en fic.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://fic.com.py/promociones/"
     },
     {
       "banco": "FIC",
@@ -9140,7 +9338,8 @@
           "nombre": "Visuar",
           "valor": "Hasta 12x"
         }
-      ]
+      ],
+      "bases": "https://fic.com.py/promociones/compra-lo-mejor-en-tecnologia-con-beneficios-fic-en-tienda-movil-y-visuar/"
     },
     {
       "banco": "Banco Basa",
@@ -9246,7 +9445,8 @@
         {
           "nombre": "Estación Los Jardines"
         }
-      ]
+      ],
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -9267,7 +9467,8 @@
       "todoElRubro": true,
       "desde": "2026-12-07",
       "hasta": "2026-12-17",
-      "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas."
+      "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas.",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -9287,7 +9488,8 @@
       "claro": "20% de ahorro en Villamorra Shopping con tarjetas de crédito seleccionadas, solo el 23/12.",
       "desde": "2026-12-23",
       "hasta": "2026-12-23",
-      "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas."
+      "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas.",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco Basa",
@@ -9308,7 +9510,8 @@
       "cuando": "Jueves",
       "claro": "Los jueves 40% de ahorro con tarjetas de crédito seleccionadas (el resto de los días, 30%). Con cuotas sin intereses.",
       "hasta": "2026-12-31",
-      "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas."
+      "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas.",
+      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
     },
     {
       "banco": "Banco GNB",
@@ -9337,7 +9540,8 @@
       "tope": "₲ 750.000 por semana (Metalcard, Black Premier, Infinite) · ₲ 375.000 (Black y Platinum)",
       "desde": "2026-11-02",
       "hasta": "2026-12-30",
-      "pago": "Con tarjetas de crédito Banco GNB. No entran débito ni empresariales."
+      "pago": "Con tarjetas de crédito Banco GNB. No entran débito ni empresariales.",
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
     },
     {
       "banco": "Sudameris",
@@ -9371,7 +9575,8 @@
         }
       ],
       "tope": "₲ 2.000.000 en toda la promo",
-      "desde": "2026-12-01"
+      "desde": "2026-12-01",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9392,7 +9597,8 @@
       "claro": "Todo diciembre te devuelven 20% en el extracto. Hasta 12 cuotas sin intereses.",
       "hasta": "2026-12-31",
       "tope": "₲ 3.500.000 por mes",
-      "desde": "2026-12-01"
+      "desde": "2026-12-01",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9416,7 +9622,8 @@
       "cuando": "Martes",
       "claro": "Los martes te devuelven 20% en el extracto.",
       "hasta": "2027-11-16",
-      "tope": "₲ 500.000 por mes"
+      "tope": "₲ 500.000 por mes",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9437,7 +9644,8 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses en las tiendas adheridas de Distrito Perseverancia (Nike, Adidas, Puma, H&M, Nissei y más). Pedí las cuotas en caja. No aplica en la web.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9463,7 +9671,8 @@
       "claro": "Solo el primer viernes del mes (4 de diciembre) te devuelven 20% en el extracto. Además, todos los días hasta 12 cuotas en electrodomésticos, jardín y decoración.",
       "hasta": "2026-12-31",
       "semanaMes": 1,
-      "tope": "₲ 1.500.000 por mes"
+      "tope": "₲ 1.500.000 por mes",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9490,7 +9699,8 @@
         1,
         1
       ],
-      "tope": "₲ 700.000 por mes"
+      "tope": "₲ 700.000 por mes",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9525,7 +9735,8 @@
           ],
           "valor": "25%"
         }
-      ]
+      ],
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9551,7 +9762,8 @@
       "claro": "Solo el primer lunes del mes (7 de diciembre): 10% de reintegro en estaciones Enex y 20% pagando desde la app Mi Enex.",
       "hasta": "2026-12-31",
       "semanaMes": 1,
-      "tope": "₲ 600.000 por mes"
+      "tope": "₲ 600.000 por mes",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9569,7 +9781,8 @@
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses en bicicleterías, clubes, colegios y universidades, e-commerce, electrónica, hogar, impuestos municipales (en caja), joyerías, ópticas, salud y belleza, talleres, viajes y hoteles. Pedí las cuotas en caja.",
       "hasta": "2026-12-31",
-      "todoElRubro": true
+      "todoElRubro": true,
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9594,7 +9807,8 @@
       "cuando": "Lunes",
       "claro": "Los lunes hasta 25% al pagar (25% en medicamentos nacionales, 20% en importados). El último lunes del mes, +10% de reintegro. Hasta 12 cuotas.",
       "hasta": "2026-12-31",
-      "tope": "₲ 1.000.000 por mes para el reintegro"
+      "tope": "₲ 1.000.000 por mes para el reintegro",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9626,7 +9840,8 @@
           "valor": "25%"
         }
       ],
-      "tope": "₲ 500.000 por mes"
+      "tope": "₲ 500.000 por mes",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9651,7 +9866,8 @@
       "claro": "Solo el primer miércoles del mes (2 de diciembre): 20% al pagar + 10% de reintegro en el extracto. Hasta 12 cuotas.",
       "hasta": "2026-12-31",
       "semanaMes": 1,
-      "tope": "₲ 1.000.000 por mes para el reintegro"
+      "tope": "₲ 1.000.000 por mes para el reintegro",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Sudameris",
@@ -9678,7 +9894,8 @@
         15,
         15
       ],
-      "tope": "₲ 600.000 por mes"
+      "tope": "₲ 600.000 por mes",
+      "bases": "https://www.sudameris.com.py/personas/beneficios"
     },
     {
       "banco": "Itaú",
@@ -9698,7 +9915,8 @@
       "cuando": "Hasta el 24 de diciembre",
       "claro": "Te descuentan 20% al pagar y hasta 10 cuotas. No aplica a reservas para el 24, 25 y 31 de diciembre.",
       "hasta": "2026-12-24",
-      "tope": "₲ 20.000.000"
+      "tope": "₲ 20.000.000",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/8"
     },
     {
       "banco": "Itaú",
@@ -9718,7 +9936,8 @@
       "dias": [],
       "cuando": "Hasta el 25 de diciembre",
       "claro": "Te descuentan 15% al pagar. Hasta 6 cuotas.",
-      "hasta": "2026-12-25"
+      "hasta": "2026-12-25",
+      "bases": "https://www.itau.com.py/beneficios"
     },
     {
       "banco": "Itaú",
@@ -9738,7 +9957,8 @@
       "cuando": "Del 1 al 31 de diciembre",
       "claro": "Te descuentan 20% al pagar. Hasta 10 cuotas.",
       "hasta": "2026-12-31",
-      "desde": "2026-12-01"
+      "desde": "2026-12-01",
+      "bases": "https://www.itau.com.py/beneficios"
     },
     {
       "banco": "Itaú",
@@ -9757,7 +9977,8 @@
       "dias": [],
       "cuando": "Hasta el 31 de diciembre",
       "claro": "Hasta 30% al pagar señas de eventos del 2027. Hasta 10 cuotas.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/8"
     },
     {
       "banco": "Itaú",
@@ -9785,7 +10006,8 @@
       ],
       "cuando": "Lunes a viernes",
       "claro": "De lunes a viernes te devuelven 20% en el extracto.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/11"
     },
     {
       "banco": "Banco Atlas",
@@ -9905,7 +10127,8 @@
           "nombre": "Hipermercado 99",
           "valor": "15%"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/BATLAS_PDF%20SUPERMERCADOS.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -9938,7 +10161,8 @@
       ],
       "cuando": "El 15 de cada mes",
       "claro": "Solo el día 15: 20% de reintegro con Clásica y Oro, 25% con Infinite, Signature o Black.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -9960,7 +10184,8 @@
       "semanaMes": 3,
       "cuando": "Tercer lunes del mes",
       "claro": "Solo en las sucursales de Minga Guazú y CDE San José.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -9981,7 +10206,8 @@
       "semanaMes": 3,
       "cuando": "Tercer miércoles del mes",
       "claro": "Solo en las sucursales de la Zona Este.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10013,7 +10239,8 @@
       ],
       "cuando": "Sábados",
       "claro": "Con delSol Atlas Clásica 15%, con delSol Atlas Signature 20%.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10043,7 +10270,7 @@
       ],
       "cuando": "Martes",
       "claro": "20% con Oro y Clásica, 25% con Infinite, Signature o Black, en estaciones adheridas. El catálogo de diciembre marca algunas estaciones como \"exclusivo a través de la app\" (en Petrobras, desde la app Premmia): confirmá en las bases.",
-      "hasta": "2026-12-31",
+      "hasta": "2026-12-29",
       "comercios": [
         {
           "nombre": "Petrobras",
@@ -10067,7 +10294,8 @@
           "nombre": "Copetrol",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/Banco%20Atlas%20-%20Beneficios%20Estaciones%20de%20Servicio.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10091,11 +10319,12 @@
       ],
       "detalle": "Asunción, CDE y Encarnación",
       "dias": [
+        5,
         6
       ],
-      "cuando": "Sábados",
+      "cuando": "Viernes y sábados",
       "claro": "20% con Clásica y Oro, 25% con Infinite, Signature o Black. La Pelu y Bucci solo con Infinite, Signature o Black.",
-      "hasta": "2026-12-31",
+      "hasta": "2026-12-26",
       "comercios": [
         {
           "nombre": "La Guarida",
@@ -10147,7 +10376,8 @@
           "valor": "25%",
           "nota": "solo Infinite, Signature y Black"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/BANCO%20ATLAS%20-%20Spa%20y%20Peluquer%C3%ADas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10167,7 +10397,8 @@
       ],
       "cuando": "Lunes",
       "claro": "Te descuentan 20% al pagar y después te devuelven 10% más en el extracto.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10188,7 +10419,8 @@
       "ultimaSemana": true,
       "cuando": "Último jueves del mes",
       "claro": "Solo el último jueves de cada mes: 20% en caja y hasta 3 cuotas.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10209,7 +10441,8 @@
       ],
       "cuando": "Sábados",
       "claro": "20% de reintegro pagando con QR y hasta 12 cuotas sin intereses. Distrito Perseverancia.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10414,7 +10647,8 @@
           "nombre": "Scala",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/BANCO%20ATLAS%20-%20Beneficios%20Gastron%C3%B3micos..pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10451,7 +10685,8 @@
           ],
           "nota": "martes, stands adheridos"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10478,7 +10713,8 @@
       ],
       "cuando": "Viernes y sábados",
       "claro": "Con Infinite, Signature o Black te devuelven 25% en La Faena y Kaiseki, los viernes y sábados.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10686,7 +10922,8 @@
           "valor": "10%",
           "nota": "+ 3 cuotas"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10776,7 +11013,8 @@
           "nombre": "Pintureria",
           "valor": "12 cuotas"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10797,7 +11035,8 @@
       "todoElRubro": true,
       "desde": "2026-12-15",
       "hasta": "2027-02-15",
-      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10829,7 +11068,8 @@
         }
       ],
       "hasta": "2026-12-31",
-      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10861,7 +11101,8 @@
         }
       ],
       "hasta": "2026-12-31",
-      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10891,7 +11132,8 @@
           ],
           "valor": "25%"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10912,7 +11154,8 @@
       "claro": "En delSol Shopping: hasta 30% de descuento en caja + 10% de reintegro con tarjetas de crédito delSol Atlas. Hasta 12 cuotas.",
       "desde": "2026-12-10",
       "hasta": "2026-12-13",
-      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10941,7 +11184,8 @@
           ],
           "valor": "30%"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -10983,7 +11227,8 @@
           "hasta": "2026-12-30",
           "nota": "29 y 30/12"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -11014,7 +11259,8 @@
           ],
           "valor": "25%"
         }
-      ]
+      ],
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -11034,7 +11280,8 @@
       "claro": "Hasta 45% de descuento en caja + 10% de reintegro con tarjetas de crédito Atlas. Hasta 12 cuotas.",
       "desde": "2026-12-14",
       "hasta": "2026-12-20",
-      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Banco Atlas",
@@ -11057,7 +11304,8 @@
       "claro": "20% de reintegro con tarjetas de crédito Atlas en restaurantes, heladerías y tiendas de moda y hogar adheridas. El catálogo no trae la lista: confirmá en las bases.",
       "desde": "2026-12-05",
       "hasta": "2026-12-31",
-      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py."
+      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11110,7 +11358,8 @@
           "valor": "30%",
           "nota": "Villarrica"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11224,7 +11473,8 @@
           "valor": "20%",
           "nota": "Villarrica"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11246,7 +11496,8 @@
       "claro": "20% de descuento en caja y 10% de reintegro, y hasta 12 cuotas (18 con Mastercard Black).",
       "tope": "Compra de hasta ₲ 2.000.000 por mes",
       "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11297,7 +11548,8 @@
           "valor": "20%",
           "nota": "Concepción"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11341,7 +11593,8 @@
           "nombre": "Stock",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11386,7 +11639,8 @@
           "nombre": "Stock",
           "valor": "30%"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11453,7 +11707,8 @@
           "nombre": "Molino Caaguazú",
           "valor": "Hasta 12x"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11539,7 +11794,8 @@
           "valor": "20%",
           "nota": "Villarrica"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11609,7 +11865,8 @@
           "nombre": "Leticia Carballo",
           "valor": "20%"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11635,7 +11892,8 @@
       "claro": "Todos los domingos, 20% de reintegro con tarjetas de crédito FPJ en PedidosYa y Plub.",
       "tope": "Compra de hasta ₲ 300.000",
       "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11706,7 +11964,8 @@
           "nombre": "Pandolfo",
           "valor": "Hasta 12x"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11840,7 +12099,8 @@
           "valor": "Hasta 12x",
           "nota": "Encarnación"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11871,7 +12131,8 @@
           "nombre": "San Bernardino Country Club",
           "valor": "Hasta 18x"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11898,7 +12159,8 @@
           "nombre": "Auto PB Line",
           "valor": "Hasta 6x"
         }
-      ]
+      ],
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "Paraguayo Japonesa",
@@ -11918,7 +12180,8 @@
       "cuando": "Todos los días",
       "claro": "Hasta 24 cuotas sin intereses.",
       "pago": "Con tarjetas de crédito FPJ, en POS Infonet de Bancard. Bases y condiciones en fpj.com.py.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.fpj.com.py/personas/tarjetas/beneficios"
     },
     {
       "banco": "BNF",
@@ -12037,7 +12300,8 @@
           "valor": "15%",
           "nota": "en la app"
         }
-      ]
+      ],
+      "bases": "https://bnficios.bnf.gov.py/"
     },
     {
       "banco": "BNF",
@@ -12085,7 +12349,8 @@
           "nombre": "Santa Victoria",
           "valor": "10%"
         }
-      ]
+      ],
+      "bases": "https://bnficios.bnf.gov.py/"
     },
     {
       "banco": "Interfisa Banco",
@@ -12109,7 +12374,8 @@
       "claro": "Los martes te devuelven 20% (reintegro máx. ₲ 200.000) en el Ahorra Más de San Estanislao.",
       "hasta": "2026-12-31",
       "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. No aplica con prepagas, Gourmet Card, Bancard Check ni empresariales.",
-      "tope": "Compra de hasta ₲ 1.000.000 por mes"
+      "tope": "Compra de hasta ₲ 1.000.000 por mes",
+      "bases": "https://www.interfisa.com.py/beneficios"
     },
     {
       "banco": "Interfisa Banco",
@@ -12160,7 +12426,8 @@
         {
           "nombre": "Grato Almacén de Regalos"
         }
-      ]
+      ],
+      "bases": "https://www.interfisa.com.py/beneficios"
     },
     {
       "banco": "Interfisa Banco",
@@ -12195,7 +12462,8 @@
       ],
       "excluirTarjetas": [
         "Shopping China"
-      ]
+      ],
+      "bases": "https://www.interfisa.com.py/beneficios"
     },
     {
       "banco": "Interfisa Banco",
@@ -12229,7 +12497,8 @@
           ],
           "valor": "25%"
         }
-      ]
+      ],
+      "bases": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20FORTIS.pdf"
     },
     {
       "banco": "Interfisa Banco",
@@ -12253,7 +12522,8 @@
       "claro": "Los miércoles 20% de reintegro (máx. ₲ 200.000) en la Shell San Lorenzo de Quiindy.",
       "hasta": "2027-07-31",
       "pago": "Con tarjetas de crédito Interfisa, en POS de la red Infonet. No aplica con prepagas, Gourmet Card, Bancard Check ni empresariales.",
-      "tope": "Compra de hasta ₲ 1.000.000 por mes"
+      "tope": "Compra de hasta ₲ 1.000.000 por mes",
+      "bases": "https://www.interfisa.com.py/beneficios"
     },
     {
       "banco": "Itaú",
@@ -12284,7 +12554,8 @@
       "cuando": "Sábados",
       "claro": "Con tarjetas Premium de Itaú te devuelven 20% en el extracto. Consumo familiar.",
       "tope": "₲ 1.500.000 por mes · ₲ 3.000.000 con Infinite y AMEX Platinum",
-      "hasta": "2026-12-26"
+      "hasta": "2026-12-26",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/13"
     },
     {
       "banco": "Itaú",
@@ -12323,7 +12594,8 @@
         {
           "nombre": "Stock"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/13"
     },
     {
       "banco": "Itaú",
@@ -12355,7 +12627,8 @@
       "hasta": "2026-12-19",
       "cuando": "Sábado 19 de diciembre",
       "claro": "Solo el sábado 19/12, con tarjetas Premium de Itaú: 30% de reintegro en Delimarket. Consumo familiar.",
-      "tope": "₲ 1.500.000 por mes · ₲ 3.000.000 con Infinite y AMEX Platinum"
+      "tope": "₲ 1.500.000 por mes · ₲ 3.000.000 con Infinite y AMEX Platinum",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/13"
     },
     {
       "banco": "Itaú",
@@ -12386,7 +12659,8 @@
       "desde": "2026-12-17",
       "hasta": "2026-12-17",
       "cuando": "Jueves 17 de diciembre",
-      "claro": "20% de descuento en caja el jueves 17/12 (también online), solo con tarjetas Premium de Itaú. No se suma con otras promos."
+      "claro": "20% de descuento en caja el jueves 17/12 (también online), solo con tarjetas Premium de Itaú. No se suma con otras promos.",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/13"
     },
     {
       "banco": "Itaú",
@@ -12413,7 +12687,8 @@
       "cuando": "Lunes",
       "claro": "Te devuelven 20% en el extracto. El tope es uno solo para todas tus tarjetas Itaú, incluidas las adicionales. No vale con Visa Infinite ni AMEX Platinum (esas tienen su día: el miércoles).",
       "tope": "₲ 150.000 por mes con Clásica · ₲ 500.000 con Oro, Black y Platinum",
-      "hasta": "2026-12-28"
+      "hasta": "2026-12-28",
+      "bases": "https://www.itau.com.py/beneficios2/Detalle?b=16914&c=31291"
     },
     {
       "banco": "Itaú",
@@ -12440,7 +12715,8 @@
       "cuando": "Miércoles",
       "claro": "Te devuelven 25% en el extracto en estaciones Shell adheridas.",
       "tope": "₲ 1.200.000 por mes",
-      "hasta": "2026-12-30"
+      "hasta": "2026-12-30",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/11"
     },
     {
       "banco": "Itaú",
@@ -13069,7 +13345,8 @@
           "valor": "15%",
           "nota": "reintegro en el extracto"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios"
     },
     {
       "banco": "Itaú",
@@ -13102,7 +13379,8 @@
       "hasta": "2026-12-12",
       "cuando": "Sábado 12 de diciembre",
       "claro": "Solo el sábado 12/12: 25% de reintegro (30% con Visa Infinite o AMEX Platinum) y hasta 6 cuotas sin intereses.",
-      "tope": "₲ 5.000.000"
+      "tope": "₲ 5.000.000",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/9"
     },
     {
       "banco": "Itaú",
@@ -13133,7 +13411,8 @@
         {
           "nombre": "Plaza Hogar"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/8"
     },
     {
       "banco": "Itaú",
@@ -13155,7 +13434,8 @@
       "desde": "2026-12-10",
       "hasta": "2026-12-13",
       "cuando": "Del 10 al 13 de diciembre",
-      "claro": "20% de descuento, 5% más pagando con Google Pay o Apple Pay con tu Visa Itaú, y hasta 10 cuotas sin intereses."
+      "claro": "20% de descuento, 5% más pagando con Google Pay o Apple Pay con tu Visa Itaú, y hasta 10 cuotas sin intereses.",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/9"
     },
     {
       "banco": "Itaú",
@@ -13180,7 +13460,8 @@
       "cuando": "Miércoles y domingos",
       "claro": "20% de descuento en PedidosYa Market los miércoles y domingos. No vale con tarjetas prepagas.",
       "tope": "₲ 700.000 · ₲ 1.000.000 con Visa Infinite",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/13"
     },
     {
       "banco": "Itaú",
@@ -13234,7 +13515,8 @@
           "nombre": "Javorai",
           "hasta": "2027-02-28"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/7"
     },
     {
       "banco": "Itaú",
@@ -13277,7 +13559,8 @@
           "nota": "lunes a viernes",
           "hasta": "2027-02-28"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/7"
     },
     {
       "banco": "Itaú",
@@ -13355,7 +13638,8 @@
           "nombre": "Turbodisel",
           "valor": "10%"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/8"
     },
     {
       "banco": "Itaú",
@@ -13433,7 +13717,8 @@
           "nombre": "Factory One",
           "valor": "15%"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios"
     },
     {
       "banco": "Itaú",
@@ -13531,7 +13816,8 @@
           "nombre": "One Spa",
           "valor": "15%"
         }
-      ]
+      ],
+      "bases": "https://www.itau.com.py/beneficios2/categoria/3"
     }
   ]
 }
