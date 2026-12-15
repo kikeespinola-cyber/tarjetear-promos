@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "14/12/2026",
+  "actualizado": "15/12/2026",
   "evento": null,
   "promos": [
     {
@@ -2659,8 +2659,7 @@
       "claveBanco": "continental",
       "logo": "BM",
       "palabras": [
-        "box mayorista",
-        "box"
+        "box mayorista"
       ],
       "rubros": [],
       "id": "conti-box",
@@ -3213,9 +3212,8 @@
       "logo": "SD",
       "palabras": [
         "peluqueria",
-        "spa",
         "barberia",
-        "salon",
+        "salon de belleza",
         "coiffure"
       ],
       "rubros": [],
@@ -8989,7 +8987,8 @@
       "claveBanco": "interfisa",
       "logo": "PE",
       "palabras": [
-        "puma"
+        "puma energy",
+        "estacion puma"
       ],
       "rubros": [
         "combustible"
@@ -9344,113 +9343,6 @@
     {
       "banco": "Banco Basa",
       "claveBanco": "basa",
-      "logo": "BS",
-      "palabras": [],
-      "rubros": [
-        "ropa"
-      ],
-      "id": "basa-shopping-fest",
-      "comercio": "Basa Shopping Fest",
-      "tipo": "descuento",
-      "valor": "50%",
-      "detalle": "en todos los shoppings del país",
-      "dias": [],
-      "cuando": "Del 11 al 13 de diciembre",
-      "claro": "50% de ahorro en los shoppings adheridos, solo con tarjetas de crédito Basa Mastercard Oro. Confirmá en las bases el tope y los locales.",
-      "soloTarjetas": [
-        "Oro"
-      ],
-      "desde": "2026-12-11",
-      "hasta": "2026-12-13",
-      "pago": "Con tarjetas de crédito Basa. Bases y condiciones en bancobasa.com.py/promociones-personas.",
-      "comercios": [
-        {
-          "nombre": "Shopping del Sol"
-        },
-        {
-          "nombre": "Shopping Mariano"
-        },
-        {
-          "nombre": "Shopping Mariscal"
-        },
-        {
-          "nombre": "Shopping Multiplaza"
-        },
-        {
-          "nombre": "Paseo La Galería"
-        },
-        {
-          "nombre": "Shopping Pinedo"
-        },
-        {
-          "nombre": "Shopping San Lorenzo"
-        },
-        {
-          "nombre": "Fuente Shopping"
-        },
-        {
-          "nombre": "Shopping América"
-        },
-        {
-          "nombre": "Shopping Costanera"
-        },
-        {
-          "nombre": "Shopping Dubai"
-        },
-        {
-          "nombre": "Shopping La Rural"
-        },
-        {
-          "nombre": "Shopping Lago"
-        },
-        {
-          "nombre": "Shopping Miller"
-        },
-        {
-          "nombre": "Shopping París"
-        },
-        {
-          "nombre": "Shopping Transchaco"
-        },
-        {
-          "nombre": "Villamorra Shopping"
-        },
-        {
-          "nombre": "D Shopping"
-        },
-        {
-          "nombre": "Distrito Perseverancia"
-        },
-        {
-          "nombre": "Mall Excelsior"
-        },
-        {
-          "nombre": "Paseo 1811"
-        },
-        {
-          "nombre": "Century Plaza"
-        },
-        {
-          "nombre": "Paseo Via Allegra"
-        },
-        {
-          "nombre": "Paseo Alameda"
-        },
-        {
-          "nombre": "Plaza Madero"
-        },
-        {
-          "nombre": "Plaza Norte"
-        },
-        {
-          "nombre": "Estación Los Jardines"
-        }
-      ],
-      "bases": "https://www.bancobasa.com.py/storage/app/media/pdf/Cat%C3%A1logos/diciembre%202026/catalogo-diciembre-2026-basa.pdf"
-    },
-    {
-      "banco": "Banco Basa",
-      "claveBanco": "basa",
       "logo": "BD",
       "palabras": [],
       "rubros": [
@@ -9653,8 +9545,9 @@
       "pago": "Pagá en el POS de Bancard. Con Dinelco o Cabal no aplica. Solo tarjeta de crédito.",
       "logo": "CA",
       "palabras": [
-        "real",
-        "cadena real"
+        "cadena real",
+        "supermercado real",
+        "super real"
       ],
       "rubros": [
         "supermercado"
@@ -10169,8 +10062,7 @@
       "claveBanco": "atlas",
       "logo": "BM",
       "palabras": [
-        "box mayorista",
-        "box"
+        "box mayorista"
       ],
       "rubros": [],
       "id": "atlas-box",
@@ -10657,10 +10549,10 @@
       "palabras": [],
       "rubros": [],
       "id": "atlas-gastro-mariscal",
-      "comercio": "Gastro Mariscal y Agroshopping",
+      "comercio": "Gastro Mariscal",
       "tipo": "reintegro",
       "valor": "20%",
-      "detalle": "patio de comidas de Mariscal y stands de Agroshopping",
+      "detalle": "patio de comidas de Mariscal",
       "dias": [
         1,
         2,
@@ -10668,24 +10560,28 @@
         4,
         5
       ],
-      "cuando": "Según el lugar",
+      "cuando": "Lunes a viernes",
       "claro": "Gastro Mariscal de lunes a viernes; Agroshopping los martes en los stands adheridos.",
       "hasta": "2026-12-31",
-      "comercios": [
-        {
-          "nombre": "Gastro Mariscal",
-          "valor": "20%",
-          "nota": "lunes a viernes"
-        },
-        {
-          "nombre": "Agroshopping",
-          "valor": "20%",
-          "dias": [
-            2
-          ],
-          "nota": "martes, stands adheridos"
-        }
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
+    },
+    {
+      "banco": "Banco Atlas",
+      "claveBanco": "atlas",
+      "logo": "AG",
+      "palabras": [],
+      "rubros": [],
+      "id": "atlas-agroshopping",
+      "comercio": "Agroshopping",
+      "tipo": "reintegro",
+      "valor": "20%",
+      "detalle": "stands adheridos",
+      "dias": [
+        2
       ],
+      "cuando": "Martes",
+      "claro": "Gastro Mariscal de lunes a viernes; Agroshopping los martes en los stands adheridos.",
+      "hasta": "2026-12-31",
       "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
@@ -11133,28 +11029,6 @@
           "valor": "25%"
         }
       ],
-      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
-    },
-    {
-      "banco": "Banco Atlas",
-      "claveBanco": "atlas",
-      "logo": "DS",
-      "palabras": [
-        "delsol",
-        "del sol"
-      ],
-      "rubros": [],
-      "id": "atlas-delsol-navidad",
-      "comercio": "Navidad Anticipada en delSol",
-      "tipo": "descuento",
-      "valor": "Hasta 30% + 10%",
-      "detalle": "delSol Shopping + 12 cuotas",
-      "dias": [],
-      "cuando": "Del 10 al 13 de diciembre",
-      "claro": "En delSol Shopping: hasta 30% de descuento en caja + 10% de reintegro con tarjetas de crédito delSol Atlas. Hasta 12 cuotas.",
-      "desde": "2026-12-10",
-      "hasta": "2026-12-13",
-      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
       "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
     },
     {
@@ -12721,725 +12595,6 @@
     {
       "banco": "Itaú",
       "claveBanco": "itau",
-      "palabras": [],
-      "rubros": [
-        "ropa"
-      ],
-      "dias": [],
-      "detalle": "+5% con Apple Pay o Google Pay · hasta 6 cuotas",
-      "id": "itau-fin-de-ano",
-      "comercio": "Fin de Año Itaú",
-      "logo": "FA",
-      "tipo": "descuento",
-      "valor": "Hasta 35%",
-      "pago": "El 5% extra es pagando con Apple Pay o Google Pay.",
-      "desde": "2026-12-10",
-      "hasta": "2026-12-13",
-      "cuando": "Del 10 al 13 de diciembre",
-      "claro": "Del jueves 10 al domingo 13/12: entre 15% y 35% según la tienda (más de 150 locales), 5% extra pagando con Apple Pay o Google Pay y hasta 6 cuotas sin intereses. En Kurt Geiger, Las Pepas e Izipizi es reintegro en el extracto.",
-      "comercios": [
-        {
-          "nombre": "Nespresso",
-          "valor": "35%"
-        },
-        {
-          "nombre": "Optica Santa Lucia",
-          "valor": "30%"
-        },
-        {
-          "nombre": "Ocre",
-          "valor": "30%"
-        },
-        {
-          "nombre": "Aldo",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Aldo Accesorios",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Aphrodite",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Banana Republic",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Boxes",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Champs Elysees",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Converse",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Entre Hilos",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Fuschia",
-          "valor": "25%"
-        },
-        {
-          "nombre": "GAP",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Hush Puppies",
-          "valor": "25%"
-        },
-        {
-          "nombre": "ISDIN",
-          "valor": "25%"
-        },
-        {
-          "nombre": "L'Occitane",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Moss",
-          "valor": "25%"
-        },
-        {
-          "nombre": "O Boticario",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Pulsak",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Sallustro Sports",
-          "valor": "25%"
-        },
-        {
-          "nombre": "Under Armour",
-          "valor": "25%"
-        },
-        {
-          "nombre": "7 For All Mankind",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Aeropostale",
-          "valor": "20%"
-        },
-        {
-          "nombre": "American Look",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Amoreira",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Artemera",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Baby Sleep",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Benson and Thomas",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Bertoni",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Birkenstock",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Bisu Bisu",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Blue Moon",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Brasil Sul",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Bubba",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Calvellessi",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Cardon",
-          "valor": "20%"
-        },
-        {
-          "nombre": "CAT",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Cecconello",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Cinntre",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Cole Haan",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Columbia",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Cootchy Coo",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Crocs",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Democrata",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Denoir",
-          "valor": "20%"
-        },
-        {
-          "nombre": "DG Market",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Dosis",
-          "valor": "20%"
-        },
-        {
-          "nombre": "E-Cycle",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Eneache",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Estilo Sur",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Estoy Jugueteria",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Fila",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Fitglam",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Florencia",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Forever 21",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Gilardini",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Ginebra",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Guess",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Henley",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Hering",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Hering Kids",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Hey Dude",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Hoka",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Import Telas",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Jack and Jones",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Joyeria Armele",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Joyeria Esplendor",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Joyeria Sosa",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Kalua",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Kenneth Cole",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Kerastase",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Kleo",
-          "valor": "20%"
-        },
-        {
-          "nombre": "La Vid",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Lady in Red",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Laguna Blanca",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Levis",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Lupo",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Maestro",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Mango",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Maria La Paz",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Mongomery",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Mont Blanc",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Music Hall",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Nasa Jeans",
-          "valor": "20%"
-        },
-        {
-          "nombre": "New Balance",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Nice",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Nine West",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Noruega",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Nuestra Esencia",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Odette",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Optica Carron",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Optica Jose A. Carron",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Optica Mylan",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Optica Vision",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Outdoors",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Pampero",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Paraguay Alta Moda",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Pedro del Hierro",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Cortefiel",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Piecitos",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Prune",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Puma",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Quiksilver",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Raissa",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Regina Concept",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Rondina",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Sagga",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Scala",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Shopping Britanico",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Skechers",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Sport House",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Springfield",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Tabarelli Joyas",
-          "valor": "20%"
-        },
-        {
-          "nombre": "The Library",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Tienda Live",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Timberland",
-          "valor": "20%"
-        },
-        {
-          "nombre": "TL Home",
-          "valor": "20%"
-        },
-        {
-          "nombre": "TL Sports",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Totto",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Urban Haus",
-          "valor": "20%"
-        },
-        {
-          "nombre": "High Low",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Holy Home",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Lovely Denim",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Infinit Eyewear",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Nescafe Coffee House",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Vernier",
-          "valor": "20%"
-        },
-        {
-          "nombre": "VGS",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Women Secret",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Yute",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Zora",
-          "valor": "20%"
-        },
-        {
-          "nombre": "Kurt Geiger",
-          "valor": "20%",
-          "nota": "reintegro en el extracto"
-        },
-        {
-          "nombre": "Las Pepas",
-          "valor": "20%",
-          "nota": "reintegro en el extracto"
-        },
-        {
-          "nombre": "Acqua Bikinis",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Cuna Bella",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Divana",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Everyday",
-          "valor": "15%"
-        },
-        {
-          "nombre": "GNC",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Grill West",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Hectors Golf",
-          "valor": "15%"
-        },
-        {
-          "nombre": "La Cave",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Pima Cotton",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Planet Toys",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Quineo Warehouse",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Rochester",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Uza Shoes",
-          "valor": "15%"
-        },
-        {
-          "nombre": "World Vestium",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Outlet AML",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Outlet Kappa",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Outlet Puma Store",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Outlet Sport House",
-          "valor": "15%"
-        },
-        {
-          "nombre": "Izipizi",
-          "valor": "15%",
-          "nota": "reintegro en el extracto"
-        }
-      ],
-      "bases": "https://www.itau.com.py/beneficios"
-    },
-    {
-      "banco": "Itaú",
-      "claveBanco": "itau",
-      "palabras": [
-        "jazmin chebar"
-      ],
-      "rubros": [
-        "ropa"
-      ],
-      "dias": [
-        6
-      ],
-      "detalle": "+ hasta 6 cuotas · solo sábado 12/12",
-      "id": "itau-jazmin-chebar",
-      "comercio": "Jazmín Chebar",
-      "logo": "JC",
-      "tipo": "reintegro",
-      "valor": "25%",
-      "porTarjeta": [
-        {
-          "tarjetas": [
-            "Infinite",
-            "AMEX Platinum"
-          ],
-          "valor": "30%"
-        }
-      ],
-      "desde": "2026-12-12",
-      "hasta": "2026-12-12",
-      "cuando": "Sábado 12 de diciembre",
-      "claro": "Solo el sábado 12/12: 25% de reintegro (30% con Visa Infinite o AMEX Platinum) y hasta 6 cuotas sin intereses.",
-      "tope": "₲ 5.000.000",
-      "bases": "https://www.itau.com.py/beneficios2/categoria/9"
-    },
-    {
-      "banco": "Itaú",
-      "claveBanco": "itau",
-      "palabras": [
-        "market place",
-        "marketplace",
-        "plaza hogar"
-      ],
-      "rubros": [],
-      "dias": [],
-      "detalle": "+ hasta 10 cuotas · del 10 al 13/12",
-      "id": "itau-marketplace-plaza-hogar",
-      "comercio": "Market Place y Plaza Hogar",
-      "logo": "MP",
-      "tipo": "reintegro",
-      "valor": "20% + 5%",
-      "pago": "El 5% extra es pagando con Apple Pay o Google Pay.",
-      "desde": "2026-12-10",
-      "hasta": "2026-12-13",
-      "cuando": "Del 10 al 13 de diciembre",
-      "claro": "20% de reintegro, 5% más pagando con Apple Pay o Google Pay, y hasta 10 cuotas sin intereses.",
-      "tope": "₲ 800.000 · ₲ 2.000.000 con Visa Infinite y AMEX Platinum",
-      "comercios": [
-        {
-          "nombre": "Market Place"
-        },
-        {
-          "nombre": "Plaza Hogar"
-        }
-      ],
-      "bases": "https://www.itau.com.py/beneficios2/categoria/8"
-    },
-    {
-      "banco": "Itaú",
-      "claveBanco": "itau",
-      "palabras": [
-        "match"
-      ],
-      "rubros": [
-        "ropa"
-      ],
-      "dias": [],
-      "detalle": "+ hasta 10 cuotas · del 10 al 13/12",
-      "id": "itau-match",
-      "comercio": "Match",
-      "logo": "MA",
-      "tipo": "descuento",
-      "valor": "20% + 5%",
-      "pago": "El 5% extra es pagando con Google Pay o Apple Pay (Visa).",
-      "desde": "2026-12-10",
-      "hasta": "2026-12-13",
-      "cuando": "Del 10 al 13 de diciembre",
-      "claro": "20% de descuento, 5% más pagando con Google Pay o Apple Pay con tu Visa Itaú, y hasta 10 cuotas sin intereses.",
-      "bases": "https://www.itau.com.py/beneficios2/categoria/9"
-    },
-    {
-      "banco": "Itaú",
-      "claveBanco": "itau",
       "palabras": [
         "pedidosya market",
         "pedidos ya market"
@@ -13521,45 +12676,54 @@
     {
       "banco": "Itaú",
       "claveBanco": "itau",
-      "palabras": [],
+      "palabras": [
+        "o gaucho san bernardino"
+      ],
       "rubros": [
         "restaurante"
       ],
-      "dias": [],
-      "detalle": "días de semana",
-      "id": "itau-sanber-2",
-      "comercio": "San Bernardino · O Gaucho y Mostaza",
-      "logo": "SB",
+      "dias": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "detalle": "San Bernardino",
+      "id": "itau-sanber-ogaucho",
+      "comercio": "O Gaucho San Bernardino",
+      "logo": "OG",
       "tipo": "reintegro",
       "valor": "20%",
-      "cuando": "Según el local",
+      "cuando": "Martes a viernes",
+      "hasta": "2027-02-26",
+      "claro": "20% de reintegro en O Gaucho (martes a viernes) y Mostaza de San Bernardino (lunes a viernes).",
+      "bases": "https://www.itau.com.py/beneficios2/categoria/7"
+    },
+    {
+      "banco": "Itaú",
+      "claveBanco": "itau",
+      "palabras": [
+        "mostaza san bernardino"
+      ],
+      "rubros": [
+        "restaurante"
+      ],
+      "dias": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "detalle": "San Bernardino",
+      "id": "itau-sanber-mostaza",
+      "comercio": "Mostaza San Bernardino",
+      "logo": "MZ",
+      "tipo": "reintegro",
+      "valor": "20%",
+      "cuando": "Lunes a viernes",
       "hasta": "2027-02-28",
       "claro": "20% de reintegro en O Gaucho (martes a viernes) y Mostaza de San Bernardino (lunes a viernes).",
-      "comercios": [
-        {
-          "nombre": "O Gaucho",
-          "dias": [
-            2,
-            3,
-            4,
-            5
-          ],
-          "nota": "martes a viernes",
-          "hasta": "2027-02-26"
-        },
-        {
-          "nombre": "Mostaza San Bernardino",
-          "dias": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "nota": "lunes a viernes",
-          "hasta": "2027-02-28"
-        }
-      ],
       "bases": "https://www.itau.com.py/beneficios2/categoria/7"
     },
     {
