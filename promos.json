@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "15/12/2026",
+  "actualizado": "16/12/2026",
   "evento": null,
   "promos": [
     {
@@ -12133,93 +12133,76 @@
       "hasta": "2026-12-31",
       "comercios": [
         {
-          "nombre": "Superseis",
-          "valor": "15%"
+          "nombre": "Superseis"
         },
         {
-          "nombre": "Superseis Express",
-          "valor": "15%"
+          "nombre": "Superseis Express"
         },
         {
-          "nombre": "Luisito",
-          "valor": "15%"
+          "nombre": "Luisito"
         },
         {
-          "nombre": "Casa Paraná",
-          "valor": "15%"
+          "nombre": "Casa Paraná"
         },
         {
-          "nombre": "Los Jardines",
-          "valor": "15%"
+          "nombre": "Los Jardines"
         },
         {
-          "nombre": "Delimarket",
-          "valor": "15%"
+          "nombre": "Delimarket"
         },
         {
-          "nombre": "Cadena Real",
-          "valor": "15%"
+          "nombre": "Cadena Real"
         },
         {
-          "nombre": "Gran Vía",
-          "valor": "15%"
+          "nombre": "Gran Vía"
         },
         {
           "nombre": "Casa Yasy",
-          "valor": "15%",
           "nota": "Concepción"
         },
         {
           "nombre": "Multi Carnes",
-          "valor": "15%",
           "nota": "Concepción"
         },
         {
           "nombre": "Cardoso",
-          "valor": "15%",
           "nota": "Santa Rita"
         },
         {
           "nombre": "A Punto",
-          "valor": "15%",
           "nota": "Caaguazú"
         },
         {
           "nombre": "Comercial Elena",
-          "valor": "15%",
           "nota": "Coronel Oviedo"
         },
         {
           "nombre": "Super Santa Rosa",
-          "valor": "15%",
           "nota": "San Pedro"
         },
         {
           "nombre": "Gran Avenida",
-          "valor": "15%",
           "nota": "Concepción"
         },
         {
           "nombre": "S&M",
-          "valor": "15%",
           "nota": "Concepción"
         },
         {
           "nombre": "Comercial Armin",
-          "valor": "15%",
           "nota": "Itapúa"
         },
         {
-          "nombre": "Kingo",
-          "valor": "15%"
+          "nombre": "Kingo"
         },
         {
           "nombre": "PLUB",
-          "valor": "15%",
           "nota": "en la app"
         }
       ],
-      "bases": "https://bnficios.bnf.gov.py/"
+      "bases": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_dic_fa5ba6792e.pdf",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-16"
     },
     {
       "banco": "BNF",
@@ -12241,34 +12224,168 @@
       "claro": "10% de reintegro con todas las Visa BNF. Vuelve en el extracto en hasta 10 días hábiles.",
       "tope": "Reintegro de hasta ₲ 100.000 por mes",
       "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
-      "hasta": "2026-12-31",
+      "hasta": "2026-12-28",
       "comercios": [
         {
-          "nombre": "Catedral",
-          "valor": "10%"
+          "nombre": "Catedral"
         },
         {
-          "nombre": "Vicente Scavone",
-          "valor": "10%"
+          "nombre": "Vicente Scavone"
         },
         {
-          "nombre": "Farmacenter",
-          "valor": "10%"
+          "nombre": "Farmacenter"
         },
         {
-          "nombre": "Asismed",
-          "valor": "10%"
+          "nombre": "Asismed"
         },
         {
-          "nombre": "Farma Koke",
-          "valor": "10%"
+          "nombre": "Farma Koke"
         },
         {
-          "nombre": "Santa Victoria",
-          "valor": "10%"
+          "nombre": "Santa Victoria"
         }
       ],
-      "bases": "https://bnficios.bnf.gov.py/"
+      "bases": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_dic_6d51449fff.pdf",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-16"
+    },
+    {
+      "banco": "BNF",
+      "claveBanco": "bnf",
+      "palabras": [],
+      "tipo": "reintegro",
+      "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-16",
+      "id": "bnf-combustible",
+      "logo": "ES",
+      "rubros": [
+        "combustible"
+      ],
+      "comercio": "Estaciones de servicio",
+      "valor": "20%",
+      "detalle": "Puma, Copetrol, Petrochaco, Compasa y 3MG",
+      "dias": [
+        3
+      ],
+      "cuando": "Miércoles (16, 23 y 30/12)",
+      "claro": "20% de reintegro con todas las Visa BNF. Vuelve en el extracto en hasta 10 días hábiles.",
+      "tope": "Compra de hasta ₲ 1.000.000 por mes (reintegro máx. ₲ 200.000)",
+      "hasta": "2026-12-30",
+      "comercios": [
+        {
+          "nombre": "Puma"
+        },
+        {
+          "nombre": "Copetrol"
+        },
+        {
+          "nombre": "Petrochaco"
+        },
+        {
+          "nombre": "Compasa"
+        },
+        {
+          "nombre": "3MG"
+        }
+      ],
+      "bases": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Estaciones_de_Servicio_2026_dic_5ab5e41359.pdf"
+    },
+    {
+      "banco": "BNF",
+      "claveBanco": "bnf",
+      "palabras": [],
+      "tipo": "reintegro",
+      "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-16",
+      "id": "bnf-frigorificos",
+      "logo": "FR",
+      "rubros": [
+        "supermercado"
+      ],
+      "comercio": "Frigoríficos y carnicerías",
+      "valor": "15%",
+      "detalle": "Chortitzer, Pollos Don Juan y Porkus",
+      "dias": [
+        5
+      ],
+      "cuando": "Viernes (18 y 25/12)",
+      "claro": "Los viernes de diciembre: 15% con Visa Clásica y 25% con Oro y Platinum, más 5% extra pagando con QR. Vuelve en el extracto en hasta 10 días hábiles.",
+      "porTarjeta": [
+        {
+          "tarjetas": [
+            "Oro",
+            "Platin"
+          ],
+          "valor": "25%"
+        }
+      ],
+      "tope": "Compra de hasta ₲ 1.000.000 por mes (reintegro máx. ₲ 200.000 con Clásica y ₲ 300.000 con Oro y Platinum)",
+      "hasta": "2026-12-25",
+      "comercios": [
+        {
+          "nombre": "Chortitzer",
+          "nota": "salones y puntos de venta de la Cooperativa"
+        },
+        {
+          "nombre": "Pollos Don Juan"
+        },
+        {
+          "nombre": "Porkus",
+          "nota": "Asunción"
+        }
+      ],
+      "bases": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Frigorificos_2026_dic_dd55e63699.pdf"
+    },
+    {
+      "banco": "BNF",
+      "claveBanco": "bnf",
+      "palabras": [],
+      "tipo": "reintegro",
+      "pago": "Solo con tarjetas de crédito Visa BNF, en POS de Bancard (Infonet). No vale en cuotas ni con débito.",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-16",
+      "id": "bnf-mayoristas",
+      "logo": "MA",
+      "rubros": [
+        "supermercado"
+      ],
+      "comercio": "Mayoristas",
+      "valor": "15%",
+      "detalle": "BOX Mayorista, El Ahorrazo, Aho Aho y Casa Grütter",
+      "dias": [
+        6
+      ],
+      "cuando": "Sábado (19 y 26/12)",
+      "claro": "Los sábados de diciembre: 15% con Visa Clásica y 25% con Oro y Platinum, más 5% extra pagando con QR. Vuelve en el extracto en hasta 10 días hábiles.",
+      "porTarjeta": [
+        {
+          "tarjetas": [
+            "Oro",
+            "Platin"
+          ],
+          "valor": "25%"
+        }
+      ],
+      "tope": "Compra de hasta ₲ 1.000.000 por mes con Clásica (reintegro máx. ₲ 200.000) · ₲ 2.000.000 con Oro y Platinum (máx. ₲ 600.000)",
+      "hasta": "2026-12-26",
+      "comercios": [
+        {
+          "nombre": "BOX Mayorista"
+        },
+        {
+          "nombre": "El Ahorrazo"
+        },
+        {
+          "nombre": "Aho Aho",
+          "nota": "Luque"
+        },
+        {
+          "nombre": "Casa Grütter"
+        }
+      ],
+      "bases": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_dic_00e03c15b8.pdf"
     },
     {
       "banco": "Interfisa Banco",
