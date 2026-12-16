@@ -11103,7 +11103,31 @@
           "valor": "30%"
         }
       ],
-      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf"
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf",
+      "tope": "Compra de hasta ₲ 30.000.000"
+    },
+    {
+      "banco": "Banco Atlas",
+      "claveBanco": "atlas",
+      "logo": "TQ",
+      "palabras": [
+        "tiquiland",
+        "corazon de melon"
+      ],
+      "rubros": [],
+      "id": "atlas-jugueterias",
+      "comercio": "Tiquiland y Corazón de Melón",
+      "tipo": "reintegro",
+      "valor": "20%",
+      "detalle": "Jugueterías · hasta 6 cuotas sin intereses",
+      "dias": [],
+      "cuando": "Del 17 al 23 de diciembre",
+      "claro": "20% de reintegro con tarjetas de crédito Atlas, más hasta 6 cuotas sin intereses. Ideal para los regalos de Navidad.",
+      "desde": "2026-12-17",
+      "hasta": "2026-12-23",
+      "pago": "Con tarjetas de crédito Atlas. Bases y condiciones en bancoatlas.com.py.",
+      "bases": "https://www.bancoatlas.com.py/web/Bases%20y%20condiciones%20de%20promociones%20con%20TC%20Atlas.pdf",
+      "basesTipo": "general"
     },
     {
       "banco": "Banco Atlas",
