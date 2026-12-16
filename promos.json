@@ -400,7 +400,10 @@
             1
           ],
           "nota": "lunes",
-          "hasta": "2026-12-28"
+          "hasta": "2026-12-28",
+          "bases": "https://www.beneficiosbancognb.com.py/imagenes/3872_bases-y-condiciones-copetrol-.v2.pdf",
+          "basesTipo": "pdf",
+          "basesVerificado": "2026-12-15"
         },
         {
           "nombre": "Copemarket",
@@ -409,7 +412,10 @@
             1
           ],
           "nota": "lunes",
-          "hasta": "2026-12-28"
+          "hasta": "2026-12-28",
+          "bases": "https://www.beneficiosbancognb.com.py/imagenes/3872_bases-y-condiciones-copetrol-.v2.pdf",
+          "basesTipo": "pdf",
+          "basesVerificado": "2026-12-15"
         },
         {
           "nombre": "Petrochaco",
@@ -418,7 +424,10 @@
             2
           ],
           "nota": "martes",
-          "hasta": "2026-12-29"
+          "hasta": "2026-12-29",
+          "bases": "https://www.beneficiosbancognb.com.py/imagenes/4193_bases-y-condiciones-petrochaco-.v2.pdf",
+          "basesTipo": "pdf",
+          "basesVerificado": "2026-12-15"
         },
         {
           "nombre": "Petrobras",
@@ -426,7 +435,10 @@
           "dias": [
             3
           ],
-          "nota": "miércoles"
+          "nota": "miércoles",
+          "bases": "https://www.beneficiosbancognb.com.py/imagenes/4261_bases-y-condiciones-petrobras-oct.pdf",
+          "basesTipo": "pdf",
+          "basesVerificado": "2026-12-15"
         },
         {
           "nombre": "Premmia",
@@ -434,7 +446,10 @@
           "dias": [
             3
           ],
-          "nota": "miércoles"
+          "nota": "miércoles",
+          "bases": "https://www.beneficiosbancognb.com.py/imagenes/4261_bases-y-condiciones-petrobras-oct.pdf",
+          "basesTipo": "pdf",
+          "basesVerificado": "2026-12-15"
         },
         {
           "nombre": "Petrosur",
@@ -443,7 +458,10 @@
             5
           ],
           "nota": "viernes",
-          "hasta": "2026-12-25"
+          "hasta": "2026-12-25",
+          "bases": "https://www.beneficiosbancognb.com.py/imagenes/5122_bases-y-condiciones-petrosur-002-.pdf",
+          "basesTipo": "pdf",
+          "basesVerificado": "2026-12-15"
         }
       ],
       "bases": "https://www.beneficiosbancognb.com.py/beneficios/148/"
@@ -473,7 +491,10 @@
             1
           ],
           "nota": "lunes · 3 cuotas todos los días",
-          "hasta": "2026-12-28"
+          "hasta": "2026-12-28",
+          "bases": "https://www.beneficiosbancognb.com.py/imagenes/5086_bases-y-condiciones-farmacenter-oct.pdf",
+          "basesTipo": "pdf",
+          "basesVerificado": "2026-12-15"
         },
         {
           "nombre": "Farmatotal",
@@ -481,7 +502,10 @@
           "dias": [
             4
           ],
-          "nota": "jueves, solo GNB Mastercard · +3 cuotas"
+          "nota": "jueves, solo GNB Mastercard · +3 cuotas",
+          "bases": "https://www.beneficiosbancognb.com.py/imagenes/4270_bases-y-condiciones-farmatotal-003-.pdf",
+          "basesTipo": "pdf",
+          "basesVerificado": "2026-12-15"
         },
         {
           "nombre": "Santa Victoria",
@@ -987,7 +1011,9 @@
       "cuando": "Jueves a domingos",
       "claro": "Es descuento directo: pagás la mitad en el momento, no tenés que esperar el reintegro.",
       "hasta": "2027-02-28",
-      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
+      "bases": "https://www.beneficiosbancognb.com.py/imagenes/4743_bases-y-condiciones-cinemark-oct.pdf",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Banco GNB",
@@ -1009,7 +1035,7 @@
       "cuando": "Todos los días",
       "claro": "Descuento directo en paquetes de viaje y hasta 18 cuotas sin intereses, pagando con TravelPay en agencias de viajes. También 18 cuotas en todas las agencias y aerolíneas con POS de Bancard.",
       "hasta": "2026-12-31",
-      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias"
+      "bases": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/543"
     },
     {
       "banco": "Banco GNB",
@@ -1447,7 +1473,9 @@
       "claro": "Pagás el total y te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 1.000.000 por mes",
       "hasta": "2026-12-31",
-      "bases": "https://www.sudameris.com.py/personas/beneficios"
+      "bases": "https://www.sudameris.com.py/descargas/documentos/6b071be642a02230083697/B%26C-GASTRONOMIA-25.11.26.pdf#page=2",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Sudameris",
@@ -1473,7 +1501,9 @@
       "claro": "Pagás el total y te devuelven 20% en el extracto.",
       "tope": "₲ 500.000 por mes",
       "hasta": "2026-12-26",
-      "bases": "https://www.sudameris.com.py/personas/beneficios"
+      "bases": "https://www.sudameris.com.py/descargas/documentos/6b071be642a02230083697/B%26C-GASTRONOMIA-25.11.26.pdf#page=2",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Sudameris",
@@ -1507,7 +1537,9 @@
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 600.000 por mes",
       "hasta": "2026-12-31",
-      "bases": "https://www.sudameris.com.py/personas/beneficios"
+      "bases": "https://www.sudameris.com.py/descargas/documentos/6b071be642a02230083697/B%26C-GASTRONOMIA-25.11.26.pdf#page=2",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Sudameris",
@@ -1533,7 +1565,9 @@
       "claro": "Te devuelven 20% en el extracto.",
       "tope": "₲ 800.000 por mes",
       "hasta": "2026-12-31",
-      "bases": "https://www.sudameris.com.py/personas/beneficios"
+      "bases": "https://www.sudameris.com.py/descargas/documentos/6b071be642a02230083697/B%26C-GASTRONOMIA-25.11.26.pdf#page=2",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Sudameris",
@@ -1558,7 +1592,9 @@
       "claro": "Te devuelven 20% en el extracto.",
       "tope": "₲ 800.000 por mes",
       "hasta": "2026-12-31",
-      "bases": "https://www.sudameris.com.py/personas/beneficios"
+      "bases": "https://www.sudameris.com.py/descargas/documentos/6b071be642a02230083697/B%26C-GASTRONOMIA-25.11.26.pdf#page=2",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Sudameris",
@@ -1581,7 +1617,9 @@
       "claro": "Solo pidiendo por WhatsApp: pedidos por la web no aplican. Te devuelven 25% en el extracto.",
       "tope": "₲ 800.000 por mes",
       "hasta": "2026-12-29",
-      "bases": "https://www.sudameris.com.py/personas/beneficios"
+      "bases": "https://www.sudameris.com.py/descargas/documentos/6b071be642a02230083697/B%26C-GASTRONOMIA-25.11.26.pdf#page=2",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Sudameris",
@@ -1616,7 +1654,9 @@
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 600.000 por mes",
       "hasta": "2026-12-31",
-      "bases": "https://www.sudameris.com.py/personas/beneficios"
+      "bases": "https://www.sudameris.com.py/descargas/documentos/6b071be642a02230083697/B%26C-GASTRONOMIA-25.11.26.pdf#page=2",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Sudameris",
@@ -1651,7 +1691,9 @@
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 500.000 por mes",
       "hasta": "2026-12-31",
-      "bases": "https://www.sudameris.com.py/personas/beneficios"
+      "bases": "https://www.sudameris.com.py/descargas/documentos/6b071be642a02230083697/B%26C-GASTRONOMIA-25.11.26.pdf#page=2",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Sudameris",
@@ -1686,7 +1728,9 @@
       "claro": "Te devuelven 20% en el extracto (25% con Black o Infinite).",
       "tope": "₲ 600.000 por mes",
       "hasta": "2026-12-31",
-      "bases": "https://www.sudameris.com.py/personas/beneficios"
+      "bases": "https://www.sudameris.com.py/descargas/documentos/6b071be642a02230083697/B%26C-GASTRONOMIA-25.11.26.pdf#page=2",
+      "basesTipo": "pdf",
+      "basesVerificado": "2026-12-15"
     },
     {
       "banco": "Sudameris",
@@ -3367,7 +3411,7 @@
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses en contimarket.com. En días especiales, además, 25% de vuelta en el extracto.",
       "hasta": "2026-12-31",
-      "bases": "https://www.bancontinental.com.py/api/uploads/Guia_de_Beneficios_b7bd15d6d6.pdf"
+      "bases": "https://ayuda.bancontinental.com.py/help-center-front/topicos-de-ayuda/conti-market/clientes-conti-market/bases-y-condiciones-promociones-contimarket"
     },
     {
       "banco": "Banco Continental",
@@ -3473,7 +3517,7 @@
       "claro": "Hasta 35% en productos varios, 30% en medicamentos y pañales, 25% en leches y precios especiales. No se suma con otras promos.",
       "tope": "₲ 1.000.000",
       "hasta": "2026-12-31",
-      "bases": "https://www.itau.com.py/beneficios2/categoria/3"
+      "bases": "https://www.itau.com.py/beneficios2/Detalle?b=13417&c=20004"
     },
     {
       "banco": "Itaú",
@@ -3660,7 +3704,7 @@
       "claro": "15% en Las Mercedes y Del Sol, 20% en Shopping Mariscal. Con Infinite o AMEX Platinum sumás 5% más, y de miércoles a domingo tenés 20%.",
       "tope": "₲ 700.000 · ₲ 1.000.000 con Personal Bank",
       "hasta": "2026-12-31",
-      "bases": "https://www.itau.com.py/beneficios2/categoria/7"
+      "bases": "https://www.itau.com.py/beneficios2/Detalle?b=17051&c=32058"
     },
     {
       "banco": "Itaú",
@@ -3797,7 +3841,7 @@
       "cuando": "Sábados",
       "claro": "15% (20% con Infinite o AMEX Platinum) en productos seleccionados. No aplica a artículos que ya tienen promo.",
       "hasta": "2026-12-27",
-      "bases": "https://www.itau.com.py/beneficios2/categoria/8"
+      "bases": "https://www.itau.com.py/beneficios2/Detalle?b=15776&c=1112"
     },
     {
       "banco": "Itaú",
